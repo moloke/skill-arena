@@ -1,0 +1,8 @@
+# hidden test suite and its seed never go in a public repo
+private/
+.cache/
+__pycache__/
+.pytest_cache/
+results/*/*/mock-*/
+site/demo.html
+.env

@@ -1,0 +1,11 @@
+{
+  "id": "p-006",
+  "template": "classic",
+  "variant": "scan_pdf",
+  "difficulty": "medium",
+  "input": "input/scan.pdf",
+  "kind": "invoice",
+  "n_lines": 8,
+  "number_style": "uk",
+  "date_style": "long_uk"
+}

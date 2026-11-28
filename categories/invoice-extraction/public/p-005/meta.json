@@ -1,0 +1,11 @@
+{
+  "id": "p-005",
+  "template": "receipt",
+  "variant": "pdf",
+  "difficulty": "easy",
+  "input": "input/document.pdf",
+  "kind": "receipt",
+  "n_lines": 5,
+  "number_style": "uk",
+  "date_style": "short"
+}

@@ -1,0 +1,60 @@
+{
+  "vendor_name": "Highgate Workspace Limited",
+  "document_number": "HI212/01",
+  "issue_date": "2026-01-03",
+  "due_date": "2026-01-17",
+  "currency": "GBP",
+  "subtotal": 516.26,
+  "tax": 25.81,
+  "total": 542.07,
+  "line_items": [
+    {
+      "description": "Ballpoint pens (pack of 50)",
+      "quantity": 20,
+      "unit_price": 14.1,
+      "amount": 282.0
+    },
+    {
+      "description": "Desk organiser",
+      "quantity": 2,
+      "unit_price": 24.09,
+      "amount": 48.18
+    },
+    {
+      "description": "Lever arch files",
+      "quantity": 12,
+      "unit_price": 5.18,
+      "amount": 62.16
+    },
+    {
+      "description": "Lever arch files",
+      "quantity": 20,
+      "unit_price": 5.89,
+      "amount": 117.8
+    },
+    {
+      "description": "Whiteboard markers",
+      "quantity": 1,
+      "unit_price": 6.84,
+      "amount": 6.84
+    },
+    {
+      "description": "Whiteboard markers",
+      "quantity": 1,
+      "unit_price": 11.9,
+      "amount": 11.9
+    },
+    {
+      "description": "Delivery",
+      "quantity": 1,
+      "unit_price": 44.74,
+      "amount": 44.74
+    },
+    {
+      "description": "Discount (5%)",
+      "quantity": 1,
+      "unit_price": -57.36,
+      "amount": -57.36
+    }
+  ]
+}

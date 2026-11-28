@@ -1,0 +1,11 @@
+{
+  "id": "p-008",
+  "template": "modern_eu",
+  "variant": "scan_pdf",
+  "difficulty": "hard",
+  "input": "input/scan.pdf",
+  "kind": "invoice",
+  "n_lines": 7,
+  "number_style": "eu",
+  "date_style": "eu_dot"
+}

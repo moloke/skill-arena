@@ -1,0 +1,42 @@
+{
+  "vendor_name": "Granite Deli",
+  "document_number": "TXN-832878",
+  "issue_date": "2026-11-01",
+  "due_date": null,
+  "currency": "GBP",
+  "subtotal": 29.64,
+  "tax": 5.93,
+  "total": 35.57,
+  "line_items": [
+    {
+      "description": "Pot of Tea",
+      "quantity": 1,
+      "unit_price": 3.53,
+      "amount": 3.53
+    },
+    {
+      "description": "Sparkling Water",
+      "quantity": 3,
+      "unit_price": 2.63,
+      "amount": 7.89
+    },
+    {
+      "description": "Breakfast Bap",
+      "quantity": 1,
+      "unit_price": 5.55,
+      "amount": 5.55
+    },
+    {
+      "description": "Sparkling Water",
+      "quantity": 1,
+      "unit_price": 2.76,
+      "amount": 2.76
+    },
+    {
+      "description": "Avocado Toast",
+      "quantity": 2,
+      "unit_price": 7.92,
+      "amount": 15.84
+    }
+  ]
+}

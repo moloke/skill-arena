@@ -1,0 +1,36 @@
+{
+  "vendor_name": "Ironbridge Plumbing & Heating",
+  "document_number": "#8485",
+  "issue_date": "2026-03-09",
+  "due_date": "2026-03-16",
+  "currency": "USD",
+  "subtotal": 579.01,
+  "tax": 0.0,
+  "total": 579.01,
+  "line_items": [
+    {
+      "description": "Labour (hours)",
+      "quantity": 2,
+      "unit_price": 55.81,
+      "amount": 111.62
+    },
+    {
+      "description": "Consumer unit replacement",
+      "quantity": 1,
+      "unit_price": 509.88,
+      "amount": 509.88
+    },
+    {
+      "description": "Delivery",
+      "quantity": 1,
+      "unit_price": 21.84,
+      "amount": 21.84
+    },
+    {
+      "description": "Discount (10%)",
+      "quantity": 1,
+      "unit_price": -64.33,
+      "amount": -64.33
+    }
+  ]
+}

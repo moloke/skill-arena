@@ -1,0 +1,639 @@
+[
+  {
+    "id": "jessmatth-invoice-auditor",
+    "name": "invoice-auditor",
+    "repo": "Jessmatth/invoice-auditor",
+    "path": ".",
+    "commit": "ca18aef700dff34eb6ea41c6d856beac8bf0356f",
+    "source_url": "https://github.com/Jessmatth/invoice-auditor/tree/ca18aef700df",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "invoice-auditor",
+    "install": "git clone https://github.com/Jessmatth/invoice-auditor .claude/skills/invoice-auditor",
+    "scan": {
+      "files": 16,
+      "scripts": 6,
+      "skill_md_words": 889,
+      "approx_tokens": 1200,
+      "frontmatter_name": "invoice-auditor",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "viprasol-invoice-extractor",
+    "name": "invoice-extractor",
+    "repo": "Viprasol-Tech/invoice-extractor",
+    "path": ".",
+    "commit": "0e3023808e6ec23c0f7bab8a20c744b535cb16b6",
+    "source_url": "https://github.com/Viprasol-Tech/invoice-extractor/tree/0e3023808e6e",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "invoice-extractor",
+    "install": "git clone https://github.com/Viprasol-Tech/invoice-extractor .claude/skills/invoice-extractor",
+    "scan": {
+      "files": 8,
+      "scripts": 1,
+      "skill_md_words": 1705,
+      "approx_tokens": 2301,
+      "frontmatter_name": "invoice-extractor",
+      "structure_issues": [
+        "no SKILL.md (exact filename) at skill root - found lowercase skill.md"
+      ],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "anthropic-pdf",
+    "name": "pdf (Anthropic)",
+    "repo": "anthropics/skills",
+    "path": "skills/pdf",
+    "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87/skills/pdf",
+    "runnable": true,
+    "notes": "General PDF skill, official",
+    "skill_name": "pdf",
+    "install": "npx skills add anthropics/skills --skill pdf --agent claude-code",
+    "scan": {
+      "files": 12,
+      "scripts": 8,
+      "skill_md_words": 1006,
+      "approx_tokens": 1358,
+      "frontmatter_name": "pdf",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-data-extractor",
+    "name": "data-extractor",
+    "repo": "claude-office-skills/skills",
+    "path": "data-extractor",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "source_url": "https://github.com/claude-office-skills/skills/tree/9c4c7d5cd281/data-extractor",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "data-extractor",
+    "install": "npx skills add claude-office-skills/skills --skill data-extractor --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1349,
+      "approx_tokens": 1821,
+      "frontmatter_name": "data-extractor",
+      "structure_issues": [
+        "frontmatter missing description"
+      ],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-invoice-organizer",
+    "name": "invoice-organizer",
+    "repo": "claude-office-skills/skills",
+    "path": "invoice-organizer",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "source_url": "https://github.com/claude-office-skills/skills/tree/9c4c7d5cd281/invoice-organizer",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "invoice-organizer",
+    "install": "npx skills add claude-office-skills/skills --skill invoice-organizer --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1389,
+      "approx_tokens": 1875,
+      "frontmatter_name": "Invoice Organizer",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "office-smart-ocr",
+    "name": "smart-ocr",
+    "repo": "claude-office-skills/skills",
+    "path": "smart-ocr",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "source_url": "https://github.com/claude-office-skills/skills/tree/9c4c7d5cd281/smart-ocr",
+    "runnable": true,
+    "notes": "General OCR",
+    "skill_name": "smart-ocr",
+    "install": "npx skills add claude-office-skills/skills --skill smart-ocr --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1294,
+      "approx_tokens": 1746,
+      "frontmatter_name": "smart-ocr",
+      "structure_issues": [
+        "frontmatter missing description"
+      ],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "composio-invoice-organizer",
+    "name": "invoice-organizer",
+    "repo": "ComposioHQ/awesome-claude-skills",
+    "path": "invoice-organizer",
+    "commit": "be2a406907dbc61b73e6827ded415c96139d13a2",
+    "source_url": "https://github.com/ComposioHQ/awesome-claude-skills/tree/be2a406907db/invoice-organizer",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "invoice-organizer",
+    "install": "npx skills add ComposioHQ/awesome-claude-skills --skill invoice-organizer --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1584,
+      "approx_tokens": 2138,
+      "frontmatter_name": "invoice-organizer",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "sarfraz-invoice-organizer",
+    "name": "invoice-organizer",
+    "repo": "sarfraznawaz2005/agent-skills-collection",
+    "path": "invoice-organizer",
+    "commit": "266d0cd042f25b3be236781e6fd26f489d836e54",
+    "source_url": "https://github.com/sarfraznawaz2005/agent-skills-collection/tree/266d0cd042f2/invoice-organizer",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "invoice-organizer",
+    "install": "npx skills add sarfraznawaz2005/agent-skills-collection --skill invoice-organizer --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1584,
+      "approx_tokens": 2138,
+      "frontmatter_name": "invoice-organizer",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "davila7-invoice-organizer",
+    "name": "invoice-organizer",
+    "repo": "davila7/claude-code-templates",
+    "path": "cli-tool/components/skills/productivity/invoice-organizer",
+    "commit": "3cfecfa6df0014f40035178a7fbbc5e66db47376",
+    "source_url": "https://github.com/davila7/claude-code-templates/tree/3cfecfa6df00/cli-tool/components/skills/productivity/invoice-organizer",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "invoice-organizer",
+    "install": "npx skills add davila7/claude-code-templates --skill invoice-organizer --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1589,
+      "approx_tokens": 2145,
+      "frontmatter_name": "invoice-organizer",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "microck-invoice-organizer",
+    "name": "invoice-organizer",
+    "repo": "microck/ordinary-claude-skills",
+    "path": "skills_all/invoice-organizer",
+    "commit": "1056d293d41a3a3b86518d8ab6ec0a79091ccedb",
+    "source_url": "https://github.com/microck/ordinary-claude-skills/tree/1056d293d41a/skills_all/invoice-organizer",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "invoice-organizer",
+    "install": "npx skills add microck/ordinary-claude-skills --skill invoice-organizer --agent claude-code",
+    "scan": {
+      "files": 2,
+      "scripts": 0,
+      "skill_md_words": 176,
+      "approx_tokens": 237,
+      "frontmatter_name": "invoice-organizer",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "gemini-pdf-parsing",
+    "name": "pdf-parsing",
+    "repo": "google-gemini/gemini-managed-agents-templates",
+    "path": "document-processor/skills/pdf-parsing",
+    "commit": "3cbcc8d051563d6ea5e3ba4da6c6138eb76be290",
+    "source_url": "https://github.com/google-gemini/gemini-managed-agents-templates/tree/3cbcc8d05156/document-processor/skills/pdf-parsing",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "pdf-parsing",
+    "install": "npx skills add google-gemini/gemini-managed-agents-templates --skill pdf-parsing --agent claude-code",
+    "scan": {
+      "files": 2,
+      "scripts": 1,
+      "skill_md_words": 292,
+      "approx_tokens": 394,
+      "frontmatter_name": "pdf-parsing",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "scripts/extract_to_markdown.py"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bicara-invoice-extract-id",
+    "name": "invoice-extract-id",
+    "repo": "manairalabs/bicara-skills",
+    "path": "skills/invoice-extract-id",
+    "commit": "f4c784365593a301309d1ec1fe91f3dae0277fbc",
+    "source_url": "https://github.com/manairalabs/bicara-skills/tree/f4c784365593/skills/invoice-extract-id",
+    "runnable": true,
+    "notes": "Tuned for Indonesian invoices",
+    "skill_name": "invoice-extract-id",
+    "install": "npx skills add manairalabs/bicara-skills --skill invoice-extract-id --agent claude-code",
+    "scan": {
+      "files": 3,
+      "scripts": 0,
+      "skill_md_words": 715,
+      "approx_tokens": 965,
+      "frontmatter_name": "invoice-extract-id",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "shinkoku-reading-invoice",
+    "name": "reading-invoice",
+    "repo": "kazukinagata/shinkoku",
+    "path": "skills/reading-invoice",
+    "commit": "607574d5e5ce63898b2560e083a555d074ef258d",
+    "source_url": "https://github.com/kazukinagata/shinkoku/tree/607574d5e5ce/skills/reading-invoice",
+    "runnable": true,
+    "notes": "Tuned for Japanese tax filing",
+    "skill_name": "reading-invoice",
+    "install": "npx skills add kazukinagata/shinkoku --skill reading-invoice --agent claude-code",
+    "scan": {
+      "files": 2,
+      "scripts": 0,
+      "skill_md_words": 190,
+      "approx_tokens": 256,
+      "frontmatter_name": "reading-invoice",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "dkyaz-ocr-document-processor",
+    "name": "ocr-document-processor",
+    "repo": "dkyazzentwatwa/chatgpt-skills",
+    "path": "ocr-document-processor",
+    "commit": "103b4308f65df393e76765cb1ce12395d9cf5106",
+    "source_url": "https://github.com/dkyazzentwatwa/chatgpt-skills/tree/103b4308f65d/ocr-document-processor",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "ocr-document-processor",
+    "install": "npx skills add dkyazzentwatwa/chatgpt-skills --skill ocr-document-processor --agent claude-code",
+    "scan": {
+      "files": 7,
+      "scripts": 3,
+      "skill_md_words": 178,
+      "approx_tokens": 240,
+      "frontmatter_name": "ocr-document-processor",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "scripts/ocr_processor.py"
+        }
+      ]
+    }
+  },
+  {
+    "id": "aiskillstore-receipt-scanner-master",
+    "name": "receipt-scanner-master",
+    "repo": "aiskillstore/marketplace",
+    "path": "skills/egadams/receipt-scanner-master",
+    "commit": "17359298fac96c3d3ada611c4fc9879d5397677e",
+    "source_url": "https://github.com/aiskillstore/marketplace/tree/17359298fac9/skills/egadams/receipt-scanner-master",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "receipt-scanner-master",
+    "install": "npx skills add aiskillstore/marketplace --skill receipt-scanner-master --agent claude-code",
+    "scan": {
+      "files": 2,
+      "scripts": 0,
+      "skill_md_words": 3073,
+      "approx_tokens": 4148,
+      "frontmatter_name": "receipt-scanner-master",
+      "structure_issues": [],
+      "risk": "medium",
+      "findings": [
+        {
+          "level": "medium",
+          "finding": "sends data to an external API",
+          "file": "skill-report.json"
+        },
+        {
+          "level": "medium",
+          "finding": "requires an API key or token",
+          "file": "skill-report.json"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-pdf-extraction",
+    "name": "pdf-extraction",
+    "repo": "claude-office-skills/skills",
+    "path": "pdf-extraction",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "source_url": "https://github.com/claude-office-skills/skills/tree/9c4c7d5cd281/pdf-extraction",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "pdf-extraction",
+    "install": "npx skills add claude-office-skills/skills --skill pdf-extraction --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1486,
+      "approx_tokens": 2006,
+      "frontmatter_name": "pdf-extraction",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-pdf-ocr",
+    "name": "pdf-ocr",
+    "repo": "claude-office-skills/skills",
+    "path": "pdf-ocr",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "source_url": "https://github.com/claude-office-skills/skills/tree/9c4c7d5cd281/pdf-ocr",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "pdf-ocr-extraction",
+    "install": "npx skills add claude-office-skills/skills --skill pdf-ocr-extraction --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1090,
+      "approx_tokens": 1471,
+      "frontmatter_name": "PDF OCR Extraction",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "davila7-pdf-processing-pro",
+    "name": "pdf-processing-pro",
+    "repo": "davila7/claude-code-templates",
+    "path": "cli-tool/components/skills/document-processing/pdf-processing-pro",
+    "commit": "3cfecfa6df0014f40035178a7fbbc5e66db47376",
+    "source_url": "https://github.com/davila7/claude-code-templates/tree/3cfecfa6df00/cli-tool/components/skills/document-processing/pdf-processing-pro",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "pdf-processing-pro",
+    "install": "npx skills add davila7/claude-code-templates --skill pdf-processing-pro --agent claude-code",
+    "scan": {
+      "files": 5,
+      "scripts": 1,
+      "skill_md_words": 876,
+      "approx_tokens": 1182,
+      "frontmatter_name": "pdf-processing-pro",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "OCR.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "expensesnap",
+    "name": "expensesnap",
+    "repo": "aiskillstore/marketplace",
+    "path": "skills/falconprojectai-arch/expensesnap",
+    "commit": "17359298fac96c3d3ada611c4fc9879d5397677e",
+    "source_url": "https://github.com/aiskillstore/marketplace/tree/17359298fac9/skills/falconprojectai-arch/expensesnap",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "expensesnap",
+    "install": "npx skills add aiskillstore/marketplace --skill expensesnap --agent claude-code",
+    "scan": {
+      "files": 2,
+      "scripts": 0,
+      "skill_md_words": 185,
+      "approx_tokens": 249,
+      "frontmatter_name": "expensesnap",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "letta-pdf",
+    "name": "pdf (Letta)",
+    "repo": "letta-ai/skills",
+    "path": "tools/pdf",
+    "commit": "6785511e7d3913d9ec598435a77ae637cd45fc89",
+    "source_url": "https://github.com/letta-ai/skills/tree/6785511e7d39/tools/pdf",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "pdf",
+    "install": "npx skills add letta-ai/skills --skill pdf --agent claude-code",
+    "scan": {
+      "files": 5,
+      "scripts": 0,
+      "skill_md_words": 373,
+      "approx_tokens": 503,
+      "frontmatter_name": "pdf",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "paddle-ocr",
+    "name": "ocr (PaddleOCR)",
+    "repo": "mr-shaper/opencode-skills-paddle-ocr",
+    "path": ".",
+    "commit": "4f8c3acff6cb6238ea3fe74828d4caa3bdd8511c",
+    "source_url": "https://github.com/mr-shaper/opencode-skills-paddle-ocr/tree/4f8c3acff6cb",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "ocr",
+    "install": "git clone https://github.com/mr-shaper/opencode-skills-paddle-ocr .claude/skills/ocr",
+    "scan": {
+      "files": 10,
+      "scripts": 2,
+      "skill_md_words": 144,
+      "approx_tokens": 194,
+      "frontmatter_name": "ocr",
+      "structure_issues": [],
+      "risk": "medium",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "README_CN.md"
+        },
+        {
+          "level": "medium",
+          "finding": "sends data to an external API",
+          "file": "scripts/ocr.py"
+        },
+        {
+          "level": "low",
+          "finding": "reads environment variables",
+          "file": "scripts/ocr.py"
+        }
+      ]
+    }
+  },
+  {
+    "id": "iterationlayer-extract-invoice-data",
+    "name": "extract-invoice-data",
+    "repo": "iterationlayer/skills",
+    "path": "skills/extract-invoice-data",
+    "commit": "6205f3fbbdf77317e28b4efbed87d257b926387d",
+    "source_url": "https://github.com/iterationlayer/skills/tree/6205f3fbbdf7/skills/extract-invoice-data",
+    "runnable": false,
+    "notes": "Needs Iteration Layer API key",
+    "skill_name": "extract-invoice-data",
+    "install": "npx skills add iterationlayer/skills --skill extract-invoice-data --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1083,
+      "approx_tokens": 1462,
+      "frontmatter_name": "extract-invoice-data",
+      "structure_issues": [],
+      "risk": "medium",
+      "findings": [
+        {
+          "level": "medium",
+          "finding": "sends data to an external API",
+          "file": "SKILL.md"
+        },
+        {
+          "level": "medium",
+          "finding": "requires an API key or token",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "deepread-invoice",
+    "name": "invoice (DeepRead)",
+    "repo": "deepread-tech/skills",
+    "path": "skills/invoice",
+    "commit": "0354118f00f792673e31c281e7c24b6f708aae05",
+    "source_url": "https://github.com/deepread-tech/skills/tree/0354118f00f7/skills/invoice",
+    "runnable": false,
+    "notes": "Needs DeepRead API key",
+    "skill_name": "deepread-invoice",
+    "install": "npx skills add deepread-tech/skills --skill deepread-invoice --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1197,
+      "approx_tokens": 1615,
+      "frontmatter_name": "deepread-invoice",
+      "structure_issues": [],
+      "risk": "medium",
+      "findings": [
+        {
+          "level": "medium",
+          "finding": "sends data to an external API",
+          "file": "SKILL.md"
+        },
+        {
+          "level": "medium",
+          "finding": "requires an API key or token",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "laiye-adp-invoice",
+    "name": "adp-global-invoice-extraction",
+    "repo": "Laiye-ADP/adp-skills",
+    "path": "adp-global-invoice-extraction-free",
+    "commit": "b155301e21239c0e7ce6edd7c5363c96203f627a",
+    "source_url": "https://github.com/Laiye-ADP/adp-skills/tree/b155301e2123/adp-global-invoice-extraction-free",
+    "runnable": false,
+    "notes": "Needs Laiye ADP account",
+    "skill_name": "adp-global-invoice-extraction-free",
+    "install": "npx skills add Laiye-ADP/adp-skills --skill adp-global-invoice-extraction-free --agent claude-code",
+    "scan": {
+      "files": 4,
+      "scripts": 0,
+      "skill_md_words": 1683,
+      "approx_tokens": 2272,
+      "frontmatter_name": "adp-global-invoice-extraction-free",
+      "structure_issues": [],
+      "risk": "medium",
+      "findings": [
+        {
+          "level": "medium",
+          "finding": "sends data to an external API",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  }
+]

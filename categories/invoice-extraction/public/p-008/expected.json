@@ -1,0 +1,54 @@
+{
+  "vendor_name": "Redkite Data Labs SARL",
+  "document_number": "INV-2026-8090",
+  "issue_date": "2026-05-16",
+  "due_date": "2026-05-23",
+  "currency": "EUR",
+  "subtotal": 36586.94,
+  "tax": 6951.52,
+  "total": 43538.46,
+  "line_items": [
+    {
+      "description": "User seats",
+      "quantity": 1,
+      "unit_price": 20.56,
+      "amount": 20.56
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier",
+      "quantity": 3,
+      "unit_price": 1133.4,
+      "amount": 3400.2
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier",
+      "quantity": 10,
+      "unit_price": 1834.77,
+      "amount": 18347.7
+    },
+    {
+      "description": "Data migration",
+      "quantity": 4,
+      "unit_price": 1081.26,
+      "amount": 4325.04
+    },
+    {
+      "description": "Data migration",
+      "quantity": 2,
+      "unit_price": 817.48,
+      "amount": 1634.96
+    },
+    {
+      "description": "Implementation services (hours)",
+      "quantity": 3,
+      "unit_price": 82.84,
+      "amount": 248.52
+    },
+    {
+      "description": "Custom dashboard build",
+      "quantity": 4,
+      "unit_price": 2152.49,
+      "amount": 8609.96
+    }
+  ]
+}

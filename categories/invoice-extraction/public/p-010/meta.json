@@ -1,0 +1,11 @@
+{
+  "id": "p-010",
+  "template": "us_invoice",
+  "variant": "image",
+  "difficulty": "medium",
+  "input": "input/photo.jpg",
+  "kind": "invoice",
+  "n_lines": 4,
+  "number_style": "uk",
+  "date_style": "iso"
+}

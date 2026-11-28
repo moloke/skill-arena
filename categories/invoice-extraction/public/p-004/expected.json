@@ -1,0 +1,54 @@
+{
+  "vendor_name": "Silverline Cloud Systems GmbH",
+  "document_number": "96260",
+  "issue_date": "2026-06-27",
+  "due_date": "2026-07-04",
+  "currency": "EUR",
+  "subtotal": 68125.4,
+  "tax": 6812.54,
+  "total": 74937.94,
+  "line_items": [
+    {
+      "description": "Support plan - monthly",
+      "quantity": 1,
+      "unit_price": 92.46,
+      "amount": 92.46
+    },
+    {
+      "description": "Data migration",
+      "quantity": 1,
+      "unit_price": 2342.27,
+      "amount": 2342.27
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier",
+      "quantity": 4,
+      "unit_price": 2306.13,
+      "amount": 9224.52
+    },
+    {
+      "description": "User seats",
+      "quantity": 1,
+      "unit_price": 13.71,
+      "amount": 13.71
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier",
+      "quantity": 12,
+      "unit_price": 2855.16,
+      "amount": 34261.92
+    },
+    {
+      "description": "Custom dashboard build",
+      "quantity": 12,
+      "unit_price": 656.77,
+      "amount": 7881.24
+    },
+    {
+      "description": "Data migration",
+      "quantity": 12,
+      "unit_price": 1192.44,
+      "amount": 14309.28
+    }
+  ]
+}

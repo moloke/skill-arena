@@ -1,0 +1,11 @@
+{
+  "id": "p-007",
+  "template": "receipt",
+  "variant": "image",
+  "difficulty": "medium",
+  "input": "input/photo.jpg",
+  "kind": "receipt",
+  "n_lines": 2,
+  "number_style": "uk",
+  "date_style": "long_uk"
+}

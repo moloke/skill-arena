@@ -1,0 +1,14 @@
+{
+  "id": "invoice-extraction",
+  "name": "Invoice & receipt extraction",
+  "summary": "Turn invoices and receipts (digital PDFs, scanned PDFs and phone-style images) into structured JSON.",
+  "version": "0.1.0",
+  "prompt": "Extract the data from the document at `{input_path}` and save it as `output.json` in the current directory. The JSON must follow the schema in `schema.json`. Use ISO dates (YYYY-MM-DD), ISO currency codes, and plain numbers (no currency symbols or thousands separators). Do not ask questions; do the extraction and write the file.",
+  "output_file": "output.json",
+  "scoring": {
+    "header_weight": 0.6,
+    "line_items_weight": 0.4,
+    "numeric_tolerance": 0.011,
+    "header_fields": ["vendor_name", "document_number", "issue_date", "due_date", "currency", "subtotal", "tax", "total"]
+  }
+}

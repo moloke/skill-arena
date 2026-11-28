@@ -1,0 +1,24 @@
+{
+  "vendor_name": "Granite Advisory Co.",
+  "document_number": "76876",
+  "issue_date": "2026-02-08",
+  "due_date": "2026-04-09",
+  "currency": "USD",
+  "subtotal": 5419.8,
+  "tax": 447.13,
+  "total": 5866.93,
+  "line_items": [
+    {
+      "description": "Advisory services - November",
+      "quantity": 1,
+      "unit_price": 5358.83,
+      "amount": 5358.83
+    },
+    {
+      "description": "Expenses - travel",
+      "quantity": 1,
+      "unit_price": 60.97,
+      "amount": 60.97
+    }
+  ]
+}

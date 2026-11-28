@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Extracted invoice or receipt",
+  "type": "object",
+  "required": ["vendor_name", "document_number", "issue_date", "due_date", "currency", "subtotal", "tax", "total", "line_items"],
+  "additionalProperties": true,
+  "properties": {
+    "vendor_name": {"type": "string", "description": "Legal or trading name of the business that issued the document"},
+    "document_number": {"type": ["string", "null"], "description": "Invoice number or receipt/transaction number exactly as printed"},
+    "issue_date": {"type": "string", "description": "Issue date in ISO format YYYY-MM-DD"},
+    "due_date": {"type": ["string", "null"], "description": "Payment due date in ISO format YYYY-MM-DD, or null if not printed"},
+    "currency": {"type": "string", "description": "ISO 4217 currency code, e.g. GBP, EUR, USD"},
+    "subtotal": {"type": "number", "description": "Total before tax (after any discounts and shipping, as printed)"},
+    "tax": {"type": "number", "description": "Total tax amount (VAT/sales tax). 0 if none"},
+    "total": {"type": "number", "description": "Final amount payable"},
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["description", "quantity", "unit_price", "amount"],
+        "properties": {
+          "description": {"type": "string"},
+          "quantity": {"type": "number"},
+          "unit_price": {"type": "number"},
+          "amount": {"type": "number", "description": "Line total = quantity x unit_price"}
+        }
+      }
+    }
+  }
+}

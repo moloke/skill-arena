@@ -1,0 +1,24 @@
+{
+  "vendor_name": "Blue Heron Deli LLP",
+  "document_number": "R30472",
+  "issue_date": "2026-03-24",
+  "due_date": null,
+  "currency": "GBP",
+  "subtotal": 11.17,
+  "tax": 0.56,
+  "total": 11.73,
+  "line_items": [
+    {
+      "description": "Breakfast Bap",
+      "quantity": 1,
+      "unit_price": 6.73,
+      "amount": 6.73
+    },
+    {
+      "description": "Breakfast Bap",
+      "quantity": 1,
+      "unit_price": 5.0,
+      "amount": 5.0
+    }
+  ]
+}

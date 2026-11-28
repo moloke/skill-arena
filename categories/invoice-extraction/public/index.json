@@ -1,0 +1,138 @@
+{
+  "seed_hint": 20261128,
+  "count": 12,
+  "tasks": [
+    {
+      "id": "p-001",
+      "template": "classic",
+      "variant": "pdf",
+      "difficulty": "easy",
+      "input": "input/document.pdf",
+      "kind": "invoice",
+      "n_lines": 7,
+      "number_style": "uk",
+      "date_style": "long_uk"
+    },
+    {
+      "id": "p-002",
+      "template": "modern",
+      "variant": "pdf",
+      "difficulty": "easy",
+      "input": "input/document.pdf",
+      "kind": "invoice",
+      "n_lines": 1,
+      "number_style": "uk",
+      "date_style": "short"
+    },
+    {
+      "id": "p-003",
+      "template": "us_invoice",
+      "variant": "pdf",
+      "difficulty": "easy",
+      "input": "input/document.pdf",
+      "kind": "invoice",
+      "n_lines": 7,
+      "number_style": "uk",
+      "date_style": "us"
+    },
+    {
+      "id": "p-004",
+      "template": "modern_eu",
+      "variant": "pdf",
+      "difficulty": "medium",
+      "input": "input/document.pdf",
+      "kind": "invoice",
+      "n_lines": 7,
+      "number_style": "eu",
+      "date_style": "iso"
+    },
+    {
+      "id": "p-005",
+      "template": "receipt",
+      "variant": "pdf",
+      "difficulty": "easy",
+      "input": "input/document.pdf",
+      "kind": "receipt",
+      "n_lines": 5,
+      "number_style": "uk",
+      "date_style": "short"
+    },
+    {
+      "id": "p-006",
+      "template": "classic",
+      "variant": "scan_pdf",
+      "difficulty": "medium",
+      "input": "input/scan.pdf",
+      "kind": "invoice",
+      "n_lines": 8,
+      "number_style": "uk",
+      "date_style": "long_uk"
+    },
+    {
+      "id": "p-007",
+      "template": "receipt",
+      "variant": "image",
+      "difficulty": "medium",
+      "input": "input/photo.jpg",
+      "kind": "receipt",
+      "n_lines": 2,
+      "number_style": "uk",
+      "date_style": "long_uk"
+    },
+    {
+      "id": "p-008",
+      "template": "modern_eu",
+      "variant": "scan_pdf",
+      "difficulty": "hard",
+      "input": "input/scan.pdf",
+      "kind": "invoice",
+      "n_lines": 7,
+      "number_style": "eu",
+      "date_style": "eu_dot"
+    },
+    {
+      "id": "p-009",
+      "template": "multipage",
+      "variant": "pdf",
+      "difficulty": "hard",
+      "input": "input/document.pdf",
+      "kind": "invoice",
+      "n_lines": 45,
+      "number_style": "eu",
+      "date_style": "iso"
+    },
+    {
+      "id": "p-010",
+      "template": "us_invoice",
+      "variant": "image",
+      "difficulty": "medium",
+      "input": "input/photo.jpg",
+      "kind": "invoice",
+      "n_lines": 4,
+      "number_style": "uk",
+      "date_style": "iso"
+    },
+    {
+      "id": "p-011",
+      "template": "multipage",
+      "variant": "scan_pdf",
+      "difficulty": "hard",
+      "input": "input/scan.pdf",
+      "kind": "invoice",
+      "n_lines": 34,
+      "number_style": "uk",
+      "date_style": "uk"
+    },
+    {
+      "id": "p-012",
+      "template": "modern",
+      "variant": "image",
+      "difficulty": "medium",
+      "input": "input/photo.jpg",
+      "kind": "invoice",
+      "n_lines": 2,
+      "number_style": "uk",
+      "date_style": "long_us"
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "vendor_name": "Ironbridge Web Studio SARL",
+  "document_number": "#2525",
+  "issue_date": "2026-08-31",
+  "due_date": "2026-09-07",
+  "currency": "EUR",
+  "subtotal": 166030.01,
+  "tax": 31545.7,
+  "total": 197575.71,
+  "line_items": [
+    {
+      "description": "Data migration [Ref 1670]",
+      "quantity": 1,
+      "unit_price": 2325.69,
+      "amount": 2325.69
+    },
+    {
+      "description": "Support plan - monthly [SKU 8167]",
+      "quantity": 1,
+      "unit_price": 586.01,
+      "amount": 586.01
+    },
+    {
+      "description": "Implementation services (hours) [Job 1281]",
+      "quantity": 8,
+      "unit_price": 74.8,
+      "amount": 598.4
+    },
+    {
+      "description": "API usage overage [SKU 5838]",
+      "quantity": 4,
+      "unit_price": 43.27,
+      "amount": 173.08
+    },
+    {
+      "description": "Data migration [Job 5474]",
+      "quantity": 20,
+      "unit_price": 1718.97,
+      "amount": 34379.4
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier [SKU 9177]",
+      "quantity": 3,
+      "unit_price": 3948.5,
+      "amount": 11845.5
+    },
+    {
+      "description": "API usage overage [Ref 5766]",
+      "quantity": 1,
+      "unit_price": 128.46,
+      "amount": 128.46
+    },
+    {
+      "description": "Data migration [Ref 7362]",
+      "quantity": 1,
+      "unit_price": 2125.64,
+      "amount": 2125.64
+    },
+    {
+      "description": "Custom dashboard build [Ref 3613]",
+      "quantity": 1,
+      "unit_price": 2460.69,
+      "amount": 2460.69
+    },
+    {
+      "description": "User seats [Job 2685]",
+      "quantity": 12,
+      "unit_price": 8.32,
+      "amount": 99.84
+    },
+    {
+      "description": "Support plan - monthly [SKU 2271]",
+      "quantity": 1,
+      "unit_price": 141.23,
+      "amount": 141.23
+    },
+    {
+      "description": "Support plan - monthly [Ref 1799]",
+      "quantity": 3,
+      "unit_price": 81.52,
+      "amount": 244.56
+    },
+    {
+      "description": "Data migration [SKU 3736]",
+      "quantity": 1,
+      "unit_price": 1772.55,
+      "amount": 1772.55
+    },
+    {
+      "description": "Support plan - monthly [Job 2892]",
+      "quantity": 1,
+      "unit_price": 408.59,
+      "amount": 408.59
+    },
+    {
+      "description": "API usage overage [SKU 1005]",
+      "quantity": 20,
+      "unit_price": 308.41,
+      "amount": 6168.2
+    },
+    {
+      "description": "API usage overage [Ref 4400]",
+      "quantity": 1,
+      "unit_price": 215.56,
+      "amount": 215.56
+    },
+    {
+      "description": "Data migration [Job 1608]",
+      "quantity": 5,
+      "unit_price": 666.32,
+      "amount": 3331.6
+    },
+    {
+      "description": "API usage overage [Job 3966]",
+      "quantity": 10,
+      "unit_price": 48.61,
+      "amount": 486.1
+    },
+    {
+      "description": "User seats [SKU 7988]",
+      "quantity": 5,
+      "unit_price": 13.27,
+      "amount": 66.35
+    },
+    {
+      "description": "User seats [Job 3158]",
+      "quantity": 4,
+      "unit_price": 35.91,
+      "amount": 143.64
+    },
+    {
+      "description": "API usage overage [Job 5267]",
+      "quantity": 4,
+      "unit_price": 245.58,
+      "amount": 982.32
+    },
+    {
+      "description": "Custom dashboard build [Ref 7637]",
+      "quantity": 1,
+      "unit_price": 957.57,
+      "amount": 957.57
+    },
+    {
+      "description": "API usage overage [Job 7648]",
+      "quantity": 4,
+      "unit_price": 328.77,
+      "amount": 1315.08
+    },
+    {
+      "description": "Support plan - monthly [Ref 9820]",
+      "quantity": 2,
+      "unit_price": 391.92,
+      "amount": 783.84
+    },
+    {
+      "description": "Data migration [Ref 9826]",
+      "quantity": 2,
+      "unit_price": 696.49,
+      "amount": 1392.98
+    },
+    {
+      "description": "Data migration [SKU 1953]",
+      "quantity": 2,
+      "unit_price": 1458.22,
+      "amount": 2916.44
+    },
+    {
+      "description": "Implementation services (hours) [Ref 9194]",
+      "quantity": 2,
+      "unit_price": 101.57,
+      "amount": 203.14
+    },
+    {
+      "description": "Support plan - monthly [Ref 8298]",
+      "quantity": 12,
+      "unit_price": 323.6,
+      "amount": 3883.2
+    },
+    {
+      "description": "Support plan - monthly [SKU 7594]",
+      "quantity": 1,
+      "unit_price": 323.5,
+      "amount": 323.5
+    },
+    {
+      "description": "Data migration [Ref 1748]",
+      "quantity": 5,
+      "unit_price": 2429.92,
+      "amount": 12149.6
+    },
+    {
+      "description": "Implementation services (hours) [Ref 1387]",
+      "quantity": 1.5,
+      "unit_price": 78.88,
+      "amount": 118.32
+    },
+    {
+      "description": "Support plan - monthly [Job 2027]",
+      "quantity": 4,
+      "unit_price": 298.31,
+      "amount": 1193.24
+    },
+    {
+      "description": "Data migration [Ref 4519]",
+      "quantity": 12,
+      "unit_price": 1363.39,
+      "amount": 16360.68
+    },
+    {
+      "description": "Implementation services (hours) [Ref 1115]",
+      "quantity": 0.5,
+      "unit_price": 81.41,
+      "amount": 40.7
+    },
+    {
+      "description": "Custom dashboard build [SKU 3426]",
+      "quantity": 10,
+      "unit_price": 2631.49,
+      "amount": 26314.9
+    },
+    {
+      "description": "Implementation services (hours) [Ref 1514]",
+      "quantity": 7.5,
+      "unit_price": 142.53,
+      "amount": 1068.97
+    },
+    {
+      "description": "Support plan - monthly [SKU 5263]",
+      "quantity": 5,
+      "unit_price": 376.28,
+      "amount": 1881.4
+    },
+    {
+      "description": "Custom dashboard build [SKU 8862]",
+      "quantity": 1,
+      "unit_price": 2329.13,
+      "amount": 2329.13
+    },
+    {
+      "description": "Data migration [Ref 3308]",
+      "quantity": 5,
+      "unit_price": 1451.94,
+      "amount": 7259.7
+    },
+    {
+      "description": "API usage overage [SKU 8047]",
+      "quantity": 3,
+      "unit_price": 113.75,
+      "amount": 341.25
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier [SKU 7719]",
+      "quantity": 1,
+      "unit_price": 2729.04,
+      "amount": 2729.04
+    },
+    {
+      "description": "Implementation services (hours) [Job 8025]",
+      "quantity": 7.5,
+      "unit_price": 94.93,
+      "amount": 711.98
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier [SKU 5876]",
+      "quantity": 5,
+      "unit_price": 962.25,
+      "amount": 4811.25
+    },
+    {
+      "description": "Custom dashboard build [Job 1642]",
+      "quantity": 1,
+      "unit_price": 1426.59,
+      "amount": 1426.59
+    },
+    {
+      "description": "Custom dashboard build [Job 3174]",
+      "quantity": 5,
+      "unit_price": 1366.82,
+      "amount": 6834.1
+    }
+  ]
+}

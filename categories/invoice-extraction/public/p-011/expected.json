@@ -1,0 +1,216 @@
+{
+  "vendor_name": "Lumen Plumbing & Heating LLP",
+  "document_number": "#8317",
+  "issue_date": "2026-03-02",
+  "due_date": "2026-03-09",
+  "currency": "GBP",
+  "subtotal": 14150.37,
+  "tax": 2830.07,
+  "total": 16980.44,
+  "line_items": [
+    {
+      "description": "Timber decking boards [Job 9495]",
+      "quantity": 1,
+      "unit_price": 25.61,
+      "amount": 25.61
+    },
+    {
+      "description": "Waste disposal [Ref 9752]",
+      "quantity": 3,
+      "unit_price": 30.89,
+      "amount": 92.67
+    },
+    {
+      "description": "Copper pipe 15mm (3m) [Ref 8025]",
+      "quantity": 12,
+      "unit_price": 8.94,
+      "amount": 107.28
+    },
+    {
+      "description": "Copper pipe 15mm (3m) [Job 2369]",
+      "quantity": 2,
+      "unit_price": 19.04,
+      "amount": 38.08
+    },
+    {
+      "description": "Oak skirting board 2.4m [Job 9973]",
+      "quantity": 4,
+      "unit_price": 22.28,
+      "amount": 89.12
+    },
+    {
+      "description": "Copper pipe 15mm (3m) [Ref 6293]",
+      "quantity": 2,
+      "unit_price": 18.39,
+      "amount": 36.78
+    },
+    {
+      "description": "Consumer unit replacement [Job 9383]",
+      "quantity": 1,
+      "unit_price": 424.12,
+      "amount": 424.12
+    },
+    {
+      "description": "Call-out charge [Job 4932]",
+      "quantity": 2,
+      "unit_price": 50.63,
+      "amount": 101.26
+    },
+    {
+      "description": "Consumer unit replacement [SKU 6242]",
+      "quantity": 12,
+      "unit_price": 297.01,
+      "amount": 3564.12
+    },
+    {
+      "description": "Timber decking boards [Ref 4498]",
+      "quantity": 1,
+      "unit_price": 36.48,
+      "amount": 36.48
+    },
+    {
+      "description": "Copper pipe 15mm (3m) [Ref 2964]",
+      "quantity": 10,
+      "unit_price": 12.49,
+      "amount": 124.9
+    },
+    {
+      "description": "Labour (hours) [Ref 6777]",
+      "quantity": 0.5,
+      "unit_price": 33.75,
+      "amount": 16.88
+    },
+    {
+      "description": "Copper pipe 15mm (3m) [Ref 6405]",
+      "quantity": 4,
+      "unit_price": 9.04,
+      "amount": 36.16
+    },
+    {
+      "description": "Consumer unit replacement [SKU 7924]",
+      "quantity": 1,
+      "unit_price": 262.09,
+      "amount": 262.09
+    },
+    {
+      "description": "Consumer unit replacement [SKU 2365]",
+      "quantity": 2,
+      "unit_price": 516.98,
+      "amount": 1033.96
+    },
+    {
+      "description": "Copper pipe 15mm (3m) [Ref 2505]",
+      "quantity": 5,
+      "unit_price": 22.88,
+      "amount": 114.4
+    },
+    {
+      "description": "Oak skirting board 2.4m [Ref 7587]",
+      "quantity": 12,
+      "unit_price": 27.9,
+      "amount": 334.8
+    },
+    {
+      "description": "Waste disposal [SKU 6033]",
+      "quantity": 3,
+      "unit_price": 41.16,
+      "amount": 123.48
+    },
+    {
+      "description": "Consumer unit replacement [Job 6585]",
+      "quantity": 1,
+      "unit_price": 313.35,
+      "amount": 313.35
+    },
+    {
+      "description": "Waste disposal [Ref 5623]",
+      "quantity": 10,
+      "unit_price": 119.44,
+      "amount": 1194.4
+    },
+    {
+      "description": "Call-out charge [Ref 3199]",
+      "quantity": 1,
+      "unit_price": 76.2,
+      "amount": 76.2
+    },
+    {
+      "description": "Skip hire [SKU 1317]",
+      "quantity": 5,
+      "unit_price": 242.13,
+      "amount": 1210.65
+    },
+    {
+      "description": "Call-out charge [SKU 4061]",
+      "quantity": 20,
+      "unit_price": 67.37,
+      "amount": 1347.4
+    },
+    {
+      "description": "Call-out charge [SKU 7046]",
+      "quantity": 1,
+      "unit_price": 44.44,
+      "amount": 44.44
+    },
+    {
+      "description": "Waste disposal [SKU 9500]",
+      "quantity": 4,
+      "unit_price": 78.83,
+      "amount": 315.32
+    },
+    {
+      "description": "Call-out charge [SKU 5361]",
+      "quantity": 20,
+      "unit_price": 53.3,
+      "amount": 1066.0
+    },
+    {
+      "description": "Consumer unit replacement [Ref 5799]",
+      "quantity": 2,
+      "unit_price": 549.17,
+      "amount": 1098.34
+    },
+    {
+      "description": "Timber decking boards [Ref 8727]",
+      "quantity": 4,
+      "unit_price": 37.43,
+      "amount": 149.72
+    },
+    {
+      "description": "Copper pipe 15mm (3m) [Job 7812]",
+      "quantity": 1,
+      "unit_price": 22.72,
+      "amount": 22.72
+    },
+    {
+      "description": "Timber decking boards [Job 5461]",
+      "quantity": 3,
+      "unit_price": 39.08,
+      "amount": 117.24
+    },
+    {
+      "description": "Oak skirting board 2.4m [Ref 5506]",
+      "quantity": 10,
+      "unit_price": 19.93,
+      "amount": 199.3
+    },
+    {
+      "description": "Oak skirting board 2.4m [Job 6110]",
+      "quantity": 5,
+      "unit_price": 38.57,
+      "amount": 192.85
+    },
+    {
+      "description": "Call-out charge [Ref 2612]",
+      "quantity": 4,
+      "unit_price": 57.18,
+      "amount": 228.72
+    },
+    {
+      "description": "Delivery",
+      "quantity": 1,
+      "unit_price": 11.53,
+      "amount": 11.53
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "p-002",
+  "template": "modern",
+  "variant": "pdf",
+  "difficulty": "easy",
+  "input": "input/document.pdf",
+  "kind": "invoice",
+  "n_lines": 1,
+  "number_style": "uk",
+  "date_style": "short"
+}

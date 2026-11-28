@@ -1,0 +1,54 @@
+{
+  "vendor_name": "Northwind Web Studio GmbH",
+  "document_number": "57009",
+  "issue_date": "2026-10-08",
+  "due_date": "2026-10-15",
+  "currency": "EUR",
+  "subtotal": 17107.43,
+  "tax": 1710.74,
+  "total": 18818.17,
+  "line_items": [
+    {
+      "description": "User seats",
+      "quantity": 20,
+      "unit_price": 34.71,
+      "amount": 694.2
+    },
+    {
+      "description": "Support plan - monthly",
+      "quantity": 1,
+      "unit_price": 174.68,
+      "amount": 174.68
+    },
+    {
+      "description": "User seats",
+      "quantity": 5,
+      "unit_price": 21.42,
+      "amount": 107.1
+    },
+    {
+      "description": "Support plan - monthly",
+      "quantity": 4,
+      "unit_price": 140.92,
+      "amount": 563.68
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier",
+      "quantity": 4,
+      "unit_price": 3832.99,
+      "amount": 15331.96
+    },
+    {
+      "description": "Implementation services (hours)",
+      "quantity": 2,
+      "unit_price": 98.24,
+      "amount": 196.48
+    },
+    {
+      "description": "Delivery",
+      "quantity": 1,
+      "unit_price": 39.33,
+      "amount": 39.33
+    }
+  ]
+}

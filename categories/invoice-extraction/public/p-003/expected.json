@@ -1,0 +1,54 @@
+{
+  "vendor_name": "Highgate Data Labs Inc.",
+  "document_number": "HI148/10",
+  "issue_date": "2026-10-24",
+  "due_date": "2026-12-23",
+  "currency": "USD",
+  "subtotal": 47782.55,
+  "tax": 3942.06,
+  "total": 51724.61,
+  "line_items": [
+    {
+      "description": "Custom dashboard build",
+      "quantity": 5,
+      "unit_price": 2749.82,
+      "amount": 13749.1
+    },
+    {
+      "description": "Data migration",
+      "quantity": 1,
+      "unit_price": 2307.42,
+      "amount": 2307.42
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier",
+      "quantity": 5,
+      "unit_price": 2092.84,
+      "amount": 10464.2
+    },
+    {
+      "description": "Annual SaaS licence - Pro tier",
+      "quantity": 5,
+      "unit_price": 2180.34,
+      "amount": 10901.7
+    },
+    {
+      "description": "Custom dashboard build",
+      "quantity": 1,
+      "unit_price": 1260.66,
+      "amount": 1260.66
+    },
+    {
+      "description": "Support plan - monthly",
+      "quantity": 20,
+      "unit_price": 404.24,
+      "amount": 8084.8
+    },
+    {
+      "description": "Data migration",
+      "quantity": 1,
+      "unit_price": 1014.67,
+      "amount": 1014.67
+    }
+  ]
+}

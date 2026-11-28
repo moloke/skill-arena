@@ -1,0 +1,11 @@
+{
+  "id": "p-009",
+  "template": "multipage",
+  "variant": "pdf",
+  "difficulty": "hard",
+  "input": "input/document.pdf",
+  "kind": "invoice",
+  "n_lines": 45,
+  "number_style": "eu",
+  "date_style": "iso"
+}

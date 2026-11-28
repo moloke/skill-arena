@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Arena Leaderboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an independent results bulletin, sober and exact
+   IDEA a central-bank style results sheet: finding up top, the ranked board, a ruled column of figures
+   PICTURE the board itself: one HTML row per skill, a bar per row (score, or context cost before scoring), baseline marked
+   COLOUR white ground, ink #14161a, deep teal #0b5d63 leading the marks, warm red for problems; night #0d1416
+   TYPE Libre Caslon Text for titles and big figures + Inter for everything else
+   LAYOUT title across the top; two-thirds board, one-third figures; stacks below 900px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e7ecec);--soft:light-dark(#5b6168,#9aa6a8);--rule:light-dark(#e3e5e8,#24302f);--teal:light-dark(#0b5d63,#4fb3b9);--tealbg:light-dark(#e6f0f0,#13292a);--red:light-dark(#a3271d,#ff8a7a);--redbg:light-dark(#fbecea,#2c1715);--amber:light-dark(#7a5300,#e8bf6a);--amberbg:light-dark(#fbf3e0,#2a2312);--panel:light-dark(#f6f7f7,#121c1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--teal)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding-block:clamp(28px,4vw,56px)}
+.demo{background:var(--red);color:var(--bg);text-align:center;font-weight:600;padding:10px 16px}
+header.top{border-bottom:3px solid var(--ink)}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;align-items:baseline;padding-block:18px 14px}
+.brand{font:700 20px/1 'Libre Caslon Text',Georgia,serif}
+.mast .meta{color:var(--soft);font-size:14px}
+h1{font:400 clamp(30px,4.2vw,48px)/1.08 'Libre Caslon Text',Georgia,serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance;max-width:26ch}
+.lede{font-size:17px;color:var(--soft);max-width:62ch;margin:0}
+h2{font:400 clamp(24px,2.6vw,32px)/1.15 'Libre Caslon Text',Georgia,serif;letter-spacing:-.01em;margin:0 0 10px;text-wrap:balance}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+aside{padding-top:6px}
+.boardhead{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:8px;font-size:14px;color:var(--soft)}
+.boardhead b{color:var(--ink);font-weight:600}
+.board{position:relative}
+.row{display:grid;grid-template-columns:2.2em minmax(0,1.1fr) minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--rule);cursor:pointer}
+.row:hover{background:var(--panel)}
+.row:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.rank{font:400 18px/1 'Libre Caslon Text',Georgia,serif;color:var(--soft);text-align:right;font-variant-numeric:tabular-nums}
+.nm{font-weight:600;line-height:1.25}
+.repo{display:block;color:var(--soft);font-size:13px;font-weight:400;overflow-wrap:anywhere}
+.track{position:relative;height:14px;background:var(--panel);border-radius:2px}
+.bar{position:absolute;left:0;top:0;bottom:0;background:var(--teal);border-radius:2px}
+.bar.off{background:color-mix(in srgb,var(--soft) 45%,transparent)}
+.base{position:absolute;top:-6px;bottom:-6px;width:0;border-left:2px dashed var(--ink)}
+.val{font:600 15px/1 Inter,sans-serif;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;min-width:4.6em}
+.val small{display:block;font-weight:400;color:var(--soft);font-size:13px;margin-top:3px}
+.flags{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:6px}
+.flag{font-size:13px;line-height:1.3;padding:2px 8px;border-radius:3px;background:var(--panel);color:var(--soft)}
+.flag.dup{background:var(--amberbg);color:var(--amber)}
+.flag.ext,.flag.risk{background:var(--redbg);color:var(--red)}
+.flag.meta{background:var(--amberbg);color:var(--amber)}
+.detail{grid-column:2/-1;display:none;font-size:14px;color:var(--soft);padding-top:6px}
+.row.open .detail{display:block}
+.detail code{background:var(--panel);padding:2px 6px;border-radius:3px;color:var(--ink);font-size:13px;overflow-wrap:anywhere}
+.copy{margin-left:6px;font:500 13px Inter,sans-serif;min-height:32px;padding:4px 10px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:4px;cursor:pointer}
+.copy:focus-visible{outline:2px solid var(--teal)}
+.legend{font-size:13px;color:var(--soft);margin-top:10px}
+.figs{border-top:3px solid var(--ink)}
+.fig{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--rule)}
+.fig .n{font:400 clamp(28px,3vw,36px)/1 'Libre Caslon Text',Georgia,serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.fig .l{font-size:14px;color:var(--soft)}
+.fig .l b{display:block;color:var(--ink);font-weight:600;font-size:15px}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.thumbs figure{margin:0}
+.thumbs .img{background:var(--panel);border:1px solid var(--rule);aspect-ratio:3/4;display:flex;align-items:flex-start;justify-content:center;overflow:hidden}
+.thumbs img{max-width:100%;display:block}
+.thumbs figcaption{font-size:13px;color:var(--soft);margin-top:6px}
+.mix{margin-top:8px}
+.mixrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:14px;padding:5px 0}
+.mixrow .track{height:10px}
+.mixrow .num{text-align:right;font-variant-numeric:tabular-nums}
+.sub{font-weight:600;font-size:15px;margin:22px 0 4px}
+ol.steps,ul.rules{padding-left:1.2em;margin:8px 0 0}
+ol.steps li,ul.rules li{margin:8px 0;max-width:62ch}
+.rules b{font-weight:600}
+footer{border-top:1px solid var(--ink);color:var(--soft);font-size:13px;padding-block:20px 40px}
+@media(max-width:900px){.grid,.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.row{grid-template-columns:1.8em minmax(0,1fr) auto}.row .track{grid-column:2/-1;grid-row:2}.flags,.detail{grid-column:1/-1}.thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mixrow{grid-template-columns:7em minmax(0,1fr) 2em}}
+</style>
+</head>
+<body>
+<div id="demo" class="demo" hidden>Demo data from a simulated agent. These are not real scores.</div>
+<header class="top"><div class="wrap mast">
+  <span class="brand">Skill Arena</span>
+  <span class="meta" id="mastmeta"></span>
+</div></header>
+
+<main>
+<section class="band"><div class="wrap">
+  <div class="grid">
+    <div>
+      <h1 id="finding"></h1>
+      <p class="lede" id="lede"></p>
+      <div class="boardhead" style="margin-top:28px"><span id="boardtitle"></span><span id="boardnote"></span></div>
+      <div class="board" id="board"></div>
+      <p class="legend" id="legend"></p>
+    </div>
+    <aside>
+      <div class="figs" id="figs"></div>
+      <p class="note">Every skill is pinned to a commit. Select a row to see its source, install command and scan details.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="wrap split">
+  <div>
+    <h2 id="suitetitle"></h2>
+    <p>Each task is one document. The agent gets the same instruction every time: extract it into JSON that matches a fixed schema. Every answer is known in advance, so grading needs no judgement calls.</p>
+    <div class="thumbs" id="thumbs"></div>
+  </div>
+  <div>
+    <p class="sub">Hidden set by difficulty</p>
+    <div class="mix" id="mixdiff"></div>
+    <p class="sub">Hidden set by document type</p>
+    <div class="mix" id="mixvar"></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap split">
+  <div>
+    <h2>Scores measure what a skill does, not how popular it is</h2>
+    <ul class="rules">
+      <li><b>Hidden tests.</b> 60 of the 72 tasks are never published, and fresh ones replace them over time. Skills can’t be tuned to the answers.</li>
+      <li><b>Exact grading.</b> Eight header fields (vendor, number, dates, currency, subtotal, tax, total) make up 60% of the score. Line items, matched one-to-one, make up 40%. Numbers must be within one penny.</li>
+      <li><b>A no-skill baseline.</b> The same agent runs with no skill installed. A skill only earns credit for beating it.</li>
+      <li><b>Unprompted use.</b> The agent is never told to use the skill. The trigger rate shows how often it picked the skill up on its own.</li>
+      <li><b>Cost and speed.</b> Measured per task, because a skill that adds context costs money on every run.</li>
+      <li><b>Pinned and sandboxed.</b> Each run names the model and date. Skills run in throwaway projects with no secrets and no web access.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Get your skill ranked</h2>
+    <ol class="steps">
+      <li>Put your skill in a public GitHub repo with a <code>SKILL.md</code> at its root.</li>
+      <li id="submitstep">Open an issue with the repo link and the folder path.</li>
+      <li>We pin your commit and run it against the hidden set. Results appear here with a full breakdown by task type.</li>
+      <li>Improve it and resubmit as often as you like. Only the latest commit is listed.</li>
+    </ol>
+    <p class="note">The harness, grader and 12 public sample tasks will be open source, so you can test locally before you submit.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap" id="foot"></div></footer>
+
+<script>
+{
+const D = __DATA__;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = x => (x * 100).toFixed(1);
+const $ = id => document.getElementById(id);
+
+const skills = D.skills;
+const scored = skills.filter(s => s.result).sort((a, b) => b.result.score - a.result.score);
+const sev = s => Math.max(0, ...s.flags.map(f => ({ext: 4, risk: 3, dup: 2, meta: 1}[f.kind] || 0)));
+const unscored = skills.filter(s => !s.result).sort((a, b) => (sev(b) - sev(a)) || a.tokens - b.tokens);
+const base = D.baseline;
+const dupCount = skills.filter(s => s.flags.some(f => f.kind === 'dup')).length;
+const dupGroup = dupCount ? dupCount + new Set(skills.filter(s => s.dup_of).map(s => s.dup_of)).size : 0;
+const extCount = skills.filter(s => !s.runnable).length;
+const metaCount = skills.filter(s => s.flags.some(f => f.kind === 'meta')).length;
+const runnable = skills.filter(s => s.runnable).length;
+const hidden = D.suite.hidden ? D.suite.hidden.count : 0;
+const pub = D.suite.public ? D.suite.public.count : 0;
+
+if (D.demo) $('demo').hidden = false;
+$('mastmeta').textContent = `${D.category.name} · suite v${D.category.version} · updated ${D.generated}`;
+
+if (scored.length) {
+  const top = scored[0];
+  const lift = base ? (top.result.score - base.score) * 100 : null;
+  $('finding').textContent = `${top.name} leads invoice extraction at ${pct(top.result.score)}` +
+    (lift !== null ? `, ${Math.abs(lift).toFixed(1)} points ${lift >= 0 ? 'above' : 'below'} using no skill` : '');
+  $('lede').textContent = `${scored.length} skills scored on ${top.result.tasks} ${top.result.split} tasks with ${top.result.model}. The dashed line is the same agent with no skill installed.`;
+  $('boardtitle').innerHTML = '<b>Score</b> (0–100)';
+  $('boardnote').textContent = base ? `Baseline ${pct(base.score)}` : '';
+  $('legend').textContent = 'Score = 60% header fields + 40% line items. Second figure: cost per task.';
+} else {
+  $('finding').textContent = `${skills.length} public invoice skills checked before a single test: ${dupGroup} are the same skill under different names and ${extCount} need an account with an outside service before they work`;
+  $('lede').textContent = `Benchmark scores land with the first scored run on the ${hidden}-task hidden suite. Until then, here is what the pre-run check found. Bars show how much context each skill loads (approximate tokens), a cost paid on every task.`;
+  $('boardtitle').innerHTML = '<b>Pre-run check</b> · instruction length, approx. tokens';
+  $('boardnote').textContent = 'Scores pending';
+  $('legend').textContent = 'Amber: duplicate or broken metadata. Red: depends on an outside API or sends data off the machine.';
+}
+
+const maxTok = Math.max(...skills.map(s => s.tokens), 1);
+const rowHtml = (s, i) => {
+  const r = s.result;
+  const width = r ? r.score * 100 : s.tokens / maxTok * 100;
+  const baseLine = r && base ? `<span class="base" style="left:${base.score * 100}%" title="No-skill baseline"></span>` : '';
+  const val = r
+    ? `${pct(r.score)}<small>${r.cost != null ? '$' + r.cost.toFixed(3) : '—'}</small>`
+    : `${s.tokens.toLocaleString('en-GB')}<small>${s.runnable ? 'not scored yet' : 'can’t run'}</small>`;
+  const flags = s.flags.map(f => `<span class="flag ${esc(f.kind)}">${esc(f.text)}</span>`).join('');
+  const diff = r ? Object.entries(r.by_difficulty).map(([k, v]) => `${esc(k)} ${pct(v)}`).join(' · ') : '';
+  const detail = `<div class="detail">
+      <div>Source: <a href="${esc(s.url)}" rel="noopener">${esc(s.repo)}</a> at <code>${esc(s.commit)}</code> · ${s.scripts} bundled script${s.scripts === 1 ? '' : 's'} · risk ${esc(s.risk)}</div>
+      ${s.install ? `<div style="margin-top:6px">Install: <code>${esc(s.install)}</code><button class="copy" data-copy="${esc(s.install)}">Copy</button></div>` : ''}
+      ${r ? `<div style="margin-top:6px">By difficulty: ${diff} · perfect extractions ${pct(r.perfect)}% · trigger rate ${r.trigger == null ? '—' : pct(r.trigger) + '%'} · ${r.secs}s per task · spread ±${pct(r.spread)}</div>` : ''}
+      ${s.notes ? `<div style="margin-top:6px">${esc(s.notes)}</div>` : ''}
+    </div>`;
+  return `<div class="row" tabindex="0" role="button" aria-expanded="false">
+    <span class="rank">${r ? i + 1 : ''}</span>
+    <span class="nm">${esc(s.name)}<span class="repo">${esc(s.repo)}</span></span>
+    <span class="track"><span class="bar${r ? '' : ' off'}" style="width:${width.toFixed(1)}%"></span>${baseLine}</span>
+    <span class="val">${val}</span>
+    ${flags ? `<span class="flags">${flags}</span>` : ''}
+    ${detail}
+  </div>`;
+};
+$('board').innerHTML = scored.map(rowHtml).join('') + unscored.map(rowHtml).join('');
+
+$('board').addEventListener('click', e => {
+  const btn = e.target.closest('.copy');
+  if (btn) {
+    e.stopPropagation();
+    navigator.clipboard?.writeText(btn.dataset.copy).then(() => { btn.textContent = 'Copied'; }, () => { btn.textContent = 'Select and copy'; });
+    return;
+  }
+  if (e.target.closest('a')) return;
+  const row = e.target.closest('.row');
+  if (row) { row.classList.toggle('open'); row.setAttribute('aria-expanded', row.classList.contains('open')); }
+});
+$('board').addEventListener('keydown', e => {
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('row')) { e.preventDefault(); e.target.click(); }
+});
+
+const figs = [
+  [skills.length, 'Skills checked', 'From skills.sh, Claude marketplaces and GitHub'],
+  [runnable, 'Runnable as-is', 'No outside account needed to start'],
+  [dupCount, 'Copies', 'Word-for-word clones of another listed skill'],
+  [metaCount, 'Broken metadata', 'Wrong filename, or missing name or description'],
+  [hidden, 'Hidden test tasks', `Plus ${pub} public samples anyone can run`],
+];
+if (scored.length && base) figs.splice(1, 0, [pct(base.score), 'No-skill baseline', 'Score of the bare agent']);
+$('figs').innerHTML = figs.map(([n, l, d]) => `<div class="fig"><span class="l"><b>${esc(l)}</b>${esc(d)}</span><span class="n">${esc(n)}</span></div>`).join('');
+
+$('suitetitle').textContent = `The test: ${hidden + pub} invoices and receipts, ${hidden} kept hidden`;
+$('thumbs').innerHTML = D.thumbs.map(t => `<figure><div class="img"><img src="${t.src}" alt="${esc(t.label)}"></div><figcaption>${esc(t.label)} · ${esc(t.difficulty)}</figcaption></figure>`).join('');
+const mix = (obj, labels) => {
+  const tot = Object.values(obj).reduce((a, b) => a + b, 0) || 1;
+  return Object.entries(labels).filter(([k]) => obj[k]).map(([k, l]) =>
+    `<div class="mixrow"><span>${esc(l)}</span><span class="track"><span class="bar" style="width:${obj[k] / tot * 100}%"></span></span><span class="num">${obj[k]}</span></div>`).join('');
+};
+if (D.suite.hidden) {
+  $('mixdiff').innerHTML = mix(D.suite.hidden.difficulty, {easy: 'Easy', medium: 'Medium', hard: 'Hard'});
+  $('mixvar').innerHTML = mix(D.suite.hidden.variant, {pdf: 'Digital PDF', scan_pdf: 'Scanned PDF', image: 'Phone photo'});
+}
+if (D.repo_url) $('submitstep').innerHTML = `Open an issue on <a href="${esc(D.repo_url)}/issues/new" rel="noopener">the Skill Arena repo</a> with the repo link and folder path.`;
+$('foot').textContent = `Skill Arena (working name) is independent and not affiliated with Anthropic or any skill author. Skills are linked, never re-hosted. Test documents are synthetic: every company, person and amount is made up. Updated ${D.generated}.`;
+}
+</script>
+</body>
+</html>
