@@ -1,0 +1,45 @@
+name: Submit a skill for ranking
+description: Get your skill scored on a Skill Arena hidden test suite
+title: "[submit] <skill name>"
+labels: ["submission"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - invoice-extraction
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repo
+      placeholder: https://github.com/you/your-skills
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Folder containing SKILL.md
+      description: Use "." if SKILL.md is at the repo root
+      placeholder: skills/invoice-extractor
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit or tag to score (optional, defaults to latest)
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Before you submit
+      options:
+        - label: The skill runs without an account on an outside service, or I've explained what it needs below
+          required: true
+        - label: I understand results are public and tied to the commit scored
+          required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything we should know
