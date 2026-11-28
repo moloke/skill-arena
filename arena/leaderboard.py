@@ -47,6 +47,29 @@ def find_duplicates(reg: list[dict]) -> dict[str, str]:
     return dup
 
 
+def field_accuracy(records: list[dict]) -> dict:
+    """Share of runs that got each header field right, plus mean line-item score."""
+    acc = {}
+    for rec in records:
+        for k, v in (rec.get("fields") or {}).items():
+            acc.setdefault(k, []).append(v)
+    out = {k: round(sum(v) / len(v), 4) for k, v in acc.items() if v}
+    lines = [rec["lines"] for rec in records if rec.get("lines") is not None]
+    if lines:
+        out["line_items"] = round(sum(lines) / len(lines), 4)
+    return out
+
+
+FIXES = {
+    "dup": "Listing one skill under several names splits installs and confuses people choosing. If yours is adapted, say how in the description; if it is a straight copy, credit the original.",
+    "ext": "Agents can't use it without an account elsewhere, so we can't score it fairly. An offline fallback would let it compete.",
+    "filename": "Rename skill.md to SKILL.md.",
+    "description": "Add a one-line description that says when to use the skill. It is what the agent matches tasks against.",
+    "name": "Add a name to the frontmatter.",
+    "risk": "Say in SKILL.md what data leaves the machine and where it goes, and make that step opt-in.",
+}
+
+
 def load_results(demo: bool) -> dict[str, dict]:
     """Best available result per skill: hidden split preferred; real runs only unless demo."""
     out = {}
@@ -67,6 +90,7 @@ def load_results(demo: bool) -> dict[str, dict]:
                     "errors": s["error_rate"], "by_difficulty": s["by_difficulty"], "tasks": s["tasks"],
                     "repeats": s["repeats"], "split": split, "model": r.get("model") or model_dir.name,
                     "run_at": r["run_at"], "mock": is_mock,
+                    "fields": field_accuracy(r["records"]),
                 }
     return out
 
@@ -101,7 +125,7 @@ def suite_stats() -> dict:
     return stats
 
 
-def build(demo: bool, repo_url: str | None) -> Path:
+def build(demo: bool, repo_url: str | None, page_url: str | None = None) -> Path:
     cat = json.loads((ROOT / "categories" / CAT / "category.json").read_text())
     reg = load_registry(CAT, include_unrunnable=True)
     dups = find_duplicates(reg)
@@ -112,17 +136,18 @@ def build(demo: bool, repo_url: str | None) -> Path:
         s = e["scan"]
         flags = []
         if e["id"] in dups:
-            flags.append({"kind": "dup", "text": f"Copy of {names[dups[e['id']]]} ({reg[[x['id'] for x in reg].index(dups[e['id']])]['repo'].split('/')[0]})"})
+            flags.append({"kind": "dup", "fix": FIXES["dup"], "text": f"Copy of {names[dups[e['id']]]} ({reg[[x['id'] for x in reg].index(dups[e['id']])]['repo'].split('/')[0]})"})
         if not e.get("runnable", True):
-            flags.append({"kind": "ext", "text": e.get("notes") or "Needs an external service"})
+            flags.append({"kind": "ext", "fix": FIXES["ext"], "text": e.get("notes") or "Needs an external service"})
         for issue in s["structure_issues"]:
             text = ("Named skill.md, not SKILL.md, so Claude Code may not load it" if "lowercase" in issue
                     else issue.replace("frontmatter missing description", "No usable description, so the agent can’t match it")
                     .replace("frontmatter missing name", "No name in frontmatter"))
-            flags.append({"kind": "meta", "text": text})
+            fix = FIXES["filename"] if "lowercase" in issue else FIXES["description"] if "description" in issue else FIXES["name"]
+            flags.append({"kind": "meta", "text": text, "fix": fix})
         for f in s["findings"]:
             if f["level"] in ("medium", "high"):
-                flags.append({"kind": "risk", "text": f["finding"][0].upper() + f["finding"][1:].replace(" api", " API")})
+                flags.append({"kind": "risk", "fix": FIXES["risk"], "text": f["finding"][0].upper() + f["finding"][1:].replace(" api", " API")})
         skills.append({"id": e["id"], "name": e["name"], "repo": e["repo"], "url": e["source_url"],
                        "install": e.get("install", ""), "runnable": e.get("runnable", True), "notes": e.get("notes", ""),
                        "tokens": s["approx_tokens"], "scripts": s["scripts"], "risk": s["risk"],
@@ -133,7 +158,7 @@ def build(demo: bool, repo_url: str | None) -> Path:
         "category": {"name": cat["name"], "summary": cat["summary"], "version": cat["version"]},
         "suite": {k: {"count": v["count"], "difficulty": dict(v["difficulty"]), "variant": dict(v["variant"])} for k, v in st.items()},
         "baseline": results.get("baseline-no-skill"),
-        "skills": skills, "demo": demo, "repo_url": repo_url,
+        "skills": skills, "demo": demo, "repo_url": repo_url, "page_url": page_url,
         "generated": datetime.now(timezone.utc).strftime("%-d %b %Y"),
         "thumbs": thumbs(),
     }
@@ -150,5 +175,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--repo-url", default=None)
+    ap.add_argument("--page-url", default="https://claude.ai/artifact/HqDQHYJLQJBf7257K5HXr3",
+                    help="public URL of the leaderboard, used for share links")
     a = ap.parse_args()
-    build(a.demo, a.repo_url)
+    build(a.demo, a.repo_url, a.page_url)

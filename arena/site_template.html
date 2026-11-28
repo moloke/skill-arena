@@ -79,18 +79,30 @@ ol.steps,ul.rules{padding-left:1.2em;margin:8px 0 0}
 ol.steps li,ul.rules li{margin:8px 0;max-width:62ch}
 .rules b{font-weight:600}
 footer{border-top:1px solid var(--ink);color:var(--soft);font-size:13px;padding-block:20px 40px}
-@media(max-width:900px){.grid,.split{grid-template-columns:minmax(0,1fr)}}
+.report{background:var(--tealbg);border-bottom:1px solid var(--rule)}
+.rc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.back{font-size:14px;display:inline-block;margin-bottom:10px}
+.verdict{font-size:17px;margin:4px 0 18px;max-width:60ch}
+.issue{border-top:1px solid var(--rule);padding:12px 0;max-width:62ch}
+.issue .flag{display:inline-block;margin-bottom:6px}
+.issue p{margin:0;font-size:15px}
+.rc .figs{border-top-color:var(--teal)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.actions .copy{margin-left:0;min-height:44px;padding:8px 14px;font-size:14px}
+.code{display:block;background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:10px 12px;font-size:13px;overflow-wrap:anywhere;margin-top:14px}
+@media(max-width:900px){.grid,.split,.rc{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.row{grid-template-columns:1.8em minmax(0,1fr) auto}.row .track{grid-column:2/-1;grid-row:2}.flags,.detail{grid-column:1/-1}.thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mixrow{grid-template-columns:7em minmax(0,1fr) 2em}}
 </style>
 </head>
 <body>
 <div id="demo" class="demo" hidden>Demo data from a simulated agent. These are not real scores.</div>
-<header class="top"><div class="wrap mast">
+<header class="top" id="top"><div class="wrap mast">
   <span class="brand">Skill Arena</span>
   <span class="meta" id="mastmeta"></span>
 </div></header>
 
 <main>
+<section class="band report" id="report" hidden><div class="wrap" id="reportbody"></div></section>
 <section class="band"><div class="wrap">
   <div class="grid">
     <div>
@@ -203,6 +215,7 @@ const rowHtml = (s, i) => {
       ${s.install ? `<div style="margin-top:6px">Install: <code>${esc(s.install)}</code><button class="copy" data-copy="${esc(s.install)}">Copy</button></div>` : ''}
       ${r ? `<div style="margin-top:6px">By difficulty: ${diff} · perfect extractions ${pct(r.perfect)}% · trigger rate ${r.trigger == null ? '—' : pct(r.trigger) + '%'} · ${r.secs}s per task · spread ±${pct(r.spread)}</div>` : ''}
       ${s.notes ? `<div style="margin-top:6px">${esc(s.notes)}</div>` : ''}
+      <div style="margin-top:8px"><a href="#${esc(s.id)}">Open report card</a></div>
     </div>`;
   return `<div class="row" tabindex="0" role="button" aria-expanded="false">
     <span class="rank">${r ? i + 1 : ''}</span>
@@ -215,14 +228,17 @@ const rowHtml = (s, i) => {
 };
 $('board').innerHTML = scored.map(rowHtml).join('') + unscored.map(rowHtml).join('');
 
-$('board').addEventListener('click', e => {
+document.addEventListener('click', e => {
   const btn = e.target.closest('.copy');
-  if (btn) {
-    e.stopPropagation();
-    navigator.clipboard?.writeText(btn.dataset.copy).then(() => { btn.textContent = 'Copied'; }, () => { btn.textContent = 'Select and copy'; });
-    return;
-  }
-  if (e.target.closest('a')) return;
+  if (!btn) return;
+  e.stopPropagation();
+  const label = btn.textContent;
+  Promise.resolve().then(() => navigator.clipboard.writeText(btn.dataset.copy))
+    .then(() => { btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = label; }, 1600); },
+          () => { btn.textContent = 'Copy blocked: select the text'; });
+}, true);
+$('board').addEventListener('click', e => {
+  if (e.target.closest('a') || e.target.closest('.copy')) return;
   const row = e.target.closest('.row');
   if (row) { row.classList.toggle('open'); row.setAttribute('aria-expanded', row.classList.contains('open')); }
 });
@@ -252,6 +268,51 @@ if (D.suite.hidden) {
   $('mixvar').innerHTML = mix(D.suite.hidden.variant, {pdf: 'Digital PDF', scan_pdf: 'Scanned PDF', image: 'Phone photo'});
 }
 if (D.repo_url) $('submitstep').innerHTML = `Open an issue on <a href="${esc(D.repo_url)}/issues/new" rel="noopener">the Skill Arena repo</a> with the repo link and folder path.`;
+const FIELD = {vendor_name: 'Vendor', document_number: 'Document number', issue_date: 'Issue date', due_date: 'Due date', currency: 'Currency', subtotal: 'Subtotal', tax: 'Tax', total: 'Total', line_items: 'Line items'};
+const rowsOf = obj => Object.entries(obj).map(([k, v]) =>
+  `<div class="mixrow"><span>${esc(FIELD[k] || k)}</span><span class="track"><span class="bar" style="width:${(v * 100).toFixed(1)}%"></span></span><span class="num">${Math.round(v * 100)}</span></div>`).join('');
+const showReport = scroll => {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const s = skills.find(x => x.id === id);
+  const sec = $('report');
+  if (!s) { sec.hidden = true; return; }
+  const r = s.result;
+  const rank = r ? scored.indexOf(s) + 1 : null;
+  const lift = r && base ? (r.score - base.score) * 100 : null;
+  const verdict = r
+    ? `Scores ${pct(r.score)} on ${r.tasks} ${esc(r.split)} tasks with ${esc(r.model)}${lift !== null ? `, ${lift >= 0 ? '+' : '\u2212'}${Math.abs(lift).toFixed(1)} against no skill` : ''}. Ranked ${rank} of ${scored.length}.`
+    : s.runnable ? `Queued for the first scored run on the ${hidden}-task hidden suite. The pre-run check is below.`
+    : 'Not scored: it needs an account with an outside service before it works.';
+  const issues = s.flags.length
+    ? s.flags.map(f => `<div class="issue"><span class="flag ${esc(f.kind)}">${esc(f.text)}</span><p>${esc(f.fix || '')}</p></div>`).join('')
+    : '<div class="issue"><p>No issues found in the pre-run check.</p></div>';
+  const scoredParts = r ? `<p class="sub">Accuracy by field (% of runs right)</p><div class="mix">${rowsOf(r.fields || {})}</div>
+      <p class="sub">Score by difficulty</p><div class="mix">${rowsOf(Object.fromEntries(['easy', 'medium', 'hard'].filter(k => k in r.by_difficulty).map(k => [k[0].toUpperCase() + k.slice(1), r.by_difficulty[k]])))}</div>` : '';
+  const figs2 = [
+    [r ? pct(r.score) : '\u2014', 'Score', r ? `Perfect extractions ${pct(r.perfect)}%` : 'Pending first run'],
+    [s.tokens.toLocaleString('en-GB'), 'Context cost', 'Approx. tokens loaded per task'],
+    [r && r.cost != null ? '$' + r.cost.toFixed(3) : '\u2014', 'Cost per task', r ? `${r.secs}s per task` : 'Measured in the scored run'],
+    [r && r.trigger != null ? pct(r.trigger) + '%' : '\u2014', 'Trigger rate', 'Picked up without being told'],
+    [s.scripts, 'Bundled scripts', `Security scan: ${s.risk} risk`],
+  ];
+  const share = (D.page_url || '') + '#' + s.id;
+  $('reportbody').innerHTML = `<a class="back" href="#top">\u2190 All skills</a>
+    <div class="rc"><div>
+      <h2>${esc(s.name)}</h2>
+      <div class="repo"><a href="${esc(s.url)}" rel="noopener">${esc(s.repo)}</a> at commit ${esc(s.commit)}</div>
+      <p class="verdict">${verdict}</p>
+      <p class="sub">Pre-run check</p>${issues}${scoredParts}
+    </div><aside>
+      <div class="figs">${figs2.map(([n, l, d]) => `<div class="fig"><span class="l"><b>${esc(l)}</b>${esc(d)}</span><span class="n">${esc(n)}</span></div>`).join('')}</div>
+      ${s.install ? `<code class="code">${esc(s.install)}</code>` : ''}
+      <div class="actions">${s.install ? `<button class="copy" data-copy="${esc(s.install)}">Copy install command</button>` : ''}<button class="copy" data-copy="${esc(share)}">Copy link to this report</button></div>
+      <p class="note">Fixed something? Resubmit the new commit and this card updates after the next run.</p>
+    </aside></div>`;
+  sec.hidden = false;
+  if (scroll) sec.scrollIntoView({block: 'start'});
+};
+window.addEventListener('hashchange', () => showReport(true));
+showReport(false);
 $('foot').textContent = `Skill Arena (working name) is independent and not affiliated with Anthropic or any skill author. Skills are linked, never re-hosted. Test documents are synthetic: every company, person and amount is made up. Updated ${D.generated}.`;
 }
 </script>
