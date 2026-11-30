@@ -292,7 +292,7 @@ if __name__ == "__main__":
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--repo-url", default="https://github.com/moloke/skill-arena")
     ap.add_argument("--split", default="hidden-hard")
-    ap.add_argument("--goatcounter", default=None, help="GoatCounter site code, e.g. skillarena (enables analytics)")
+    ap.add_argument("--goatcounter", default="skillarena", help="GoatCounter site code, e.g. skillarena (enables analytics)")
     ap.add_argument("--model", default="claude-sonnet-5-5")
     ap.add_argument("--page-url", default="https://moloke.github.io/skill-arena/",
                     help="public URL of the leaderboard, used for share links")
