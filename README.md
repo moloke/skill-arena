@@ -1,8 +1,24 @@
 # Skill Arena
 
-An independent leaderboard for agent skills. We score skills by **measured results on hidden, task-specific test suites**, not by installs or stars.
+An independent leaderboard for agent skills. We score skills by **measured results on hidden, task-specific test suites**, not by installs or stars: accuracy, cost per task, and whether the agent actually uses the skill.
 
-v0 covers one category: **invoice & receipt extraction** (digital PDFs, scanned PDFs and phone photos → structured JSON).
+**Live leaderboard:** https://moloke.github.io/skill-arena/
+
+First category: **invoice & receipt extraction** (digital PDFs, scanned PDFs and phone photos → structured JSON).
+
+## First results (30 Nov 2026)
+
+- 21 public invoice skills, 36 hidden hard invoices, Sonnet 5.5 and Haiku 5.5, 2 runs each.
+- **No skill made Claude more accurate.** With no skill, Sonnet 5.5 scored 99.6; every skill landed within half a point.
+- **Skills cost tokens even when unused**: each installed skill's description is added to the prompt. One skill Haiku never used added 26% to its cost per task.
+- **Agents mostly ignore skills unless told to use them.** The most-used skill was picked up unprompted on 36% of tasks.
+- Our first suite (72 cleaner invoices) was retired because Claude with no skill scored 100% on it.
+
+## Submit or dispute
+
+- **Submit a skill:** open a [submission](../../issues/new?template=submit-skill.yml).
+- **Think a flag or score is wrong?** Open a [dispute](../../issues/new?template=dispute.yml). Every flag on the site was checked by hand against the skill's own files (see `skills/invoice-extraction.reviews.json`).
+- **Teams:** private evaluations on your own documents. Join the [waitlist](../../issues/new?template=teams-waitlist.yml).
 
 ## What's here
 
@@ -34,11 +50,17 @@ STAGE=1 ./scripts/run_v0.sh          # 22 entries x 12 public tasks, capped at $
 ./scripts/run_v0.sh                  # + 60 hidden tasks, capped at $150 more
 ```
 
+## Two ways of using a skill
+
+- **Unprompted** (default): the skill is installed and the agent decides whether to use it.
+- **Told to use it** (`--invoke`): the prompt ends with "Use the <name> skill for this."
+
 ## How a run works
 
 1. A fresh temp project gets `schema.json`, `input/<document>`, and the skill under `.claude/skills/<name>/`. The baseline gets no skill.
 2. The agent gets the same prompt every time. It is **not told** to use the skill, so the trigger rate is measured too.
 3. `HOME` points into the temp dir, so no user-level skills or settings leak in. Web tools are disabled.
+   With `ARENA_PRIVATE_TMP=1` each agent also gets its own `/tmp` (Linux), so parallel runs can't read each other's scratch files.
 4. `output.json` is graded against the known answer. Cost, time, turns and trigger are recorded.
 5. Auth or billing errors abort the run. They are never scored as a skill failure.
 
@@ -47,6 +69,12 @@ STAGE=1 ./scripts/run_v0.sh          # 22 entries x 12 public tasks, capped at $
 - `--budget` caps a single task run (default $0.75).
 - `--max-total-usd` stops the whole run (default $25).
 - Cost estimate (approximate, check current API pricing): about $0.05–0.25 per task run, so 22 entries × 72 tasks ≈ $80–400 for one full pass. Start with `STAGE=1`.
+
+## Publishing the site
+
+`python -m arena.leaderboard && python -m arena.og_image` writes `site/index.html` and `site/og.png`.
+Pushing `site/` to `main` deploys it to GitHub Pages (`.github/workflows/pages.yml`).
+Add `--goatcounter <code>` to count page views and install-command copies (the north-star metric).
 
 ## Adding a skill
 

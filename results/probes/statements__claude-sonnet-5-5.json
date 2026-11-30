@@ -1,0 +1,101 @@
+{
+  "category": "statements",
+  "model": "claude-sonnet-5-5",
+  "tasks": 15,
+  "score": 0.9984,
+  "perfect": 0.9333,
+  "min": 0.9759,
+  "cost_per_task": 0.1272,
+  "records": [
+    {
+      "task": "s-001",
+      "score": 1.0,
+      "cost": 0.10350779999999998,
+      "error": null
+    },
+    {
+      "task": "s-002",
+      "score": 1.0,
+      "cost": 0.08098910000000001,
+      "error": null
+    },
+    {
+      "task": "s-003",
+      "score": 1.0,
+      "cost": 0.1267638,
+      "error": null
+    },
+    {
+      "task": "s-004",
+      "score": 1.0,
+      "cost": 0.10635090000000001,
+      "error": null
+    },
+    {
+      "task": "s-005",
+      "score": 0.9759036144578314,
+      "cost": 0.11610020000000001,
+      "error": null
+    },
+    {
+      "task": "s-006",
+      "score": 1.0,
+      "cost": 0.1283249,
+      "error": null
+    },
+    {
+      "task": "s-007",
+      "score": 1.0,
+      "cost": 0.2656409,
+      "error": null
+    },
+    {
+      "task": "s-008",
+      "score": 1.0,
+      "cost": 0.0918077,
+      "error": null
+    },
+    {
+      "task": "s-009",
+      "score": 1.0,
+      "cost": 0.09403120000000001,
+      "error": null
+    },
+    {
+      "task": "s-010",
+      "score": 1.0,
+      "cost": 0.13460919999999998,
+      "error": null
+    },
+    {
+      "task": "s-011",
+      "score": 1.0,
+      "cost": 0.12527169999999999,
+      "error": null
+    },
+    {
+      "task": "s-012",
+      "score": 1.0,
+      "cost": 0.2271055,
+      "error": null
+    },
+    {
+      "task": "s-013",
+      "score": 1.0,
+      "cost": 0.11370459999999999,
+      "error": null
+    },
+    {
+      "task": "s-014",
+      "score": 1.0,
+      "cost": 0.0857625,
+      "error": null
+    },
+    {
+      "task": "s-015",
+      "score": 1.0,
+      "cost": 0.10836289999999998,
+      "error": null
+    }
+  ]
+}

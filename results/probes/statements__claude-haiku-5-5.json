@@ -1,0 +1,101 @@
+{
+  "category": "statements",
+  "model": "claude-haiku-5-5",
+  "tasks": 15,
+  "score": 0.901,
+  "perfect": 0.7333,
+  "min": 0.0,
+  "cost_per_task": 0.0185,
+  "records": [
+    {
+      "task": "s-001",
+      "score": 1.0,
+      "cost": 0.025815614999999997,
+      "error": null
+    },
+    {
+      "task": "s-002",
+      "score": 0.0,
+      "cost": 0.00997962,
+      "error": null
+    },
+    {
+      "task": "s-003",
+      "score": 1.0,
+      "cost": 0.021036335000000003,
+      "error": null
+    },
+    {
+      "task": "s-004",
+      "score": 1.0,
+      "cost": 0.02035996,
+      "error": null
+    },
+    {
+      "task": "s-005",
+      "score": 0.7891566265060241,
+      "cost": 0.03531571000000001,
+      "error": null
+    },
+    {
+      "task": "s-006",
+      "score": 1.0,
+      "cost": 0.01889002,
+      "error": null
+    },
+    {
+      "task": "s-007",
+      "score": 1.0,
+      "cost": 0.01900848,
+      "error": null
+    },
+    {
+      "task": "s-008",
+      "score": 1.0,
+      "cost": 0.019202535,
+      "error": null
+    },
+    {
+      "task": "s-009",
+      "score": 1.0,
+      "cost": 0.00615968,
+      "error": null
+    },
+    {
+      "task": "s-010",
+      "score": 1.0,
+      "cost": 0.01238908,
+      "error": null
+    },
+    {
+      "task": "s-011",
+      "score": 1.0,
+      "cost": 0.013017460000000002,
+      "error": null
+    },
+    {
+      "task": "s-012",
+      "score": 1.0,
+      "cost": 0.015519209999999999,
+      "error": null
+    },
+    {
+      "task": "s-013",
+      "score": 0.7316176470588235,
+      "cost": 0.02268237,
+      "error": null
+    },
+    {
+      "task": "s-014",
+      "score": 1.0,
+      "cost": 0.017753735,
+      "error": null
+    },
+    {
+      "task": "s-015",
+      "score": 0.9939759036144579,
+      "cost": 0.020957945,
+      "error": null
+    }
+  ]
+}

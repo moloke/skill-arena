@@ -232,8 +232,10 @@ if (scored.length && base && !beat.length) {
   const extra = base.cost && used.result.cost ? Math.round((used.result.cost / base.cost - 1) * 100) : null;
   const models = [nice(base.model), D.alt_baseline ? nice(D.alt_baseline.model) : null].filter(Boolean).join(' and ');
   $('kicker').textContent = `${D.category.name} \u00b7 ${scored.length} skills \u00b7 ${models}`;
+  const maxPct = Math.max(st.max_extra ? st.max_extra.pct : 0, st.inv && st.inv.max_cost ? st.inv.max_cost.pct : 0);
   $('finding').textContent = st.max_extra
-    ? `Invoice skills made Claude no more accurate, and cost up to ${st.max_extra.pct}% more per task`
+    ? (st.inv ? `Invoice skills made Claude no more accurate, even when it used them, and added up to ${maxPct}% to the cost per task`
+              : `Invoice skills made Claude no more accurate, and cost up to ${maxPct}% more per task`)
     : `No invoice skill beat Claude on its own: all ${scored.length} landed within half a point of using no skill`;
   const eu = st.max_extra_unused;
   const inv = st.inv;
@@ -241,7 +243,7 @@ if (scored.length && base && !beat.length) {
     `We ran ${scored.length} public invoice skills on ${base.tasks} hidden hard invoices: phone photos, deposits, mixed tax rates and multi-page tables. With no skill, ${nice(base.model)} scored ${pct(base.score)}, and every skill landed within half a point of it.`,
     `The agent mostly ignored the skills: the one it used most, ${used.name}, was picked up on ${Math.round((used.result.trigger ?? 0) * 100)}% of tasks${extra !== null ? ` and added ${extra}% to the cost per task` : ''}.`,
     eu ? `Skills cost tokens even when unused, because each one\u2019s description goes into the prompt: ${nice(eu.model)} never used ${eu.skill}, yet it added ${eu.pct}% per task.` : '',
-    inv ? `Told to use the skill, ${nice(inv.model)} did so on ${Math.round(inv.trigger_mean * 100)}% of tasks and scored ${pct(inv.worst)}\u2013${pct(inv.best)}, against ${pct(inv.base)} with no skill.` : '',
+    inv ? `Told to use the skill, ${nice(inv.model)} did so on ${Math.round(inv.trigger_mean * 100)}% of tasks: accuracy still didn\u2019t move (${pct(inv.worst)}\u2013${pct(inv.best)}, against ${pct(inv.base)} with no skill), while cost rose ${inv.cost_extra_pct}% on average${inv.max_cost ? ` and ${inv.max_cost.pct}% for ${inv.max_cost.skill}` : ''}.` : '',
     'Which skill is most accurate is still the question we answer, one kind of task at a time.',
   ].filter(Boolean).join(' ');
   $('boardtitle').innerHTML = '<b>Score</b> (0\u2013100) \u00b7 cost per task below';

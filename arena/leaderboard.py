@@ -168,7 +168,11 @@ def headline_stats(skills, results, alt, inv) -> dict:
         out["inv"] = {"n": len(inv), "best": max(sc), "worst": min(sc), "base": abase["score"],
                       "beat": sum(1 for x in sc if x > abase["score"] + 0.005),
                       "worse": sum(1 for x in sc if x < abase["score"] - 0.005),
-                      "trigger_mean": sum(tr) / len(tr), "model": abase["model"]}
+                      "trigger_mean": sum(tr) / len(tr), "model": abase["model"],
+                      "cost_extra_pct": round((sum(v["cost"] for v in inv.values()) / len(inv) / abase["cost"] - 1) * 100)}
+        top = max(inv.items(), key=lambda kv: kv[1]["cost"])
+        out["inv"]["max_cost"] = {"skill": next(x["name"] for x in skills if x["id"] == top[0]),
+                                  "pct": round((top[1]["cost"] / abase["cost"] - 1) * 100)}
     return out
 
 
@@ -195,8 +199,9 @@ def meta_tags(data: dict, page_url: str | None) -> str:
     st = data.get("stats") or {}
     title = "Skill Arena: do agent skills actually help?"
     if st.get("max_extra"):
+        top = max(st["max_extra"]["pct"], ((st.get("inv") or {}).get("max_cost") or {}).get("pct", 0))
         desc = (f"We ran {sum(1 for x in data['skills'] if x['result'])} public invoice-extraction skills on hidden hard invoices. "
-                f"None made Claude more accurate; installed skills added up to {st['max_extra']['pct']}% to cost per task.")
+                f"None made Claude more accurate, even when it used them; skills added up to {top}% to cost per task.")
     else:
         desc = "Independent, hidden-test benchmarks for agent skills: accuracy, cost per task and whether agents actually use them."
     url = page_url or ""
