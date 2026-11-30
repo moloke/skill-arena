@@ -336,7 +336,7 @@ async def run(args):
             "perfect": round(sum(r["score"] > 0.999 for r in recs) / len(recs), 4),
             "min": round(min(r["score"] for r in recs), 4),
             "cost_per_task": round(statistics.mean(costs), 4) if costs else None, "records": recs}
-    out = ROOT / "results" / "probes" / f"{args.category}__{args.model}{'__' + args.skill if args.skill else ''}.json"
+    out = ROOT / "results" / "probes" / f"{args.category}__{args.model}{'__' + args.skill if args.skill else ''}{'__' + args.tag if args.tag else ''}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(summ, indent=2))
     print(f"== {args.category} {args.model}: score {summ['score']:.3f}, perfect {summ['perfect']:.0%}, "
@@ -351,5 +351,6 @@ if __name__ == "__main__":
     ap.add_argument("--model", default="claude-sonnet-5-5")
     ap.add_argument("--concurrency", type=int, default=6)
     ap.add_argument("--budget", type=float, default=0.75)
+    ap.add_argument("--tag", help="suffix for the results file, e.g. r2 for a repeat")
     ap.add_argument("--skill", help="skill id from the invoice registry; installed and named in the prompt")
     asyncio.run(run(ap.parse_args()))

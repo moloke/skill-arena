@@ -1,0 +1,117 @@
+{
+  "category": "statements",
+  "model": "claude-haiku-5-5",
+  "skill": "letta-pdf",
+  "tasks": 15,
+  "score": 0.9888,
+  "perfect": 0.8,
+  "min": 0.9122,
+  "cost_per_task": 0.0164,
+  "records": [
+    {
+      "task": "s-001",
+      "score": 0.9294117647058824,
+      "cost": 0.01316393,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-002",
+      "score": 1.0,
+      "cost": 0.011026089999999999,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-003",
+      "score": 1.0,
+      "cost": 0.01792689,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-004",
+      "score": 0.98989898989899,
+      "cost": 0.028592305000000002,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-005",
+      "score": 1.0,
+      "cost": 0.016034895000000004,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-006",
+      "score": 1.0,
+      "cost": 0.01637007,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-007",
+      "score": 1.0,
+      "cost": 0.027962784999999997,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-008",
+      "score": 1.0,
+      "cost": 0.015410225000000001,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-009",
+      "score": 1.0,
+      "cost": 0.010639739999999998,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-010",
+      "score": 1.0,
+      "cost": 0.011728629999999999,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-011",
+      "score": 1.0,
+      "cost": 0.01236159,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-012",
+      "score": 0.9121621621621622,
+      "cost": 0.020702645,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-013",
+      "score": 1.0,
+      "cost": 0.0180067,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-014",
+      "score": 1.0,
+      "cost": 0.009842725,
+      "error": null,
+      "triggered": true
+    },
+    {
+      "task": "s-015",
+      "score": 1.0,
+      "cost": 0.016569645,
+      "error": null,
+      "triggered": true
+    }
+  ]
+}
