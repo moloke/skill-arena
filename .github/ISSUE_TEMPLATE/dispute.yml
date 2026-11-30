@@ -1,0 +1,29 @@
+name: Dispute a flag or score
+description: Tell us a flag or score on your skill is wrong, and we'll recheck it
+title: "[dispute] <skill id>"
+labels: ["dispute"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill (name or id from its report card)
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: What do you think is wrong?
+      options:
+        - A flag on the report card
+        - The score or cost
+        - The copy / duplicate note
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What's wrong, and how can we check it?
+      description: Links to files or lines help. If you've fixed something, give the new commit.
+    validations:
+      required: true

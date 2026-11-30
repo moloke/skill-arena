@@ -1,0 +1,62 @@
+{
+  "_about": "Hand-checked verdicts that replace the automatic scan's flags on the public page. Each flag cites the file and line it rests on. Reviewed 30 Nov 2026.",
+  "reviewed": "2026-11-30",
+  "skills": {
+    "viprasol-invoice-extractor": {
+      "flags": [
+        {"kind": "meta", "text": "Claude Code doesn't load it: the file is skill.md, not SKILL.md",
+         "fix": "Rename skill.md to SKILL.md. We tested this: as published, Claude Code lists no skill; renamed, it lists invoice-extractor straight away. Until then its score is Claude working alone, since the skill never loads.",
+         "evidence": "skill.md at the repo root (no SKILL.md)"}
+      ]
+    },
+    "office-data-extractor": {
+      "flags": [
+        {"kind": "meta", "text": "Its description is just \">\", so the agent can't match it to a task",
+         "fix": "The frontmatter line is description: \">\" (a quoted string), so the real description that follows is never read. Remove the quotes, or write the description on that line.",
+         "evidence": "SKILL.md frontmatter: description: \">\""}
+      ]
+    },
+    "office-smart-ocr": {
+      "flags": [
+        {"kind": "meta", "text": "Its description is just \">\", so the agent can't match it to a task",
+         "fix": "The frontmatter line is description: \">\" (a quoted string), so the real description that follows is never read. Remove the quotes, or write the description on that line.",
+         "evidence": "SKILL.md frontmatter: description: \">\""}
+      ]
+    },
+    "aiskillstore-receipt-scanner-master": {
+      "flags": [
+        {"kind": "ext", "text": "Its workflow sends receipts to Google's Gemini API and needs a Gemini key",
+         "fix": "The skill drives a local app that calls Gemini (SKILL.md lines 50 and 377). Without a key it can't run as designed, so in our test the agent worked without it. Saying this up front in the description, or offering an offline path, would help people choosing it.",
+         "evidence": "SKILL.md: \"Uses Google Gemini AI for OCR and extraction\"; GEMINI_API_KEY"}
+      ]
+    },
+    "paddle-ocr": {
+      "flags": [
+        {"kind": "info", "text": "Needs a local OCR server (Ollama), which our test didn't have",
+         "fix": "Its script sends images to an Ollama server on the same machine (localhost:11434), so nothing leaves the computer. Our sandbox had no Ollama, so the agent worked without it. A fallback when the server is missing would let it compete.",
+         "evidence": "scripts/ocr.py line 29: OLLAMA_BASE_URL defaults to http://localhost:11434"}
+      ]
+    },
+    "iterationlayer-extract-invoice-data": {
+      "flags": [
+        {"kind": "ext", "text": "Needs an Iteration Layer account: sends documents to their API",
+         "fix": "Not scored, because it can't run without an account. An offline fallback would let it compete.",
+         "evidence": "SKILL.md line 24: POST https://api.iterationlayer.com/document-extraction/v1/extract"}
+      ]
+    },
+    "deepread-invoice": {
+      "flags": [
+        {"kind": "ext", "text": "Needs a DeepRead account: sends documents to their API",
+         "fix": "Not scored, because it can't run without an account. An offline fallback would let it compete.",
+         "evidence": "SKILL.md: requires DEEPREAD_API_KEY; requests.post to the DeepRead API"}
+      ]
+    },
+    "laiye-adp-invoice": {
+      "flags": [
+        {"kind": "ext", "text": "Needs a Laiye ADP account: sends documents to their API",
+         "fix": "Not scored, because it can't run without an account. An offline fallback would let it compete.",
+         "evidence": "SKILL.md line 26: POST https://adp-global.laiye.com/public/v1/invoice-fast/extract"}
+      ]
+    }
+  }
+}

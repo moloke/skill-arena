@@ -134,7 +134,7 @@ def run_mock(wd: Path, task: Path, noisy: bool, rng: random.Random, skill_name: 
 SPENT = {"usd": 0.0}
 
 
-async def run_one(sem, *, agent, cat, cat_dir, task, skill, skill_dir, repeat, model, budget, max_turns, keep):
+async def run_one(sem, *, agent, cat, cat_dir, task, skill, skill_dir, repeat, model, budget, max_turns, keep, invoke=False):
     async with sem:
         if SPENT["usd"] >= SPENT.get("cap", float("inf")):
             raise SystemExit(f"total spend cap reached (${SPENT['usd']:.2f}); stopping before more runs")
@@ -142,6 +142,9 @@ async def run_one(sem, *, agent, cat, cat_dir, task, skill, skill_dir, repeat, m
         skill_name = None if skill["id"] == BASELINE else skill["skill_name"]
         wd = prepare_workdir(task, cat_dir, skill_dir, skill_name)
         prompt = cat["prompt"].format(input_path=meta["input"])
+        if invoke and skill_name:
+            # "told to use it" mode: the one sentence a user would add when they pick a skill themselves
+            prompt += f" Use the {skill_name} skill for this."
         t0 = time.monotonic()
         info = None
         for attempt in range(2):  # one retry for transient infra errors
@@ -210,7 +213,7 @@ async def run(args):
     skills = [s for s in skills if not wanted or s["id"] in wanted]
     sem = asyncio.Semaphore(args.concurrency)
     SPENT["cap"] = args.max_total_usd
-    model_slug = args.model if args.agent == "claude" else args.agent
+    model_slug = (args.model if args.agent == "claude" else args.agent) + ("+invoked" if args.invoke else "")
     out_dir = ROOT / "results" / args.category / args.split / model_slug
     out_dir.mkdir(parents=True, exist_ok=True)
     for skill in skills:
@@ -233,13 +236,15 @@ async def run(args):
             tasks_now = tasks
             offset = 1 + max((r["repeat"] for r in previous), default=-1)
         jobs = [run_one(sem, agent=args.agent, cat=cat, cat_dir=cat_dir, task=t, skill=skill, skill_dir=skill_dir,
-                        repeat=offset + r, model=args.model, budget=args.budget, max_turns=args.max_turns, keep=args.keep)
+                        repeat=offset + r, model=args.model, budget=args.budget, max_turns=args.max_turns, keep=args.keep,
+                        invoke=args.invoke)
                 for r in range(args.repeats) for t in tasks_now]
         records = previous + list(await asyncio.gather(*jobs))
         result = {
             "skill": {k: v for k, v in skill.items() if k not in ("scan",)},
             "category": args.category, "category_version": cat["version"], "split": args.split,
             "agent": args.agent, "model": args.model if args.agent == "claude" else None,
+            "mode": "invoked" if args.invoke else "unprompted",
             "run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "summary": aggregate(records, len({r["repeat"] for r in records})), "records": records,
         }
@@ -264,6 +269,7 @@ def main():
     ap.add_argument("--max-total-usd", type=float, default=25.0, help="hard stop for the whole run")
     ap.add_argument("--keep", action="store_true", help="keep temp workdirs for debugging")
     ap.add_argument("--append", action="store_true", help="add repeats to existing results instead of replacing them")
+    ap.add_argument("--invoke", action="store_true", help="tell the agent to use the skill (adds one sentence to the prompt)")
     ap.add_argument("--redo-tasks", help="comma-separated task ids to re-run (replacing their records), keeping the rest")
     asyncio.run(run(ap.parse_args()))
 

@@ -82,7 +82,8 @@ RISK_PATTERNS = [
     ("high", "destructive delete outside workdir", r"rm\s+-rf\s+(/|~|\$HOME)"),
     ("high", "reads credential files", r"\.ssh/|\.aws/credentials|id_rsa|\.netrc"),
     ("high", "obfuscated code execution", r"base64\s+-d[^\n]*\|\s*(ba)?sh|eval\(\s*(base64|atob)|exec\(\s*base64"),
-    ("medium", "sends data to an external API", r"requests\.(post|put)\(|fetch\(\s*['\"]https?://|curl\s+-X\s*POST|httpx\.post"),
+    ("medium", "sends data to an external API",
+     r"(requests\.(post|put)|httpx\.post|fetch|curl\s+-X\s*POST)[^\n]*https?://(?!localhost|127\.0\.0\.1|0\.0\.0\.0)[\w.-]+\.[a-z]{2,}"),
     ("medium", "requires an API key or token", r"[A-Z0-9_]*(API_KEY|API_TOKEN|SECRET)[A-Z0-9_]*"),
     ("low", "installs packages at runtime", r"pip3? install|npm install|apt(-get)? install|brew install"),
     ("low", "reads environment variables", r"os\.environ|process\.env|getenv\("),
@@ -93,6 +94,13 @@ def _frontmatter(text: str) -> dict:
     m = re.match(r"^---\s*\n(.*?)\n---", text, re.S)
     if not m:
         return {}
+    try:  # real YAML first; fall back to a line parser for malformed frontmatter
+        import yaml
+        data = yaml.safe_load(m.group(1))
+        if isinstance(data, dict):
+            return {k: ("" if v is None else str(v).strip()) for k, v in data.items()}
+    except Exception:  # noqa: BLE001
+        pass
     fm = {}
     for line in m.group(1).splitlines():
         if ":" in line and not line.startswith(" "):

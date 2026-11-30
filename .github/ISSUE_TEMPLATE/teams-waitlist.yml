@@ -1,0 +1,33 @@
+name: Join the teams waitlist
+description: Private skill evaluations on your own documents, or a sponsored challenge
+title: "[waitlist] <company or team>"
+labels: ["waitlist"]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. Leave out anything confidential; we'll follow up privately."
+  - type: input
+    id: who
+    attributes:
+      label: Company or team
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Best way to reach you (email or LinkedIn)
+    validations:
+      required: true
+  - type: dropdown
+    id: interest
+    attributes:
+      label: What are you interested in?
+      multiple: true
+      options:
+        - Private evaluation of skills on our documents
+        - Sponsoring a public challenge
+        - Something else
+  - type: textarea
+    id: task
+    attributes:
+      label: What do your agents do? (one or two lines, nothing confidential)

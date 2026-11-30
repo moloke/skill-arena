@@ -365,11 +365,6 @@
       "findings": [
         {
           "level": "medium",
-          "finding": "sends data to an external API",
-          "file": "skill-report.json"
-        },
-        {
-          "level": "medium",
           "finding": "requires an API key or token",
           "file": "skill-report.json"
         }
@@ -522,17 +517,12 @@
       "approx_tokens": 194,
       "frontmatter_name": "ocr",
       "structure_issues": [],
-      "risk": "medium",
+      "risk": "low",
       "findings": [
         {
           "level": "low",
           "finding": "installs packages at runtime",
           "file": "README_CN.md"
-        },
-        {
-          "level": "medium",
-          "finding": "sends data to an external API",
-          "file": "scripts/ocr.py"
         },
         {
           "level": "low",
@@ -595,11 +585,6 @@
       "structure_issues": [],
       "risk": "medium",
       "findings": [
-        {
-          "level": "medium",
-          "finding": "sends data to an external API",
-          "file": "SKILL.md"
-        },
         {
           "level": "medium",
           "finding": "requires an API key or token",
