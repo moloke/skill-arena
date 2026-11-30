@@ -1,0 +1,11 @@
+{
+  "id": "ph-003",
+  "template": "hard_multipage",
+  "variant": "pdf",
+  "difficulty": "hard",
+  "input": "input/document.pdf",
+  "kind": "invoice",
+  "n_lines": 23,
+  "number_style": "uk",
+  "deposit": true
+}

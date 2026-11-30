@@ -126,7 +126,7 @@ footer{border-top:1px solid var(--ink);color:var(--soft);font-size:13px;padding-
     <div class="thumbs" id="thumbs"></div>
   </div>
   <div>
-    <p class="sub">Hidden set by difficulty</p>
+    <p class="sub">Hidden set by layout</p>
     <div class="mix" id="mixdiff"></div>
     <p class="sub">Hidden set by document type</p>
     <div class="mix" id="mixvar"></div>
@@ -137,7 +137,7 @@ footer{border-top:1px solid var(--ink);color:var(--soft);font-size:13px;padding-
   <div>
     <h2>Scores measure what a skill does, not how popular it is</h2>
     <ul class="rules">
-      <li><b>Hidden tests.</b> 60 of the 72 tasks are never published, and fresh ones replace them over time. Skills can’t be tuned to the answers.</li>
+      <li><b>Hidden tests.</b> Most tasks are never published, and fresh ones replace them over time. Skills can’t be tuned to the answers.</li>
       <li><b>Exact grading.</b> Eight header fields (vendor, number, dates, currency, subtotal, tax, total) make up 60% of the score. Line items, matched one-to-one, make up 40%. Numbers must be within one penny.</li>
       <li><b>A no-skill baseline.</b> The same agent runs with no skill installed. A skill only earns credit for beating it.</li>
       <li><b>Unprompted use.</b> The agent is never told to use the skill. The trigger rate shows how often it picked the skill up on its own.</li>
@@ -168,7 +168,8 @@ const pct = x => (x * 100).toFixed(1);
 const $ = id => document.getElementById(id);
 
 const skills = D.skills;
-const scored = skills.filter(s => s.result).sort((a, b) => b.result.score - a.result.score);
+const r1 = x => Math.round(x * 1000) / 1000;
+const scored = skills.filter(s => s.result).sort((a, b) => (r1(b.result.score) - r1(a.result.score)) || ((a.result.cost ?? 9) - (b.result.cost ?? 9)));
 const sev = s => Math.max(0, ...s.flags.map(f => ({ext: 4, risk: 3, dup: 2, meta: 1}[f.kind] || 0)));
 const unscored = skills.filter(s => !s.result).sort((a, b) => (sev(b) - sev(a)) || a.tokens - b.tokens);
 const base = D.baseline;
@@ -183,7 +184,16 @@ const pub = D.suite.public ? D.suite.public.count : 0;
 if (D.demo) $('demo').hidden = false;
 $('mastmeta').textContent = `${D.category.name} · suite v${D.category.version} · updated ${D.generated}`;
 
-if (scored.length) {
+const beat = base ? scored.filter(s => s.result.score > base.score + 0.005) : [];
+const worse = base ? scored.filter(s => s.result.score < base.score - 0.01) : [];
+const pricier = base && base.cost != null ? scored.filter(s => s.result.cost != null && s.result.cost > base.cost * 1.05) : [];
+if (scored.length && base && !beat.length) {
+  $('finding').textContent = `No invoice skill beat Claude on its own. ${worse.length} of ${scored.length} made it less accurate and ${pricier.length} made it cost more`;
+  $('lede').textContent = `With no skill, ${base.model} scored ${pct(base.score)} on ${base.tasks} hidden hard invoices: phone photos, deposits, mixed tax rates and multi-page tables. Skills are ranked by accuracy, then cost per task. The dashed line is the no-skill baseline.`;
+  $('boardtitle').innerHTML = '<b>Score</b> (0\u2013100) \u00b7 cost per task below';
+  $('boardnote').textContent = `Baseline ${pct(base.score)} \u00b7 $${base.cost.toFixed(3)}/task`;
+  $('legend').textContent = `Score = 60% header fields + 40% line items, exact match. Ties go to the cheaper skill. ${base.repeats > 1 ? base.repeats + ' runs' : 'One run'} per task; differences under about half a point are within noise.`;
+} else if (scored.length) {
   const top = scored[0];
   const lift = base ? (top.result.score - base.score) * 100 : null;
   $('finding').textContent = `${top.name} leads invoice extraction at ${pct(top.result.score)}` +
@@ -256,7 +266,7 @@ const figs = [
 if (scored.length && base) figs.splice(1, 0, [pct(base.score), 'No-skill baseline', 'Score of the bare agent']);
 $('figs').innerHTML = figs.map(([n, l, d]) => `<div class="fig"><span class="l"><b>${esc(l)}</b>${esc(d)}</span><span class="n">${esc(n)}</span></div>`).join('');
 
-$('suitetitle').textContent = `The test: ${hidden + pub} invoices and receipts, ${hidden} kept hidden`;
+$('suitetitle').textContent = `The test: ${hidden + pub} hard invoices, ${hidden} kept hidden`;
 $('thumbs').innerHTML = D.thumbs.map(t => `<figure><div class="img"><img src="${t.src}" alt="${esc(t.label)}"></div><figcaption>${esc(t.label)} · ${esc(t.difficulty)}</figcaption></figure>`).join('');
 const mix = (obj, labels) => {
   const tot = Object.values(obj).reduce((a, b) => a + b, 0) || 1;
@@ -264,8 +274,8 @@ const mix = (obj, labels) => {
     `<div class="mixrow"><span>${esc(l)}</span><span class="track"><span class="bar" style="width:${obj[k] / tot * 100}%"></span></span><span class="num">${obj[k]}</span></div>`).join('');
 };
 if (D.suite.hidden) {
-  $('mixdiff').innerHTML = mix(D.suite.hidden.difficulty, {easy: 'Easy', medium: 'Medium', hard: 'Hard'});
-  $('mixvar').innerHTML = mix(D.suite.hidden.variant, {pdf: 'Digital PDF', scan_pdf: 'Scanned PDF', image: 'Phone photo'});
+  $('mixdiff').innerHTML = mix(D.suite.hidden.template, {hard: 'Single page', hard_multipage: 'Multi-page', classic: 'Classic', modern: 'Modern', receipt: 'Receipt'});
+  $('mixvar').innerHTML = mix(D.suite.hidden.variant, {pdf: 'Digital PDF', scan_pdf: 'Scanned PDF', image: 'Phone photo', photo: 'Phone photo'});
 }
 if (D.repo_url) $('submitstep').innerHTML = `Open an issue on <a href="${esc(D.repo_url)}/issues/new" rel="noopener">the Skill Arena repo</a> with the repo link and folder path.`;
 const FIELD = {vendor_name: 'Vendor', document_number: 'Document number', issue_date: 'Issue date', due_date: 'Due date', currency: 'Currency', subtotal: 'Subtotal', tax: 'Tax', total: 'Total', line_items: 'Line items'};

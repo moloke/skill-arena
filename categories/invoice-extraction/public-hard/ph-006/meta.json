@@ -1,0 +1,11 @@
+{
+  "id": "ph-006",
+  "template": "hard",
+  "variant": "photo",
+  "difficulty": "hard",
+  "input": "input/photo.jpg",
+  "kind": "invoice",
+  "n_lines": 9,
+  "number_style": "uk",
+  "deposit": false
+}

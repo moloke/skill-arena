@@ -1,0 +1,71 @@
+{
+  "count": 6,
+  "tasks": [
+    {
+      "id": "ph-001",
+      "template": "hard",
+      "variant": "pdf",
+      "difficulty": "hard",
+      "input": "input/document.pdf",
+      "kind": "invoice",
+      "n_lines": 5,
+      "number_style": "us",
+      "deposit": false
+    },
+    {
+      "id": "ph-002",
+      "template": "hard",
+      "variant": "photo",
+      "difficulty": "hard",
+      "input": "input/photo.jpg",
+      "kind": "invoice",
+      "n_lines": 4,
+      "number_style": "uk",
+      "deposit": true
+    },
+    {
+      "id": "ph-003",
+      "template": "hard_multipage",
+      "variant": "pdf",
+      "difficulty": "hard",
+      "input": "input/document.pdf",
+      "kind": "invoice",
+      "n_lines": 23,
+      "number_style": "uk",
+      "deposit": true
+    },
+    {
+      "id": "ph-004",
+      "template": "hard_multipage",
+      "variant": "photo",
+      "difficulty": "hard",
+      "input": "input/photos.pdf",
+      "kind": "invoice",
+      "n_lines": 21,
+      "number_style": "ch",
+      "deposit": false
+    },
+    {
+      "id": "ph-005",
+      "template": "hard_multipage",
+      "variant": "scan_pdf",
+      "difficulty": "hard",
+      "input": "input/scan.pdf",
+      "kind": "invoice",
+      "n_lines": 21,
+      "number_style": "us",
+      "deposit": false
+    },
+    {
+      "id": "ph-006",
+      "template": "hard",
+      "variant": "photo",
+      "difficulty": "hard",
+      "input": "input/photo.jpg",
+      "kind": "invoice",
+      "n_lines": 9,
+      "number_style": "uk",
+      "deposit": false
+    }
+  ]
+}

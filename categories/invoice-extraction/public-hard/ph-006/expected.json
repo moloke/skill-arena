@@ -1,0 +1,66 @@
+{
+  "vendor_name": "Brightwater Engineering Supplies Ltd",
+  "document_number": "RE-23642",
+  "issue_date": "2026-08-04",
+  "due_date": "2026-09-18",
+  "currency": "GBP",
+  "subtotal": 48281.38,
+  "tax": 9638.07,
+  "total": 57919.45,
+  "line_items": [
+    {
+      "description": "Delivery and installation",
+      "quantity": 6,
+      "unit_price": 128.45,
+      "amount": 674.36
+    },
+    {
+      "description": "Preventive maintenance visit - HVAC units 1-4, including filter replacement",
+      "quantity": 4,
+      "unit_price": 345.67,
+      "amount": 1313.55
+    },
+    {
+      "description": "Nitrile examination gloves, powder free, size L (carton of 10 boxes)",
+      "quantity": 2,
+      "unit_price": 47.92,
+      "amount": 91.05
+    },
+    {
+      "description": "Ready-mix concrete C30 (cubic metres)",
+      "quantity": 339.729,
+      "unit_price": 121.582,
+      "amount": 39239.68
+    },
+    {
+      "description": "Disposal of hazardous waste - WEEE category 3 (kg)",
+      "quantity": 73.521,
+      "unit_price": 2.214,
+      "amount": 142.43
+    },
+    {
+      "description": "Disposal of hazardous waste - WEEE category 3 (kg)",
+      "quantity": 6.654,
+      "unit_price": 0.952,
+      "amount": 6.33
+    },
+    {
+      "description": "Preventive maintenance visit - HVAC units 1-4, including filter replacement",
+      "quantity": 25,
+      "unit_price": 261.14,
+      "amount": 5875.65
+    },
+    {
+      "description": "Disposal of hazardous waste - WEEE category 3 (kg)",
+      "quantity": 353.317,
+      "unit_price": 2.119,
+      "amount": 748.68
+    },
+    {
+      "description": "Stainless steel hex bolts M8 x 40mm, A2 grade, box of 200",
+      "quantity": 6,
+      "unit_price": 35.12,
+      "amount": 189.65
+    }
+  ]
+}

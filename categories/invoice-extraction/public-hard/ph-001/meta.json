@@ -1,0 +1,11 @@
+{
+  "id": "ph-001",
+  "template": "hard",
+  "variant": "pdf",
+  "difficulty": "hard",
+  "input": "input/document.pdf",
+  "kind": "invoice",
+  "n_lines": 5,
+  "number_style": "us",
+  "deposit": false
+}

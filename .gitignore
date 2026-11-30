@@ -5,4 +5,5 @@ __pycache__/
 .pytest_cache/
 results/*/*/mock-*/
 site/demo.html
+.runs/
 .env

@@ -1,0 +1,138 @@
+{
+  "vendor_name": "Silverline Facilities Services LLC",
+  "document_number": "INV168257",
+  "issue_date": "2026-02-23",
+  "due_date": "2026-04-24",
+  "currency": "USD",
+  "subtotal": 62046.59,
+  "tax": 4300.28,
+  "total": 66346.87,
+  "line_items": [
+    {
+      "description": "Ready-mix concrete C30 (cubic metres)",
+      "quantity": 324.839,
+      "unit_price": 99.447,
+      "amount": 30689.05
+    },
+    {
+      "description": "27-inch IPS monitor with height-adjustable stand and USB-C hub",
+      "quantity": 10,
+      "unit_price": 224.64,
+      "amount": 2134.08
+    },
+    {
+      "description": "Labour - qualified electrician (hours)",
+      "quantity": 1.5,
+      "unit_price": 60.61,
+      "amount": 90.91
+    },
+    {
+      "description": "Diesel fuel (litres)",
+      "quantity": 157.16,
+      "unit_price": 1.215,
+      "amount": 190.95
+    },
+    {
+      "description": "Labour - qualified electrician (hours)",
+      "quantity": 1.5,
+      "unit_price": 55.44,
+      "amount": 83.16
+    },
+    {
+      "description": "Nitrile examination gloves, powder free, size L (carton of 10 boxes)",
+      "quantity": 10,
+      "unit_price": 36.49,
+      "amount": 364.9
+    },
+    {
+      "description": "Nitrile examination gloves, powder free, size L (carton of 10 boxes)",
+      "quantity": 12,
+      "unit_price": 60.24,
+      "amount": 650.59
+    },
+    {
+      "description": "Ready-mix concrete C30 (cubic metres)",
+      "quantity": 83.051,
+      "unit_price": 125.713,
+      "amount": 9135.52
+    },
+    {
+      "description": "Recycled A4 copier paper 80gsm, pallet of 200 reams",
+      "quantity": 25,
+      "unit_price": 561.29,
+      "amount": 14032.25
+    },
+    {
+      "description": "Deep clean of kitchen extraction ducting, per linear metre",
+      "quantity": 4,
+      "unit_price": 44.02,
+      "amount": 167.28
+    },
+    {
+      "description": "Recycled A4 copier paper 80gsm, pallet of 200 reams",
+      "quantity": 2,
+      "unit_price": 391.78,
+      "amount": 783.56
+    },
+    {
+      "description": "Disposal of hazardous waste - WEEE category 3 (kg)",
+      "quantity": 289.886,
+      "unit_price": 2.182,
+      "amount": 632.53
+    },
+    {
+      "description": "Stainless steel hex bolts M8 x 40mm, A2 grade, box of 200",
+      "quantity": 4,
+      "unit_price": 39.52,
+      "amount": 158.08
+    },
+    {
+      "description": "Vinyl banner 3m x 1m, full colour, eyelets every 50cm",
+      "quantity": 6,
+      "unit_price": 71.08,
+      "amount": 426.48
+    },
+    {
+      "description": "Deep clean of kitchen extraction ducting, per linear metre",
+      "quantity": 6,
+      "unit_price": 25.67,
+      "amount": 138.62
+    },
+    {
+      "description": "Stainless steel hex bolts M8 x 40mm, A2 grade, box of 200",
+      "quantity": 10,
+      "unit_price": 40.39,
+      "amount": 403.9
+    },
+    {
+      "description": "Nitrile examination gloves, powder free, size L (carton of 10 boxes)",
+      "quantity": 1,
+      "unit_price": 63.24,
+      "amount": 63.24
+    },
+    {
+      "description": "27-inch IPS monitor with height-adjustable stand and USB-C hub",
+      "quantity": 4,
+      "unit_price": 352.03,
+      "amount": 1408.12
+    },
+    {
+      "description": "Stainless steel hex bolts M8 x 40mm, A2 grade, box of 200",
+      "quantity": 1,
+      "unit_price": 36.69,
+      "amount": 36.69
+    },
+    {
+      "description": "Diesel fuel (litres)",
+      "quantity": 34.883,
+      "unit_price": 1.27,
+      "amount": 44.3
+    },
+    {
+      "description": "Labour - qualified electrician (hours)",
+      "quantity": 6,
+      "unit_price": 68.73,
+      "amount": 412.38
+    }
+  ]
+}

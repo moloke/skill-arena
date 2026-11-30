@@ -70,12 +70,14 @@ FIXES = {
 }
 
 
-def load_results(demo: bool) -> dict[str, dict]:
-    """Best available result per skill: hidden split preferred; real runs only unless demo."""
+def load_results(demo: bool, split_pref: str = "hidden-hard", model_pref: str | None = None) -> dict[str, dict]:
+    """Result per skill for the board's split (and model, if given); real runs only unless demo."""
     out = {}
     base = ROOT / "results" / CAT
-    for split in ("public", "hidden"):  # hidden overwrites public
+    for split in ([split_pref] if not demo else ("public", "hidden")):
         for model_dir in sorted((base / split).glob("*")) if (base / split).exists() else []:
+            if model_pref and not demo and model_dir.name != model_pref:
+                continue
             is_mock = model_dir.name.startswith("mock-")
             if is_mock and not demo:
                 continue
@@ -98,8 +100,8 @@ def load_results(demo: bool) -> dict[str, dict]:
 def thumbs() -> list[dict]:
     from pdf2image import convert_from_path
     from PIL import Image
-    pub = ROOT / "categories" / CAT / "public"
-    picks = [("p-002", "Digital PDF invoice"), ("p-007", "Phone photo of a receipt"), ("p-008", "Scanned EU invoice")]
+    pub = ROOT / "categories" / CAT / "public-hard"
+    picks = [("ph-001", "Digital PDF, deposit paid"), ("ph-002", "Phone photo, skewed and shadowed"), ("ph-005", "Scanned multi-page")]
     out = []
     for tid, label in picks:
         meta = json.loads((pub / tid / "meta.json").read_text())
@@ -114,22 +116,25 @@ def thumbs() -> list[dict]:
     return out
 
 
-def suite_stats() -> dict:
+def suite_stats(split: str = "hidden-hard") -> dict:
     stats = {}
-    for split, base in (("public", ROOT / "categories" / CAT / "public"), ("hidden", ROOT / "private" / CAT / "hidden")):
+    pub = split.replace("hidden", "public")
+    for key, base in (("public", ROOT / "categories" / CAT / pub), ("hidden", ROOT / "private" / CAT / split)):
         idx = base / "index.json"
         if idx.exists():
             tasks = json.loads(idx.read_text())["tasks"]
-            stats[split] = {"count": len(tasks), "difficulty": Counter(t["difficulty"] for t in tasks),
-                            "variant": Counter(t["variant"] for t in tasks)}
+            stats[key] = {"count": len(tasks), "difficulty": Counter(t["difficulty"] for t in tasks),
+                            "variant": Counter(t["variant"] for t in tasks),
+                          "template": Counter(t["template"] for t in tasks)}
     return stats
 
 
-def build(demo: bool, repo_url: str | None, page_url: str | None = None) -> Path:
+def build(demo: bool, repo_url: str | None, page_url: str | None = None, split: str = "hidden-hard",
+          model: str | None = "claude-sonnet-5-5") -> Path:
     cat = json.loads((ROOT / "categories" / CAT / "category.json").read_text())
     reg = load_registry(CAT, include_unrunnable=True)
     dups = find_duplicates(reg)
-    results = load_results(demo)
+    results = load_results(demo, split, model)
     names = {e["id"]: e["name"] for e in reg}
     skills = []
     for e in reg:
@@ -153,10 +158,11 @@ def build(demo: bool, repo_url: str | None, page_url: str | None = None) -> Path
                        "tokens": s["approx_tokens"], "scripts": s["scripts"], "risk": s["risk"],
                        "flags": flags, "commit": e["commit"][:7], "dup_of": dups.get(e["id"]),
                        "result": results.get(e["id"])})
-    st = suite_stats()
+    st = suite_stats(split)
     data = {
         "category": {"name": cat["name"], "summary": cat["summary"], "version": cat["version"]},
-        "suite": {k: {"count": v["count"], "difficulty": dict(v["difficulty"]), "variant": dict(v["variant"])} for k, v in st.items()},
+        "suite": {k: {"count": v["count"], "difficulty": dict(v["difficulty"]), "variant": dict(v["variant"]),
+                       "template": dict(v["template"])} for k, v in st.items()},
         "baseline": results.get("baseline-no-skill"),
         "skills": skills, "demo": demo, "repo_url": repo_url, "page_url": page_url,
         "generated": datetime.now(timezone.utc).strftime("%-d %b %Y"),
@@ -174,8 +180,10 @@ def build(demo: bool, repo_url: str | None, page_url: str | None = None) -> Path
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true")
-    ap.add_argument("--repo-url", default=None)
+    ap.add_argument("--repo-url", default="https://github.com/moloke/skill-arena")
+    ap.add_argument("--split", default="hidden-hard")
+    ap.add_argument("--model", default="claude-sonnet-5-5")
     ap.add_argument("--page-url", default="https://claude.ai/artifact/HqDQHYJLQJBf7257K5HXr3",
                     help="public URL of the leaderboard, used for share links")
     a = ap.parse_args()
-    build(a.demo, a.repo_url, a.page_url)
+    build(a.demo, a.repo_url, a.page_url, a.split, a.model)

@@ -2,29 +2,85 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Extracted invoice or receipt",
   "type": "object",
-  "required": ["vendor_name", "document_number", "issue_date", "due_date", "currency", "subtotal", "tax", "total", "line_items"],
+  "required": [
+    "vendor_name",
+    "document_number",
+    "issue_date",
+    "due_date",
+    "currency",
+    "subtotal",
+    "tax",
+    "total",
+    "line_items"
+  ],
   "additionalProperties": true,
   "properties": {
-    "vendor_name": {"type": "string", "description": "Legal or trading name of the business that issued the document"},
-    "document_number": {"type": ["string", "null"], "description": "Invoice number or receipt/transaction number exactly as printed"},
-    "issue_date": {"type": "string", "description": "Issue date in ISO format YYYY-MM-DD"},
-    "due_date": {"type": ["string", "null"], "description": "Payment due date in ISO format YYYY-MM-DD, or null if not printed"},
-    "currency": {"type": "string", "description": "ISO 4217 currency code, e.g. GBP, EUR, USD"},
-    "subtotal": {"type": "number", "description": "Total before tax (after any discounts and shipping, as printed)"},
-    "tax": {"type": "number", "description": "Total tax amount (VAT/sales tax). 0 if none"},
-    "total": {"type": "number", "description": "Final amount payable"},
+    "vendor_name": {
+      "type": "string",
+      "description": "Legal or trading name of the business that issued the document"
+    },
+    "document_number": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The invoice or receipt number exactly as printed. Not a PO, order, account or customer reference. null if none is printed"
+    },
+    "issue_date": {
+      "type": "string",
+      "description": "The invoice (issue) date in ISO format YYYY-MM-DD. Not the order, delivery or due date"
+    },
+    "due_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Payment due date in ISO format YYYY-MM-DD, or null if not printed"
+    },
+    "currency": {
+      "type": "string",
+      "description": "ISO 4217 currency code, e.g. GBP, EUR, USD"
+    },
+    "subtotal": {
+      "type": "number",
+      "description": "Net total before tax: the sum of the line item amounts"
+    },
+    "tax": {
+      "type": "number",
+      "description": "Total tax across all tax rates. 0 if none"
+    },
+    "total": {
+      "type": "number",
+      "description": "Invoice total including tax, BEFORE deducting any deposit or payment already received (so not the 'balance due' when a deposit was paid)"
+    },
     "line_items": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["description", "quantity", "unit_price", "amount"],
+        "required": [
+          "description",
+          "quantity",
+          "unit_price",
+          "amount"
+        ],
         "properties": {
-          "description": {"type": "string"},
-          "quantity": {"type": "number"},
-          "unit_price": {"type": "number"},
-          "amount": {"type": "number", "description": "Line total = quantity x unit_price"}
+          "description": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "unit_price": {
+            "type": "number",
+            "description": "Unit price as printed, before any line discount"
+          },
+          "amount": {
+            "type": "number",
+            "description": "Line total as printed (after any line discount)"
+          }
         }
-      }
+      },
+      "description": "One entry per product or service line. Do not include carried-forward/brought-forward page totals, subtotals or tax rows. A description that wraps onto two printed lines is one item"
     }
   }
 }

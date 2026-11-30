@@ -1,0 +1,36 @@
+{
+  "vendor_name": "Ashdown Building Materials Ltd",
+  "document_number": "2026-6987",
+  "issue_date": "2026-05-19",
+  "due_date": "2026-07-18",
+  "currency": "GBP",
+  "subtotal": 33514.08,
+  "tax": 6095.2,
+  "total": 39609.28,
+  "line_items": [
+    {
+      "description": "Diesel fuel (litres)",
+      "quantity": 245.082,
+      "unit_price": 1.862,
+      "amount": 399.3
+    },
+    {
+      "description": "Vinyl banner 3m x 1m, full colour, eyelets every 50cm",
+      "quantity": 6,
+      "unit_price": 111.35,
+      "amount": 668.1
+    },
+    {
+      "description": "Ready-mix concrete C30 (cubic metres)",
+      "quantity": 301.623,
+      "unit_price": 101.04,
+      "amount": 30475.99
+    },
+    {
+      "description": "27-inch IPS monitor with height-adjustable stand and USB-C hub",
+      "quantity": 6,
+      "unit_price": 375.37,
+      "amount": 1970.69
+    }
+  ]
+}

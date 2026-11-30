@@ -1,0 +1,150 @@
+{
+  "vendor_name": "Brightwater Catering Wholesale Ltd",
+  "document_number": "INV337778",
+  "issue_date": "2026-09-20",
+  "due_date": "2026-11-04",
+  "currency": "GBP",
+  "subtotal": 62557.34,
+  "tax": 11201.51,
+  "total": 73758.85,
+  "line_items": [
+    {
+      "description": "Deep clean of kitchen extraction ducting, per linear metre",
+      "quantity": 4,
+      "unit_price": 22.59,
+      "amount": 90.36
+    },
+    {
+      "description": "Annual licence - asset tracking module (per site)",
+      "quantity": 25,
+      "unit_price": 637.76,
+      "amount": 15146.8
+    },
+    {
+      "description": "27-inch IPS monitor with height-adjustable stand and USB-C hub",
+      "quantity": 6,
+      "unit_price": 299.13,
+      "amount": 1705.04
+    },
+    {
+      "description": "Vinyl banner 3m x 1m, full colour, eyelets every 50cm",
+      "quantity": 12,
+      "unit_price": 90.17,
+      "amount": 1082.04
+    },
+    {
+      "description": "27-inch IPS monitor with height-adjustable stand and USB-C hub",
+      "quantity": 10,
+      "unit_price": 306.37,
+      "amount": 2757.33
+    },
+    {
+      "description": "Deep clean of kitchen extraction ducting, per linear metre",
+      "quantity": 1,
+      "unit_price": 33.09,
+      "amount": 29.78
+    },
+    {
+      "description": "27-inch IPS monitor with height-adjustable stand and USB-C hub",
+      "quantity": 10,
+      "unit_price": 377.22,
+      "amount": 3772.2
+    },
+    {
+      "description": "Preventive maintenance visit - HVAC units 1-4, including filter replacement",
+      "quantity": 4,
+      "unit_price": 410.48,
+      "amount": 1641.92
+    },
+    {
+      "description": "Labour - qualified electrician (hours)",
+      "quantity": 1.5,
+      "unit_price": 50.46,
+      "amount": 71.91
+    },
+    {
+      "description": "Ready-mix concrete C30 (cubic metres)",
+      "quantity": 202.099,
+      "unit_price": 121.477,
+      "amount": 24550.38
+    },
+    {
+      "description": "Recycled A4 copier paper 80gsm, pallet of 200 reams",
+      "quantity": 6,
+      "unit_price": 603.41,
+      "amount": 3620.46
+    },
+    {
+      "description": "Disposal of hazardous waste - WEEE category 3 (kg)",
+      "quantity": 119.877,
+      "unit_price": 1.479,
+      "amount": 155.14
+    },
+    {
+      "description": "Diesel fuel (litres)",
+      "quantity": 64.327,
+      "unit_price": 1.206,
+      "amount": 67.88
+    },
+    {
+      "description": "Deep clean of kitchen extraction ducting, per linear metre",
+      "quantity": 3,
+      "unit_price": 38.52,
+      "amount": 115.56
+    },
+    {
+      "description": "Labour - qualified electrician (hours)",
+      "quantity": 1.5,
+      "unit_price": 65.21,
+      "amount": 85.59
+    },
+    {
+      "description": "Diesel fuel (litres)",
+      "quantity": 111.036,
+      "unit_price": 1.337,
+      "amount": 141.03
+    },
+    {
+      "description": "Disposal of hazardous waste - WEEE category 3 (kg)",
+      "quantity": 383.847,
+      "unit_price": 1.119,
+      "amount": 429.52
+    },
+    {
+      "description": "Stainless steel hex bolts M8 x 40mm, A2 grade, box of 200",
+      "quantity": 25,
+      "unit_price": 35.28,
+      "amount": 837.9
+    },
+    {
+      "description": "Disposal of hazardous waste - WEEE category 3 (kg)",
+      "quantity": 75.064,
+      "unit_price": 0.989,
+      "amount": 70.53
+    },
+    {
+      "description": "Stainless steel hex bolts M8 x 40mm, A2 grade, box of 200",
+      "quantity": 6,
+      "unit_price": 19.51,
+      "amount": 117.06
+    },
+    {
+      "description": "Preventive maintenance visit - HVAC units 1-4, including filter replacement",
+      "quantity": 4,
+      "unit_price": 551.05,
+      "amount": 2204.2
+    },
+    {
+      "description": "27-inch IPS monitor with height-adjustable stand and USB-C hub",
+      "quantity": 12,
+      "unit_price": 357.16,
+      "amount": 3857.33
+    },
+    {
+      "description": "Bottled water 500ml (case of 24)",
+      "quantity": 1,
+      "unit_price": 7.38,
+      "amount": 7.38
+    }
+  ]
+}

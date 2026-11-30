@@ -1,0 +1,11 @@
+{
+  "id": "ph-005",
+  "template": "hard_multipage",
+  "variant": "scan_pdf",
+  "difficulty": "hard",
+  "input": "input/scan.pdf",
+  "kind": "invoice",
+  "n_lines": 21,
+  "number_style": "us",
+  "deposit": false
+}

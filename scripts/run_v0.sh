@@ -18,7 +18,7 @@ STAGE="${STAGE:-all}"
 
 if [[ "$STAGE" == "1" || "$STAGE" == "all" ]]; then
   echo "== Stage 1: baseline + all skills on the 12 public tasks (validates the setup)"
-  python3 -m arena.harness --split public --model "$MODEL" --repeats 1 --concurrency 4 \
+  python3 -m arena.harness --split public --model "$MODEL" --repeats 1 --concurrency "${CONCURRENCY:-4}" \
     --budget 0.75 --max-total-usd "${STAGE1_CAP:-30}"
 fi
 
@@ -26,7 +26,7 @@ if [[ "$STAGE" == "2" || "$STAGE" == "all" ]]; then
   N=$(python3 scripts/plan_stage2.py "${STAGE2_CAP:-65}" "$MODEL")
   if [[ "$N" -lt 12 ]]; then echo "Stage 2 doesn't fit this month's budget; wait for next month's credit."; exit 0; fi
   echo "== Stage 2: baseline + all skills on $N of the 60 hidden tasks"
-  python3 -m arena.harness --split hidden --model "$MODEL" --repeats 1 --concurrency 4 \
+  python3 -m arena.harness --split hidden --model "$MODEL" --repeats 1 --concurrency "${CONCURRENCY:-4}" \
     --limit "$N" --budget 0.75 --max-total-usd "${STAGE2_CAP:-65}"
 fi
 

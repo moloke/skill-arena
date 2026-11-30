@@ -1,0 +1,11 @@
+{
+  "id": "ph-004",
+  "template": "hard_multipage",
+  "variant": "photo",
+  "difficulty": "hard",
+  "input": "input/photos.pdf",
+  "kind": "invoice",
+  "n_lines": 21,
+  "number_style": "ch",
+  "deposit": false
+}

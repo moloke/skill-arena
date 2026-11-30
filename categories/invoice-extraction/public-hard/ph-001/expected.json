@@ -1,0 +1,42 @@
+{
+  "vendor_name": "Blue Heron Catering Wholesale LLC",
+  "document_number": "RE-18878",
+  "issue_date": "2026-06-07",
+  "due_date": "2026-07-22",
+  "currency": "USD",
+  "subtotal": 1643.21,
+  "tax": 123.88,
+  "total": 1767.09,
+  "line_items": [
+    {
+      "description": "Nitrile examination gloves, powder free, size L (carton of 10 boxes)",
+      "quantity": 3,
+      "unit_price": 44.04,
+      "amount": 132.12
+    },
+    {
+      "description": "Nitrile examination gloves, powder free, size L (carton of 10 boxes)",
+      "quantity": 4,
+      "unit_price": 45.41,
+      "amount": 158.94
+    },
+    {
+      "description": "27-inch IPS monitor with height-adjustable stand and USB-C hub",
+      "quantity": 6,
+      "unit_price": 223.32,
+      "amount": 1205.93
+    },
+    {
+      "description": "Bottled water 500ml (case of 24)",
+      "quantity": 1,
+      "unit_price": 4.86,
+      "amount": 4.62
+    },
+    {
+      "description": "Diesel fuel (litres)",
+      "quantity": 78.623,
+      "unit_price": 1.801,
+      "amount": 141.6
+    }
+  ]
+}

@@ -38,14 +38,16 @@ BASELINE = "baseline-no-skill"
 
 
 def task_dirs(category: str, split: str) -> list[Path]:
-    base = ROOT / ("private" if split == "hidden" else "categories") / category / split
+    base = ROOT / ("categories" if split.startswith("public") else "private") / category / split
     if not base.exists():
         raise SystemExit(f"no {split} tasks at {base}")
     return sorted(p for p in base.iterdir() if p.is_dir())
 
 
 def prepare_workdir(task: Path, cat_dir: Path, skill_dir: Path | None, skill_name: str | None) -> Path:
-    wd = Path(tempfile.mkdtemp(prefix="arena-"))
+    runs = Path(os.environ.get("ARENA_WORKDIR", tempfile.gettempdir()))
+    runs.mkdir(parents=True, exist_ok=True)
+    wd = Path(tempfile.mkdtemp(prefix="arena-", dir=runs))
     shutil.copytree(task / "input", wd / "input")
     shutil.copy(cat_dir / "schema.json", wd / "schema.json")
     if skill_dir:
@@ -69,9 +71,18 @@ async def run_claude(wd: Path, prompt: str, skill_name: str | None, model: str, 
         "HOME": str(wd / ".home"),           # no user-level skills, settings or memory leak in
         "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
     }
+    extra = {}
+    if os.environ.get("ARENA_PRIVATE_TMP") == "1":
+        # each agent gets its own /tmp, so parallel runs can't read each other's scratch files
+        import claude_agent_sdk
+        env["ARENA_REAL_CLAUDE"] = str(Path(claude_agent_sdk.__file__).parent / "_bundled" / "claude")
+        extra["cli_path"] = str(ROOT / "scripts" / "claude_private_tmp.sh")
     opts = ClaudeAgentOptions(
+        **extra,
         cwd=str(wd),
         model=model,
+        system_prompt={"type": "preset", "preset": "claude_code"},  # the real Claude Code prompt, as users run it
+        max_buffer_size=50 * 1024 * 1024,  # scanned pages come back as large image messages
         setting_sources=["project"],
         skills=[skill_name] if skill_name else [],
         tools={"type": "preset", "preset": "claude_code"},
@@ -211,16 +222,26 @@ async def run(args):
                 print(f"skip {skill['id']}: could not fetch ({e})")
                 continue
         print(f"== {skill['id']} on {len(tasks)} {args.split} tasks x{args.repeats} [{model_slug}]")
+        out_file = out_dir / f"{skill['id']}.json"
+        redo = set(args.redo_tasks.split(",")) if args.redo_tasks else set()
+        previous = json.loads(out_file.read_text())["records"] if (args.append or redo) and out_file.exists() else []
+        if redo:
+            previous = [r for r in previous if r["task"] not in redo]
+            tasks_now = [t for t in tasks if t.name in redo]
+            offset = 0
+        else:
+            tasks_now = tasks
+            offset = 1 + max((r["repeat"] for r in previous), default=-1)
         jobs = [run_one(sem, agent=args.agent, cat=cat, cat_dir=cat_dir, task=t, skill=skill, skill_dir=skill_dir,
-                        repeat=r, model=args.model, budget=args.budget, max_turns=args.max_turns, keep=args.keep)
-                for r in range(args.repeats) for t in tasks]
-        records = await asyncio.gather(*jobs)
+                        repeat=offset + r, model=args.model, budget=args.budget, max_turns=args.max_turns, keep=args.keep)
+                for r in range(args.repeats) for t in tasks_now]
+        records = previous + list(await asyncio.gather(*jobs))
         result = {
             "skill": {k: v for k, v in skill.items() if k not in ("scan",)},
             "category": args.category, "category_version": cat["version"], "split": args.split,
             "agent": args.agent, "model": args.model if args.agent == "claude" else None,
             "run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "summary": aggregate(records, args.repeats), "records": records,
+            "summary": aggregate(records, len({r["repeat"] for r in records})), "records": records,
         }
         (out_dir / f"{skill['id']}.json").write_text(json.dumps(result, indent=2))
         s = result["summary"]
@@ -231,7 +252,7 @@ async def run(args):
 def main():
     ap = argparse.ArgumentParser(description="Run skills against a benchmark category")
     ap.add_argument("--category", default="invoice-extraction")
-    ap.add_argument("--split", choices=["public", "hidden"], default="public")
+    ap.add_argument("--split", default="public", help="public, hidden, public-hard, hidden-hard, calib")
     ap.add_argument("--agent", choices=["claude", "mock-truth", "mock-noisy"], default="claude")
     ap.add_argument("--model", default="claude-sonnet-5-5")
     ap.add_argument("--skills", help="comma-separated skill ids (default: all + baseline)")
@@ -242,6 +263,8 @@ def main():
     ap.add_argument("--max-turns", type=int, default=40)
     ap.add_argument("--max-total-usd", type=float, default=25.0, help="hard stop for the whole run")
     ap.add_argument("--keep", action="store_true", help="keep temp workdirs for debugging")
+    ap.add_argument("--append", action="store_true", help="add repeats to existing results instead of replacing them")
+    ap.add_argument("--redo-tasks", help="comma-separated task ids to re-run (replacing their records), keeping the rest")
     asyncio.run(run(ap.parse_args()))
 
 
