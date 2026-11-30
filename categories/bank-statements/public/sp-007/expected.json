@@ -1,0 +1,576 @@
+{
+  "account": {
+    "bank_name": "Hanse Privatbank AG",
+    "account_number": "DE57704594797584731628",
+    "currency": "EUR",
+    "period_start": "2026-06-01",
+    "period_end": "2026-06-30",
+    "opening_balance": 3855.06,
+    "closing_balance": 10998.78
+  },
+  "transactions": [
+    {
+      "date": "2026-06-01",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -68.96,
+      "balance": null
+    },
+    {
+      "date": "2026-06-01",
+      "description": "Lastschrift Stadtwerke Mittelland Strom",
+      "amount": -94.74,
+      "balance": null
+    },
+    {
+      "date": "2026-06-01",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -83.3,
+      "balance": null
+    },
+    {
+      "date": "2026-06-02",
+      "description": "Lastschrift Telekom Deutschland GmbH End-to-End-Ref.: NOTPROVIDED",
+      "amount": -59.02,
+      "balance": null,
+      "description_main": "Lastschrift Telekom Deutschland GmbH"
+    },
+    {
+      "date": "2026-06-02",
+      "description": "Gutschrift Kindergeld Familienkasse SVWZ+ Rechnung 4471-22",
+      "amount": 255,
+      "balance": null,
+      "description_main": "Gutschrift Kindergeld Familienkasse"
+    },
+    {
+      "date": "2026-06-02",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -17.63,
+      "balance": null
+    },
+    {
+      "date": "2026-06-02",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -174.86,
+      "balance": null
+    },
+    {
+      "date": "2026-06-03",
+      "description": "Kartenzahlung Rossmann 2231 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -4.52,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-03",
+      "description": "Lastschrift Stadtwerke Mittelland Strom",
+      "amount": -60.16,
+      "balance": null
+    },
+    {
+      "date": "2026-06-03",
+      "description": "Gutschrift Erstattung Krankenkasse SVWZ+ Rechnung 4471-22",
+      "amount": 163.59,
+      "balance": null,
+      "description_main": "Gutschrift Erstattung Krankenkasse"
+    },
+    {
+      "date": "2026-06-03",
+      "description": "Kartenzahlung EDEKA CENTER",
+      "amount": -25.39,
+      "balance": null
+    },
+    {
+      "date": "2026-06-03",
+      "description": "Gutschrift Gehalt ACME Maschinenbau GmbH",
+      "amount": 2936.35,
+      "balance": null
+    },
+    {
+      "date": "2026-06-03",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -24.44,
+      "balance": null
+    },
+    {
+      "date": "2026-06-03",
+      "description": "Bargeldauszahlung GA 33002 Kartenzahlung girocard 12:41",
+      "amount": -206.47,
+      "balance": null,
+      "description_main": "Bargeldauszahlung GA 33002"
+    },
+    {
+      "date": "2026-06-04",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711",
+      "amount": -88.52,
+      "balance": null
+    },
+    {
+      "date": "2026-06-04",
+      "description": "Kartenzahlung DB Vertrieb GmbH Kartenzahlung girocard 12:41",
+      "amount": -74.66,
+      "balance": null,
+      "description_main": "Kartenzahlung DB Vertrieb GmbH"
+    },
+    {
+      "date": "2026-06-04",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -75.85,
+      "balance": null
+    },
+    {
+      "date": "2026-06-04",
+      "description": "Lastschrift Stadtwerke Mittelland Strom EREF+ 2026-0311-88213 MREF+ M-44021",
+      "amount": -117.03,
+      "balance": null,
+      "description_main": "Lastschrift Stadtwerke Mittelland Strom"
+    },
+    {
+      "date": "2026-06-05",
+      "description": "Lastschrift Stadtwerke Mittelland Strom",
+      "amount": -123.8,
+      "balance": null
+    },
+    {
+      "date": "2026-06-05",
+      "description": "Lastschrift Stadtwerke Mittelland Strom",
+      "amount": -110.55,
+      "balance": null
+    },
+    {
+      "date": "2026-06-05",
+      "description": "Lastschrift Stadtwerke Mittelland Strom",
+      "amount": -83.0,
+      "balance": null
+    },
+    {
+      "date": "2026-06-05",
+      "description": "Gutschrift Kindergeld Familienkasse EREF+ 2026-0311-88213 MREF+ M-44021",
+      "amount": 255,
+      "balance": null,
+      "description_main": "Gutschrift Kindergeld Familienkasse"
+    },
+    {
+      "date": "2026-06-06",
+      "description": "Kartenzahlung EDEKA CENTER End-to-End-Ref.: NOTPROVIDED",
+      "amount": -60.68,
+      "balance": null,
+      "description_main": "Kartenzahlung EDEKA CENTER"
+    },
+    {
+      "date": "2026-06-08",
+      "description": "Bargeldauszahlung GA 33002 Mandatsref. KDNR 0091882",
+      "amount": -96.39,
+      "balance": null,
+      "description_main": "Bargeldauszahlung GA 33002"
+    },
+    {
+      "date": "2026-06-08",
+      "description": "Kartenzahlung ARAL Station 0815 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -74.61,
+      "balance": null,
+      "description_main": "Kartenzahlung ARAL Station 0815"
+    },
+    {
+      "date": "2026-06-08",
+      "description": "Kartenzahlung ARAL Station 0815 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -74.61,
+      "balance": null,
+      "description_main": "Kartenzahlung ARAL Station 0815"
+    },
+    {
+      "date": "2026-06-08",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -177.24,
+      "balance": null
+    },
+    {
+      "date": "2026-06-09",
+      "description": "Gutschrift Kindergeld Familienkasse",
+      "amount": 255,
+      "balance": null
+    },
+    {
+      "date": "2026-06-09",
+      "description": "Gutschrift Kindergeld Familienkasse Mandatsref. KDNR 0091882",
+      "amount": 255,
+      "balance": null,
+      "description_main": "Gutschrift Kindergeld Familienkasse"
+    },
+    {
+      "date": "2026-06-09",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -44.65,
+      "balance": null
+    },
+    {
+      "date": "2026-06-09",
+      "description": "Gutschrift Erstattung Krankenkasse",
+      "amount": 50.52,
+      "balance": null
+    },
+    {
+      "date": "2026-06-10",
+      "description": "Gutschrift Kindergeld Familienkasse",
+      "amount": 255,
+      "balance": null
+    },
+    {
+      "date": "2026-06-10",
+      "description": "Kartenzahlung ARAL Station 0815",
+      "amount": -85.61,
+      "balance": null
+    },
+    {
+      "date": "2026-06-11",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711",
+      "amount": -28.95,
+      "balance": null
+    },
+    {
+      "date": "2026-06-11",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -66.92,
+      "balance": null
+    },
+    {
+      "date": "2026-06-11",
+      "description": "Gutschrift Kindergeld Familienkasse",
+      "amount": 255,
+      "balance": null
+    },
+    {
+      "date": "2026-06-11",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -47.71,
+      "balance": null
+    },
+    {
+      "date": "2026-06-12",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -19.93,
+      "balance": null
+    },
+    {
+      "date": "2026-06-13",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711 EREF+ 2026-0311-88213 MREF+ M-44021",
+      "amount": -49.38,
+      "balance": null,
+      "description_main": "Kartenzahlung REWE SAGT DANKE 4711"
+    },
+    {
+      "date": "2026-06-14",
+      "description": "Kartenzahlung Rossmann 2231 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -30.46,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-14",
+      "description": "Kartenzahlung EDEKA CENTER EREF+ 2026-0311-88213 MREF+ M-44021",
+      "amount": -76.16,
+      "balance": null,
+      "description_main": "Kartenzahlung EDEKA CENTER"
+    },
+    {
+      "date": "2026-06-14",
+      "description": "Lastschrift Telekom Deutschland GmbH Kartenzahlung girocard 12:41",
+      "amount": -46.66,
+      "balance": null,
+      "description_main": "Lastschrift Telekom Deutschland GmbH"
+    },
+    {
+      "date": "2026-06-15",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -36.39,
+      "balance": null
+    },
+    {
+      "date": "2026-06-15",
+      "description": "Gutschrift Gehalt ACME Maschinenbau GmbH EREF+ 2026-0311-88213 MREF+ M-44021",
+      "amount": 3935.53,
+      "balance": null,
+      "description_main": "Gutschrift Gehalt ACME Maschinenbau GmbH"
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Kartenzahlung Rossmann 2231 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -26.39,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Kartenzahlung ARAL Station 0815 SVWZ+ Rechnung 4471-22",
+      "amount": -42.55,
+      "balance": null,
+      "description_main": "Kartenzahlung ARAL Station 0815"
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -13.74,
+      "balance": null
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Bargeldauszahlung GA 33002 Mandatsref. KDNR 0091882",
+      "amount": -191.03,
+      "balance": null,
+      "description_main": "Bargeldauszahlung GA 33002"
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Bargeldauszahlung GA 33002 Mandatsref. KDNR 0091882",
+      "amount": -191.03,
+      "balance": null,
+      "description_main": "Bargeldauszahlung GA 33002"
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -52.83,
+      "balance": null
+    },
+    {
+      "date": "2026-06-17",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -94.58,
+      "balance": null
+    },
+    {
+      "date": "2026-06-17",
+      "description": "Kartenzahlung Rossmann 2231 SVWZ+ Rechnung 4471-22",
+      "amount": -31.26,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-18",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711",
+      "amount": -9.22,
+      "balance": null
+    },
+    {
+      "date": "2026-06-19",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -96.66,
+      "balance": null
+    },
+    {
+      "date": "2026-06-19",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -31.79,
+      "balance": null
+    },
+    {
+      "date": "2026-06-19",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -14.46,
+      "balance": null
+    },
+    {
+      "date": "2026-06-20",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -137.2,
+      "balance": null
+    },
+    {
+      "date": "2026-06-20",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711",
+      "amount": -17.61,
+      "balance": null
+    },
+    {
+      "date": "2026-06-20",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -143.53,
+      "balance": null
+    },
+    {
+      "date": "2026-06-20",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -114.95,
+      "balance": null
+    },
+    {
+      "date": "2026-06-20",
+      "description": "Lastschrift Stadtwerke Mittelland Strom Mandatsref. KDNR 0091882",
+      "amount": -68.66,
+      "balance": null,
+      "description_main": "Lastschrift Stadtwerke Mittelland Strom"
+    },
+    {
+      "date": "2026-06-21",
+      "description": "Kartenzahlung EDEKA CENTER",
+      "amount": -62.89,
+      "balance": null
+    },
+    {
+      "date": "2026-06-21",
+      "description": "Lastschrift Stadtwerke Mittelland Strom SVWZ+ Rechnung 4471-22",
+      "amount": -101.12,
+      "balance": null,
+      "description_main": "Lastschrift Stadtwerke Mittelland Strom"
+    },
+    {
+      "date": "2026-06-21",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -14.55,
+      "balance": null
+    },
+    {
+      "date": "2026-06-22",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -10.94,
+      "balance": null
+    },
+    {
+      "date": "2026-06-22",
+      "description": "Kartenzahlung Rossmann 2231 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -11.86,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-22",
+      "description": "Kartenzahlung Rossmann 2231 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -11.86,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-22",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -29.97,
+      "balance": null
+    },
+    {
+      "date": "2026-06-23",
+      "description": "Lastschrift Stadtwerke Mittelland Strom Kartenzahlung girocard 12:41",
+      "amount": -133.37,
+      "balance": null,
+      "description_main": "Lastschrift Stadtwerke Mittelland Strom"
+    },
+    {
+      "date": "2026-06-23",
+      "description": "Kartenzahlung ARAL Station 0815",
+      "amount": -75.17,
+      "balance": null
+    },
+    {
+      "date": "2026-06-23",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711 Kartenzahlung girocard 12:41",
+      "amount": -84.74,
+      "balance": null,
+      "description_main": "Kartenzahlung REWE SAGT DANKE 4711"
+    },
+    {
+      "date": "2026-06-24",
+      "description": "Gutschrift Erstattung Krankenkasse",
+      "amount": 240.14,
+      "balance": null
+    },
+    {
+      "date": "2026-06-24",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -23.15,
+      "balance": null
+    },
+    {
+      "date": "2026-06-24",
+      "description": "Kartenzahlung EDEKA CENTER",
+      "amount": -17.96,
+      "balance": null
+    },
+    {
+      "date": "2026-06-25",
+      "description": "Kartenzahlung Rossmann 2231 Mandatsref. KDNR 0091882",
+      "amount": -3.56,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-25",
+      "description": "Lastschrift Stadtwerke Mittelland Strom",
+      "amount": -100.02,
+      "balance": null
+    },
+    {
+      "date": "2026-06-25",
+      "description": "Kartenzahlung Rossmann 2231 SVWZ+ Rechnung 4471-22",
+      "amount": -29.02,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-26",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -42.68,
+      "balance": null
+    },
+    {
+      "date": "2026-06-27",
+      "description": "Kartenzahlung ARAL Station 0815",
+      "amount": -62.45,
+      "balance": null
+    },
+    {
+      "date": "2026-06-27",
+      "description": "Lastschrift Telekom Deutschland GmbH EREF+ 2026-0311-88213 MREF+ M-44021",
+      "amount": -45.52,
+      "balance": null,
+      "description_main": "Lastschrift Telekom Deutschland GmbH"
+    },
+    {
+      "date": "2026-06-28",
+      "description": "Kartenzahlung ARAL Station 0815",
+      "amount": -51.56,
+      "balance": null
+    },
+    {
+      "date": "2026-06-29",
+      "description": "Gutschrift Kindergeld Familienkasse Kartenzahlung girocard 12:41",
+      "amount": 255,
+      "balance": null,
+      "description_main": "Gutschrift Kindergeld Familienkasse"
+    },
+    {
+      "date": "2026-06-30",
+      "description": "Gutschrift Gehalt ACME Maschinenbau GmbH",
+      "amount": 2748.16,
+      "balance": null
+    },
+    {
+      "date": "2026-06-30",
+      "description": "Lastschrift Telekom Deutschland GmbH End-to-End-Ref.: NOTPROVIDED",
+      "amount": -56.72,
+      "balance": null,
+      "description_main": "Lastschrift Telekom Deutschland GmbH"
+    },
+    {
+      "date": "2026-06-30",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -71.55,
+      "balance": null
+    },
+    {
+      "date": "2026-06-30",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -40.05,
+      "balance": null
+    },
+    {
+      "date": "2026-06-30",
+      "description": "Gutschrift Kindergeld Familienkasse",
+      "amount": 255,
+      "balance": null
+    },
+    {
+      "date": "2026-06-30",
+      "description": "Kartenzahlung DB Vertrieb GmbH EREF+ 2026-0311-88213 MREF+ M-44021",
+      "amount": -103.12,
+      "balance": null,
+      "description_main": "Kartenzahlung DB Vertrieb GmbH"
+    }
+  ]
+}

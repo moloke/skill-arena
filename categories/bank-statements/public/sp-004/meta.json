@@ -1,0 +1,11 @@
+{
+  "id": "sp-004",
+  "template": "us_checking",
+  "variant": "pdf",
+  "difficulty": "digital",
+  "input": "input/statement.pdf",
+  "kind": "statement",
+  "n_txns": 115,
+  "pages": 4,
+  "cross_year": false
+}

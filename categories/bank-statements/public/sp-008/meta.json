@@ -1,0 +1,11 @@
+{
+  "id": "sp-008",
+  "template": "us_checking",
+  "variant": "scan_pdf",
+  "difficulty": "scan",
+  "input": "input/statement_scan.pdf",
+  "kind": "statement",
+  "n_txns": 91,
+  "pages": 3,
+  "cross_year": false
+}

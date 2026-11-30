@@ -1,0 +1,567 @@
+{
+  "account": {
+    "bank_name": "Cascade Federal Credit Union",
+    "account_number": "584609585733",
+    "currency": "USD",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "opening_balance": 3158.24,
+    "closing_balance": -10576.38
+  },
+  "transactions": [
+    {
+      "date": "2026-01-01",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -49.83,
+      "balance": null
+    },
+    {
+      "date": "2026-01-01",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -5.57,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "Comcast Cable 8774 ACH",
+      "amount": -78.73,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -52.09,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -52.09,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -131.54,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "Check 2010",
+      "amount": -109.21,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -69.47,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -69.47,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -85.3,
+      "balance": null
+    },
+    {
+      "date": "2026-01-03",
+      "description": "Card Purchase Starbucks Store 11234 Card 4417 Trace 021000021448",
+      "amount": -11.15,
+      "balance": null,
+      "description_main": "Card Purchase Starbucks Store 11234"
+    },
+    {
+      "date": "2026-01-03",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -39.31,
+      "balance": null
+    },
+    {
+      "date": "2026-01-03",
+      "description": "Card Purchase Target T-2181",
+      "amount": -40.92,
+      "balance": null
+    },
+    {
+      "date": "2026-01-04",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -17.54,
+      "balance": null
+    },
+    {
+      "date": "2026-01-04",
+      "description": "Check 2011",
+      "amount": -554.13,
+      "balance": null
+    },
+    {
+      "date": "2026-01-04",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -33.41,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -5.19,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Check 2012",
+      "amount": -1057.3,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -115.71,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -5.93,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Duke Energy Payment",
+      "amount": -98.73,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "State Farm Insurance PPD",
+      "amount": -166.29,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "Duke Energy Payment Web ID: 1462141101",
+      "amount": -88.58,
+      "balance": null,
+      "description_main": "Duke Energy Payment"
+    },
+    {
+      "date": "2026-01-07",
+      "description": "State Farm Insurance PPD",
+      "amount": -141.12,
+      "balance": null
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Check 2013",
+      "amount": -107.41,
+      "balance": null
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Card Purchase Amazon Mktpl*2B7 Web ID: 1462141101",
+      "amount": -94.01,
+      "balance": null,
+      "description_main": "Card Purchase Amazon Mktpl*2B7"
+    },
+    {
+      "date": "2026-01-07",
+      "description": "State Farm Insurance PPD",
+      "amount": -166.79,
+      "balance": null
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -129.62,
+      "balance": null
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Check 2015",
+      "amount": -1133.18,
+      "balance": null
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Mobile Deposit Ref 004418",
+      "amount": 809.24,
+      "balance": null
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -34.88,
+      "balance": null
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Check 2017",
+      "amount": -1238.36,
+      "balance": null
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -42.48,
+      "balance": null
+    },
+    {
+      "date": "2026-01-11",
+      "description": "ATM Withdrawal 1450 Main St Ref# 0314 A7Z9",
+      "amount": -162.69,
+      "balance": null,
+      "description_main": "ATM Withdrawal 1450 Main St"
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Card Purchase Target T-2181",
+      "amount": -96.54,
+      "balance": null
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Check 2018",
+      "amount": -1068.05,
+      "balance": null
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Citi Card Online Payment",
+      "amount": -447.53,
+      "balance": null
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Check 2019",
+      "amount": -327.56,
+      "balance": null
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Check 2021",
+      "amount": -1286.98,
+      "balance": null
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -61.72,
+      "balance": null
+    },
+    {
+      "date": "2026-01-13",
+      "description": "State Farm Insurance PPD",
+      "amount": -170.04,
+      "balance": null
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Duke Energy Payment",
+      "amount": -204.85,
+      "balance": null
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Duke Energy Payment",
+      "amount": -174.1,
+      "balance": null
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Check 2022",
+      "amount": -125.25,
+      "balance": null
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Duke Energy Payment",
+      "amount": -207.44,
+      "balance": null
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Card Purchase Target T-2181",
+      "amount": -39.98,
+      "balance": null
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -4.64,
+      "balance": null
+    },
+    {
+      "date": "2026-01-17",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -45.66,
+      "balance": null
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Citi Card Online Payment",
+      "amount": -237.52,
+      "balance": null
+    },
+    {
+      "date": "2026-01-18",
+      "description": "Mobile Deposit Ref 004418",
+      "amount": 636.47,
+      "balance": null
+    },
+    {
+      "date": "2026-01-18",
+      "description": "Venmo Cashout PPD ID: 3264681992",
+      "amount": 107.15,
+      "balance": null
+    },
+    {
+      "date": "2026-01-18",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -102.36,
+      "balance": null
+    },
+    {
+      "date": "2026-01-18",
+      "description": "Check 2024",
+      "amount": -577.52,
+      "balance": null
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -5.93,
+      "balance": null
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -51.53,
+      "balance": null
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -99.09,
+      "balance": null
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -8.01,
+      "balance": null
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Card Purchase Amazon Mktpl*2B7",
+      "amount": -41.72,
+      "balance": null
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Card Purchase Target T-2181",
+      "amount": -127.78,
+      "balance": null
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -96.74,
+      "balance": null
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Check 2025",
+      "amount": -902.92,
+      "balance": null
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Card Purchase Target T-2181",
+      "amount": -21.37,
+      "balance": null
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Card Purchase Trader Joe's #552 Ref# 0314 A7Z9",
+      "amount": -88.38,
+      "balance": null,
+      "description_main": "Card Purchase Trader Joe's #552"
+    },
+    {
+      "date": "2026-01-24",
+      "description": "ATM Withdrawal 1450 Main St Ref# 0314 A7Z9",
+      "amount": -48.46,
+      "balance": null,
+      "description_main": "ATM Withdrawal 1450 Main St"
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Check 2026",
+      "amount": -508.18,
+      "balance": null
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -5.3,
+      "balance": null
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -10.16,
+      "balance": null
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Card Purchase Target T-2181",
+      "amount": -64.54,
+      "balance": null
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -22.53,
+      "balance": null
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -8.93,
+      "balance": null
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Zelle Payment From J SMITH",
+      "amount": 314.32,
+      "balance": null
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Check 2028",
+      "amount": -162.6,
+      "balance": null
+    },
+    {
+      "date": "2026-01-27",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -174.44,
+      "balance": null
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -52.17,
+      "balance": null
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Check 2030",
+      "amount": -189.71,
+      "balance": null
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -5.54,
+      "balance": null
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -7.33,
+      "balance": null
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -80.21,
+      "balance": null
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Citi Card Online Payment",
+      "amount": -114.21,
+      "balance": null
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Citi Card Online Payment",
+      "amount": -877.98,
+      "balance": null
+    },
+    {
+      "date": "2026-01-30",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -120.23,
+      "balance": null
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Card Purchase Starbucks Store 11234 Web ID: 1462141101",
+      "amount": -4.17,
+      "balance": null,
+      "description_main": "Card Purchase Starbucks Store 11234"
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Card Purchase Amazon Mktpl*2B7 Web ID: 1462141101",
+      "amount": -25.6,
+      "balance": null,
+      "description_main": "Card Purchase Amazon Mktpl*2B7"
+    },
+    {
+      "date": "2026-01-30",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -123.99,
+      "balance": null
+    },
+    {
+      "date": "2026-01-30",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -123.99,
+      "balance": null
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -39.1,
+      "balance": null
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Card Purchase Amazon Mktpl*2B7",
+      "amount": -36.45,
+      "balance": null
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Venmo Cashout PPD ID: 3264681992",
+      "amount": 238.33,
+      "balance": null
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -8.72,
+      "balance": null
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Card Purchase Target T-2181",
+      "amount": -44.71,
+      "balance": null
+    },
+    {
+      "date": "2026-01-31",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -171.64,
+      "balance": null
+    }
+  ]
+}

@@ -1,0 +1,635 @@
+{
+  "account": {
+    "bank_name": "Tamar Mutual",
+    "account_number": "94253422",
+    "currency": "GBP",
+    "period_start": "2025-12-10",
+    "period_end": "2026-01-08",
+    "opening_balance": 2340.46,
+    "closing_balance": 12559.25
+  },
+  "transactions": [
+    {
+      "date": "2025-12-10",
+      "description": "PAYPAL *EBAY",
+      "amount": -13.69,
+      "balance": 2326.77
+    },
+    {
+      "date": "2025-12-10",
+      "description": "PAYPAL *EBAY",
+      "amount": -13.69,
+      "balance": 2313.08
+    },
+    {
+      "date": "2025-12-10",
+      "description": "BRITISH GAS",
+      "amount": -100.0,
+      "balance": 2213.08
+    },
+    {
+      "date": "2025-12-11",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -78.9,
+      "balance": 2134.18
+    },
+    {
+      "date": "2025-12-11",
+      "description": "RYANAIR DAC EUR 116.57 @ 1.1582",
+      "amount": -100.65,
+      "balance": 2033.53,
+      "description_main": "RYANAIR DAC"
+    },
+    {
+      "date": "2025-12-11",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -3.01,
+      "balance": 2030.52
+    },
+    {
+      "date": "2025-12-11",
+      "description": "TFL TRAVEL CH",
+      "amount": -4.46,
+      "balance": 2026.06
+    },
+    {
+      "date": "2025-12-11",
+      "description": "STEAM GAMES USD 297.47 @ 1.2544",
+      "amount": -237.14,
+      "balance": 1788.92,
+      "description_main": "STEAM GAMES"
+    },
+    {
+      "date": "2025-12-11",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -7.09,
+      "balance": 1781.83
+    },
+    {
+      "date": "2025-12-11",
+      "description": "AMAZON.DE EUR 248.57 @ 1.1572",
+      "amount": -214.8,
+      "balance": 1567.03,
+      "description_main": "AMAZON.DE"
+    },
+    {
+      "date": "2025-12-11",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -6.42,
+      "balance": 1560.61
+    },
+    {
+      "date": "2025-12-11",
+      "description": "DELIVEROO",
+      "amount": -33.45,
+      "balance": 1527.16
+    },
+    {
+      "date": "2025-12-12",
+      "description": "TFL TRAVEL CH",
+      "amount": -10.43,
+      "balance": 1516.73
+    },
+    {
+      "date": "2025-12-12",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -35.91,
+      "balance": 1480.82
+    },
+    {
+      "date": "2025-12-13",
+      "description": "HMRC TAX REFUND",
+      "amount": 168.46,
+      "balance": 1649.28
+    },
+    {
+      "date": "2025-12-13",
+      "description": "SHELL WISBECH RD REF 0042 8812 76",
+      "amount": -32.33,
+      "balance": 1616.95,
+      "description_main": "SHELL WISBECH RD"
+    },
+    {
+      "date": "2025-12-13",
+      "description": "SHELL WISBECH RD CARD 4417 CONTACTLESS",
+      "amount": -73.38,
+      "balance": 1543.57,
+      "description_main": "SHELL WISBECH RD"
+    },
+    {
+      "date": "2025-12-13",
+      "description": "TESCO STORES 3021",
+      "amount": -39.5,
+      "balance": 1504.07
+    },
+    {
+      "date": "2025-12-14",
+      "description": "BOOTS 1123",
+      "amount": -31.69,
+      "balance": 1472.38
+    },
+    {
+      "date": "2025-12-14",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -78.54,
+      "balance": 1393.84
+    },
+    {
+      "date": "2025-12-14",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -46.55,
+      "balance": 1347.29
+    },
+    {
+      "date": "2025-12-15",
+      "description": "TESCO STORES 3021 REF 0042 8812 76",
+      "amount": -26.86,
+      "balance": 1320.43,
+      "description_main": "TESCO STORES 3021"
+    },
+    {
+      "date": "2025-12-15",
+      "description": "COSTA COFFEE 41922 FP 14/03/26 1402 5739284",
+      "amount": -3.85,
+      "balance": 1316.58,
+      "description_main": "COSTA COFFEE 41922"
+    },
+    {
+      "date": "2025-12-16",
+      "description": "HMRC TAX REFUND",
+      "amount": 103.31,
+      "balance": 1419.89
+    },
+    {
+      "date": "2025-12-16",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 2517.53,
+      "balance": 3937.42
+    },
+    {
+      "date": "2025-12-16",
+      "description": "JOHN LEWIS",
+      "amount": -66.55,
+      "balance": 3870.87
+    },
+    {
+      "date": "2025-12-17",
+      "description": "JOHN LEWIS",
+      "amount": -80.16,
+      "balance": 3790.71
+    },
+    {
+      "date": "2025-12-17",
+      "description": "PAYPAL *EBAY",
+      "amount": -69.11,
+      "balance": 3721.6
+    },
+    {
+      "date": "2025-12-17",
+      "description": "PRET A MANGER",
+      "amount": -5.48,
+      "balance": 3716.12
+    },
+    {
+      "date": "2025-12-17",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -54.6,
+      "balance": 3661.52
+    },
+    {
+      "date": "2025-12-17",
+      "description": "AMAZON.DE EUR 229.14 @ 1.17",
+      "amount": -195.85,
+      "balance": 3465.67,
+      "description_main": "AMAZON.DE"
+    },
+    {
+      "date": "2025-12-17",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -5.86,
+      "balance": 3459.81
+    },
+    {
+      "date": "2025-12-17",
+      "description": "PRET A MANGER",
+      "amount": -10.06,
+      "balance": 3449.75
+    },
+    {
+      "date": "2025-12-18",
+      "description": "COSTA COFFEE 41922",
+      "amount": -4.04,
+      "balance": 3445.71
+    },
+    {
+      "date": "2025-12-18",
+      "description": "COSTA COFFEE 41922",
+      "amount": -4.04,
+      "balance": 3441.67
+    },
+    {
+      "date": "2025-12-18",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -16.45,
+      "balance": 3425.22
+    },
+    {
+      "date": "2025-12-18",
+      "description": "SPOTIFY VIA MOBILE - PYMT",
+      "amount": -11.99,
+      "balance": 3413.23,
+      "description_main": "SPOTIFY"
+    },
+    {
+      "date": "2025-12-18",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -50.79,
+      "balance": 3362.44
+    },
+    {
+      "date": "2025-12-19",
+      "description": "HMRC TAX REFUND",
+      "amount": 125.06,
+      "balance": 3487.5
+    },
+    {
+      "date": "2025-12-19",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -7.56,
+      "balance": 3479.94
+    },
+    {
+      "date": "2025-12-19",
+      "description": "SPOTIFY",
+      "amount": -11.99,
+      "balance": 3467.95
+    },
+    {
+      "date": "2025-12-20",
+      "description": "ARGOS LTD",
+      "amount": -84.98,
+      "balance": 3382.97
+    },
+    {
+      "date": "2025-12-20",
+      "description": "GREGGS 0412",
+      "amount": -4.82,
+      "balance": 3378.15
+    },
+    {
+      "date": "2025-12-21",
+      "description": "UBER *TRIP ON 12 MAR BCC",
+      "amount": -32.2,
+      "balance": 3345.95,
+      "description_main": "UBER *TRIP"
+    },
+    {
+      "date": "2025-12-21",
+      "description": "UBER *TRIP",
+      "amount": -31.33,
+      "balance": 3314.62
+    },
+    {
+      "date": "2025-12-21",
+      "description": "UBER *TRIP",
+      "amount": -31.33,
+      "balance": 3283.29
+    },
+    {
+      "date": "2025-12-21",
+      "description": "PAYPAL *EBAY",
+      "amount": -66.85,
+      "balance": 3216.44
+    },
+    {
+      "date": "2025-12-21",
+      "description": "BOOTS 1123",
+      "amount": -8.06,
+      "balance": 3208.38
+    },
+    {
+      "date": "2025-12-21",
+      "description": "VODAFONE LTD",
+      "amount": -41.1,
+      "balance": 3167.28
+    },
+    {
+      "date": "2025-12-21",
+      "description": "SPOTIFY",
+      "amount": -11.99,
+      "balance": 3155.29
+    },
+    {
+      "date": "2025-12-22",
+      "description": "SHELL WISBECH RD",
+      "amount": -56.42,
+      "balance": 3098.87
+    },
+    {
+      "date": "2025-12-22",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 2358.29,
+      "balance": 5457.16
+    },
+    {
+      "date": "2025-12-23",
+      "description": "TRANSFER FROM 20-11-04 31884410",
+      "amount": 499.23,
+      "balance": 5956.39
+    },
+    {
+      "date": "2025-12-23",
+      "description": "VODAFONE LTD",
+      "amount": -32.34,
+      "balance": 5924.05
+    },
+    {
+      "date": "2025-12-23",
+      "description": "JOHN LEWIS",
+      "amount": -163.7,
+      "balance": 5760.35
+    },
+    {
+      "date": "2025-12-23",
+      "description": "COSTA COFFEE 41922",
+      "amount": -8.25,
+      "balance": 5752.1
+    },
+    {
+      "date": "2025-12-24",
+      "description": "REFUND AMAZON.CO.UK",
+      "amount": 71.66,
+      "balance": 5823.76
+    },
+    {
+      "date": "2025-12-24",
+      "description": "GREGGS 0412",
+      "amount": -4.39,
+      "balance": 5819.37
+    },
+    {
+      "date": "2025-12-24",
+      "description": "DELIVEROO VIA MOBILE - PYMT",
+      "amount": -25.2,
+      "balance": 5794.17,
+      "description_main": "DELIVEROO"
+    },
+    {
+      "date": "2025-12-25",
+      "description": "GREGGS 0412",
+      "amount": -6.78,
+      "balance": 5787.39
+    },
+    {
+      "date": "2025-12-25",
+      "description": "PAYPAL *EBAY",
+      "amount": -63.79,
+      "balance": 5723.6
+    },
+    {
+      "date": "2025-12-25",
+      "description": "COSTA COFFEE 41922",
+      "amount": -7.69,
+      "balance": 5715.91
+    },
+    {
+      "date": "2025-12-25",
+      "description": "BRITISH GAS CARD 4417 CONTACTLESS",
+      "amount": -123.46,
+      "balance": 5592.45,
+      "description_main": "BRITISH GAS"
+    },
+    {
+      "date": "2025-12-26",
+      "description": "DELIVEROO",
+      "amount": -36.22,
+      "balance": 5556.23
+    },
+    {
+      "date": "2025-12-26",
+      "description": "PRET A MANGER",
+      "amount": -4.34,
+      "balance": 5551.89
+    },
+    {
+      "date": "2025-12-27",
+      "description": "JOHN LEWIS",
+      "amount": -95.73,
+      "balance": 5456.16
+    },
+    {
+      "date": "2025-12-27",
+      "description": "ARGOS LTD",
+      "amount": -90.23,
+      "balance": 5365.93
+    },
+    {
+      "date": "2025-12-27",
+      "description": "TFL TRAVEL CH",
+      "amount": -3.64,
+      "balance": 5362.29
+    },
+    {
+      "date": "2025-12-28",
+      "description": "COSTA COFFEE 41922 FP 14/03/26 1402 5739284",
+      "amount": -4.47,
+      "balance": 5357.82,
+      "description_main": "COSTA COFFEE 41922"
+    },
+    {
+      "date": "2025-12-28",
+      "description": "PRET A MANGER",
+      "amount": -8.32,
+      "balance": 5349.5
+    },
+    {
+      "date": "2025-12-29",
+      "description": "PAYPAL *EBAY ON 12 MAR BCC",
+      "amount": -51.31,
+      "balance": 5298.19,
+      "description_main": "PAYPAL *EBAY"
+    },
+    {
+      "date": "2025-12-29",
+      "description": "COSTA COFFEE 41922",
+      "amount": -5.51,
+      "balance": 5292.68
+    },
+    {
+      "date": "2025-12-30",
+      "description": "PAYPAL *EBAY REF 0042 8812 76",
+      "amount": -48.59,
+      "balance": 5244.09,
+      "description_main": "PAYPAL *EBAY"
+    },
+    {
+      "date": "2025-12-30",
+      "description": "ARGOS LTD",
+      "amount": -128.71,
+      "balance": 5115.38
+    },
+    {
+      "date": "2025-12-30",
+      "description": "DELIVEROO",
+      "amount": -31.12,
+      "balance": 5084.26
+    },
+    {
+      "date": "2025-12-31",
+      "description": "BOOTS 1123",
+      "amount": -37.16,
+      "balance": 5047.1
+    },
+    {
+      "date": "2025-12-31",
+      "description": "VODAFONE LTD ON 12 MAR BCC",
+      "amount": -41.18,
+      "balance": 5005.92,
+      "description_main": "VODAFONE LTD"
+    },
+    {
+      "date": "2026-01-01",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 3278.41,
+      "balance": 8284.33
+    },
+    {
+      "date": "2026-01-01",
+      "description": "JOHN LEWIS",
+      "amount": -192.23,
+      "balance": 8092.1
+    },
+    {
+      "date": "2026-01-02",
+      "description": "TESCO STORES 3021",
+      "amount": -20.45,
+      "balance": 8071.65
+    },
+    {
+      "date": "2026-01-02",
+      "description": "JOHN LEWIS",
+      "amount": -167.51,
+      "balance": 7904.14
+    },
+    {
+      "date": "2026-01-03",
+      "description": "JOHN LEWIS",
+      "amount": -166.26,
+      "balance": 7737.88
+    },
+    {
+      "date": "2026-01-03",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -79.9,
+      "balance": 7657.98
+    },
+    {
+      "date": "2026-01-03",
+      "description": "PAYPAL *EBAY",
+      "amount": -54.19,
+      "balance": 7603.79
+    },
+    {
+      "date": "2026-01-03",
+      "description": "JOHN LEWIS",
+      "amount": -200.29,
+      "balance": 7403.5
+    },
+    {
+      "date": "2026-01-03",
+      "description": "GREGGS 0412",
+      "amount": -5.35,
+      "balance": 7398.15
+    },
+    {
+      "date": "2026-01-04",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 2931.3,
+      "balance": 10329.45
+    },
+    {
+      "date": "2026-01-04",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 2690.23,
+      "balance": 13019.68
+    },
+    {
+      "date": "2026-01-04",
+      "description": "PRET A MANGER",
+      "amount": -7.93,
+      "balance": 13011.75
+    },
+    {
+      "date": "2026-01-05",
+      "description": "TESCO STORES 3021",
+      "amount": -60.33,
+      "balance": 12951.42
+    },
+    {
+      "date": "2026-01-05",
+      "description": "ARGOS LTD ON 12 MAR BCC",
+      "amount": -94.01,
+      "balance": 12857.41,
+      "description_main": "ARGOS LTD"
+    },
+    {
+      "date": "2026-01-06",
+      "description": "GREGGS 0412 ON 12 MAR BCC",
+      "amount": -6.21,
+      "balance": 12851.2,
+      "description_main": "GREGGS 0412"
+    },
+    {
+      "date": "2026-01-06",
+      "description": "TFL TRAVEL CH",
+      "amount": -3.75,
+      "balance": 12847.45
+    },
+    {
+      "date": "2026-01-07",
+      "description": "NETFLIX.COM",
+      "amount": -12.74,
+      "balance": 12834.71
+    },
+    {
+      "date": "2026-01-07",
+      "description": "BOOKING.COM EUR 196.67 @ 1.1569",
+      "amount": -170.0,
+      "balance": 12664.71,
+      "description_main": "BOOKING.COM"
+    },
+    {
+      "date": "2026-01-07",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -5.08,
+      "balance": 12659.63
+    },
+    {
+      "date": "2026-01-07",
+      "description": "BOOTS 1123 CARD 4417 CONTACTLESS",
+      "amount": -3.88,
+      "balance": 12655.75,
+      "description_main": "BOOTS 1123"
+    },
+    {
+      "date": "2026-01-08",
+      "description": "AMAZON.CO.UK*2K4L1 VIA MOBILE - PYMT",
+      "amount": -56.91,
+      "balance": 12598.84,
+      "description_main": "AMAZON.CO.UK*2K4L1"
+    },
+    {
+      "date": "2026-01-08",
+      "description": "AMAZON.DE EUR 44.16 @ 1.1489",
+      "amount": -38.44,
+      "balance": 12560.4,
+      "description_main": "AMAZON.DE"
+    },
+    {
+      "date": "2026-01-08",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -1.15,
+      "balance": 12559.25
+    }
+  ]
+}

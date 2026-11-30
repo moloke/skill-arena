@@ -1,0 +1,280 @@
+{
+  "account": {
+    "bank_name": "Northgate Bank plc",
+    "account_number": "79794302",
+    "currency": "GBP",
+    "period_start": "2025-12-08",
+    "period_end": "2026-01-07",
+    "opening_balance": 2370.92,
+    "closing_balance": 3416.96
+  },
+  "transactions": [
+    {
+      "date": "2025-12-09",
+      "description": "COSTA COFFEE 41922",
+      "amount": -6.18,
+      "balance": 2364.74
+    },
+    {
+      "date": "2025-12-11",
+      "description": "PRET A MANGER FP 14/03/26 1402 5739284",
+      "amount": -8.71,
+      "balance": 2356.03,
+      "description_main": "PRET A MANGER"
+    },
+    {
+      "date": "2025-12-12",
+      "description": "REFUND AMAZON.CO.UK",
+      "amount": 50.63,
+      "balance": 2406.66
+    },
+    {
+      "date": "2025-12-13",
+      "description": "PRET A MANGER",
+      "amount": -11.58,
+      "balance": 2395.08
+    },
+    {
+      "date": "2025-12-15",
+      "description": "COSTA COFFEE 41922",
+      "amount": -8.56,
+      "balance": null
+    },
+    {
+      "date": "2025-12-15",
+      "description": "SAINSBURYS S/MKT REF 0042 8812 76",
+      "amount": -13.43,
+      "balance": null,
+      "description_main": "SAINSBURYS S/MKT"
+    },
+    {
+      "date": "2025-12-15",
+      "description": "TESCO STORES 3021",
+      "amount": -53.85,
+      "balance": null
+    },
+    {
+      "date": "2025-12-15",
+      "description": "UBER *TRIP",
+      "amount": -17.08,
+      "balance": 2302.16
+    },
+    {
+      "date": "2025-12-16",
+      "description": "DELIVEROO",
+      "amount": -32.29,
+      "balance": 2269.87
+    },
+    {
+      "date": "2025-12-17",
+      "description": "JOHN LEWIS",
+      "amount": -101.01,
+      "balance": null
+    },
+    {
+      "date": "2025-12-17",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -105.88,
+      "balance": 2062.98
+    },
+    {
+      "date": "2025-12-20",
+      "description": "THAMES WATER",
+      "amount": -50.39,
+      "balance": null
+    },
+    {
+      "date": "2025-12-20",
+      "description": "JOHN LEWIS FP 14/03/26 1402 5739284",
+      "amount": -189.63,
+      "balance": null,
+      "description_main": "JOHN LEWIS"
+    },
+    {
+      "date": "2025-12-20",
+      "description": "PAYPAL *EBAY",
+      "amount": -50.41,
+      "balance": 1772.55
+    },
+    {
+      "date": "2025-12-21",
+      "description": "BOOTS 1123",
+      "amount": -23.23,
+      "balance": null
+    },
+    {
+      "date": "2025-12-21",
+      "description": "SHELL WISBECH RD",
+      "amount": -55.08,
+      "balance": 1694.24
+    },
+    {
+      "date": "2025-12-23",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -118.73,
+      "balance": 1575.51
+    },
+    {
+      "date": "2025-12-24",
+      "description": "TESCO STORES 3021",
+      "amount": -8.46,
+      "balance": null
+    },
+    {
+      "date": "2025-12-24",
+      "description": "JOHN LEWIS",
+      "amount": -37.08,
+      "balance": 1529.97
+    },
+    {
+      "date": "2025-12-25",
+      "description": "COSTA COFFEE 41922 VIA MOBILE - PYMT",
+      "amount": -8.5,
+      "balance": 1521.47,
+      "description_main": "COSTA COFFEE 41922"
+    },
+    {
+      "date": "2025-12-26",
+      "description": "REFUND AMAZON.CO.UK",
+      "amount": 62.29,
+      "balance": null
+    },
+    {
+      "date": "2025-12-26",
+      "description": "STEAM GAMES USD 280.02 @ 1.2621",
+      "amount": -221.87,
+      "balance": null,
+      "description_main": "STEAM GAMES"
+    },
+    {
+      "date": "2025-12-26",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -6.63,
+      "balance": 1355.26
+    },
+    {
+      "date": "2025-12-27",
+      "description": "TFL TRAVEL CH",
+      "amount": -4.1,
+      "balance": 1351.16
+    },
+    {
+      "date": "2025-12-28",
+      "description": "NETFLIX.COM",
+      "amount": -12.67,
+      "balance": null
+    },
+    {
+      "date": "2025-12-28",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 3086.65,
+      "balance": null
+    },
+    {
+      "date": "2025-12-28",
+      "description": "PAYPAL *EBAY CARD 4417 CONTACTLESS",
+      "amount": -5.54,
+      "balance": 4419.6,
+      "description_main": "PAYPAL *EBAY"
+    },
+    {
+      "date": "2025-12-30",
+      "description": "PAYPAL *EBAY REF 0042 8812 76",
+      "amount": -76.57,
+      "balance": null,
+      "description_main": "PAYPAL *EBAY"
+    },
+    {
+      "date": "2025-12-30",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -114.67,
+      "balance": 4228.36
+    },
+    {
+      "date": "2025-12-31",
+      "description": "COSTA COFFEE 41922",
+      "amount": -5.61,
+      "balance": 4222.75
+    },
+    {
+      "date": "2026-01-01",
+      "description": "DELIVEROO",
+      "amount": -19.97,
+      "balance": null
+    },
+    {
+      "date": "2026-01-01",
+      "description": "STEAM GAMES USD 137.40 @ 1.2899",
+      "amount": -106.52,
+      "balance": null,
+      "description_main": "STEAM GAMES"
+    },
+    {
+      "date": "2026-01-01",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -3.18,
+      "balance": 4093.08
+    },
+    {
+      "date": "2026-01-02",
+      "description": "PAYPAL *EBAY",
+      "amount": -48.06,
+      "balance": null
+    },
+    {
+      "date": "2026-01-02",
+      "description": "ARGOS LTD VIA MOBILE - PYMT",
+      "amount": -76.74,
+      "balance": 3968.28,
+      "description_main": "ARGOS LTD"
+    },
+    {
+      "date": "2026-01-03",
+      "description": "TESCO STORES 3021",
+      "amount": -34.3,
+      "balance": 3933.98
+    },
+    {
+      "date": "2026-01-04",
+      "description": "JOHN LEWIS",
+      "amount": -162.28,
+      "balance": null
+    },
+    {
+      "date": "2026-01-04",
+      "description": "THAMES WATER",
+      "amount": -52.1,
+      "balance": 3719.6
+    },
+    {
+      "date": "2026-01-05",
+      "description": "DELIVEROO",
+      "amount": -13.6,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "PAYPAL *EBAY",
+      "amount": -26.35,
+      "balance": null
+    },
+    {
+      "date": "2026-01-05",
+      "description": "DELIVEROO",
+      "amount": -35.69,
+      "balance": 3643.96
+    },
+    {
+      "date": "2026-01-06",
+      "description": "PAYPAL *EBAY",
+      "amount": -42.77,
+      "balance": 3601.19
+    },
+    {
+      "date": "2026-01-07",
+      "description": "JOHN LEWIS",
+      "amount": -184.23,
+      "balance": 3416.96
+    }
+  ]
+}

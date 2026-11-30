@@ -4,7 +4,9 @@ An independent leaderboard for agent skills. We score skills by **measured resul
 
 **Live leaderboard:** https://moloke.github.io/skill-arena/
 
-First category: **invoice & receipt extraction** (digital PDFs, scanned PDFs and phone photos → structured JSON).
+Categories:
+- **Invoice & receipt extraction** (digital PDFs, scanned PDFs and phone photos → structured JSON). Scored.
+- **Bank statement extraction** (2–6 page statements; UK, German and US layouts; scans and phone photos → every transaction plus the account summary). Suite and skill check done; first scored run on Haiku 5.5 is next (`scripts/run_statements.sh`). Page: `/bank-statements/`.
 
 ## First results (30 Nov 2026)
 
@@ -25,6 +27,9 @@ First category: **invoice & receipt extraction** (digital PDFs, scanned PDFs and
 | Path | What it is |
 | --- | --- |
 | `categories/invoice-extraction/` | Category config, output schema, 12 public sample tasks with answers |
+| `categories/bank-statements/` | Statement category: config, schema, 12 public sample statements (one per layout × input type) |
+| `arena/generate_statements.py` | Statement generator: 4 layouts, carried/brought-forward rows, wrapped descriptions, FX fees, overdrafts, New Year periods |
+| `skills/bank-statements.json`, `.reviews.json` | Statement skill registry (16 skills, pinned) and hand-checked flags |
 | `private/` *(git-ignored)* | The 60-task hidden suite and its seed. Never commit this. |
 | `arena/generate_invoices.py` | Synthetic document generator with exact ground truth (6 templates, 3 currencies, scans and photos) |
 | `arena/grade.py` | Deterministic grader: 60% header fields, 40% line items, 1p tolerance |

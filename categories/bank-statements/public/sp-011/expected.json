@@ -1,0 +1,338 @@
+{
+  "account": {
+    "bank_name": "Volksbank Mittelland eG",
+    "account_number": "DE95756792692340317601",
+    "currency": "EUR",
+    "period_start": "2026-06-01",
+    "period_end": "2026-06-30",
+    "opening_balance": 997.58,
+    "closing_balance": 5917.6
+  },
+  "transactions": [
+    {
+      "date": "2026-06-02",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -79.93,
+      "balance": null
+    },
+    {
+      "date": "2026-06-02",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -101.5,
+      "balance": null
+    },
+    {
+      "date": "2026-06-03",
+      "description": "Kartenzahlung ARAL Station 0815",
+      "amount": -48.32,
+      "balance": null
+    },
+    {
+      "date": "2026-06-05",
+      "description": "Kartenzahlung EDEKA CENTER End-to-End-Ref.: NOTPROVIDED",
+      "amount": -61.68,
+      "balance": null,
+      "description_main": "Kartenzahlung EDEKA CENTER"
+    },
+    {
+      "date": "2026-06-05",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -129.07,
+      "balance": null
+    },
+    {
+      "date": "2026-06-05",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -22.76,
+      "balance": null
+    },
+    {
+      "date": "2026-06-07",
+      "description": "Lastschrift Telekom Deutschland GmbH SVWZ+ Rechnung 4471-22",
+      "amount": -51.66,
+      "balance": null,
+      "description_main": "Lastschrift Telekom Deutschland GmbH"
+    },
+    {
+      "date": "2026-06-07",
+      "description": "Kartenzahlung Rossmann 2231 Mandatsref. KDNR 0091882",
+      "amount": -31.15,
+      "balance": null,
+      "description_main": "Kartenzahlung Rossmann 2231"
+    },
+    {
+      "date": "2026-06-08",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -79.23,
+      "balance": null
+    },
+    {
+      "date": "2026-06-08",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -13.2,
+      "balance": null
+    },
+    {
+      "date": "2026-06-09",
+      "description": "Kartenzahlung EDEKA CENTER",
+      "amount": -37.44,
+      "balance": null
+    },
+    {
+      "date": "2026-06-09",
+      "description": "Gutschrift Kindergeld Familienkasse",
+      "amount": 255,
+      "balance": null
+    },
+    {
+      "date": "2026-06-10",
+      "description": "Kartenzahlung ARAL Station 0815",
+      "amount": -52.37,
+      "balance": null
+    },
+    {
+      "date": "2026-06-11",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -72.66,
+      "balance": null
+    },
+    {
+      "date": "2026-06-11",
+      "description": "Kartenzahlung EDEKA CENTER",
+      "amount": -31.91,
+      "balance": null
+    },
+    {
+      "date": "2026-06-12",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711",
+      "amount": -27.82,
+      "balance": null
+    },
+    {
+      "date": "2026-06-12",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -52.9,
+      "balance": null
+    },
+    {
+      "date": "2026-06-12",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -52.9,
+      "balance": null
+    },
+    {
+      "date": "2026-06-13",
+      "description": "Lastschrift Telekom Deutschland GmbH Mandatsref. KDNR 0091882",
+      "amount": -51.69,
+      "balance": null,
+      "description_main": "Lastschrift Telekom Deutschland GmbH"
+    },
+    {
+      "date": "2026-06-13",
+      "description": "Gutschrift Gehalt ACME Maschinenbau GmbH Kartenzahlung girocard 12:41",
+      "amount": 2901.41,
+      "balance": null,
+      "description_main": "Gutschrift Gehalt ACME Maschinenbau GmbH"
+    },
+    {
+      "date": "2026-06-14",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -60.18,
+      "balance": null
+    },
+    {
+      "date": "2026-06-14",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -14.32,
+      "balance": null
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -16.18,
+      "balance": null
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -54.26,
+      "balance": null
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -30.74,
+      "balance": null,
+      "description_main": "Kartenzahlung REWE SAGT DANKE 4711"
+    },
+    {
+      "date": "2026-06-16",
+      "description": "Kartenzahlung DB Vertrieb GmbH Mandatsref. KDNR 0091882",
+      "amount": -74.98,
+      "balance": null,
+      "description_main": "Kartenzahlung DB Vertrieb GmbH"
+    },
+    {
+      "date": "2026-06-17",
+      "description": "Gutschrift Kindergeld Familienkasse SVWZ+ Rechnung 4471-22",
+      "amount": 255,
+      "balance": null,
+      "description_main": "Gutschrift Kindergeld Familienkasse"
+    },
+    {
+      "date": "2026-06-17",
+      "description": "Lastschrift Stadtwerke Mittelland Strom End-to-End-Ref.: NOTPROVIDED",
+      "amount": -125.25,
+      "balance": null,
+      "description_main": "Lastschrift Stadtwerke Mittelland Strom"
+    },
+    {
+      "date": "2026-06-18",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -15.24,
+      "balance": null
+    },
+    {
+      "date": "2026-06-19",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -36.37,
+      "balance": null
+    },
+    {
+      "date": "2026-06-20",
+      "description": "Kartenzahlung REWE SAGT DANKE 4711",
+      "amount": -103.57,
+      "balance": null
+    },
+    {
+      "date": "2026-06-20",
+      "description": "Kartenzahlung ARAL Station 0815 End-to-End-Ref.: NOTPROVIDED",
+      "amount": -55.91,
+      "balance": null,
+      "description_main": "Kartenzahlung ARAL Station 0815"
+    },
+    {
+      "date": "2026-06-20",
+      "description": "Kartenzahlung DB Vertrieb GmbH",
+      "amount": -110.78,
+      "balance": null
+    },
+    {
+      "date": "2026-06-21",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -55.12,
+      "balance": null
+    },
+    {
+      "date": "2026-06-21",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -34.15,
+      "balance": null
+    },
+    {
+      "date": "2026-06-21",
+      "description": "Gutschrift Kindergeld Familienkasse",
+      "amount": 255,
+      "balance": null
+    },
+    {
+      "date": "2026-06-22",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -55.45,
+      "balance": null
+    },
+    {
+      "date": "2026-06-23",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -12.86,
+      "balance": null
+    },
+    {
+      "date": "2026-06-23",
+      "description": "Kartenzahlung ARAL Station 0815",
+      "amount": -51.4,
+      "balance": null
+    },
+    {
+      "date": "2026-06-24",
+      "description": "Lastschrift Stadtwerke Mittelland Strom",
+      "amount": -120.4,
+      "balance": null
+    },
+    {
+      "date": "2026-06-25",
+      "description": "Lastschrift PayPal Europe S.a.r.l. End-to-End-Ref.: NOTPROVIDED",
+      "amount": -113.6,
+      "balance": null,
+      "description_main": "Lastschrift PayPal Europe S.a.r.l."
+    },
+    {
+      "date": "2026-06-25",
+      "description": "Lastschrift PayPal Europe S.a.r.l.",
+      "amount": -93.74,
+      "balance": null
+    },
+    {
+      "date": "2026-06-25",
+      "description": "Kartenzahlung ARAL Station 0815",
+      "amount": -40.44,
+      "balance": null
+    },
+    {
+      "date": "2026-06-26",
+      "description": "Lastschrift PayPal Europe S.a.r.l. Mandatsref. KDNR 0091882",
+      "amount": -103.83,
+      "balance": null,
+      "description_main": "Lastschrift PayPal Europe S.a.r.l."
+    },
+    {
+      "date": "2026-06-26",
+      "description": "Gutschrift Gehalt ACME Maschinenbau GmbH",
+      "amount": 3991.42,
+      "balance": null
+    },
+    {
+      "date": "2026-06-26",
+      "description": "Gutschrift Erstattung Krankenkasse",
+      "amount": 182.81,
+      "balance": null
+    },
+    {
+      "date": "2026-06-28",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -71.21,
+      "balance": null
+    },
+    {
+      "date": "2026-06-28",
+      "description": "Lastschrift Telekom Deutschland GmbH",
+      "amount": -55.91,
+      "balance": null
+    },
+    {
+      "date": "2026-06-28",
+      "description": "Kartenzahlung EDEKA CENTER Kartenzahlung girocard 12:41",
+      "amount": -34.08,
+      "balance": null,
+      "description_main": "Kartenzahlung EDEKA CENTER"
+    },
+    {
+      "date": "2026-06-29",
+      "description": "Lastschrift Stadtwerke Mittelland Strom",
+      "amount": -106.22,
+      "balance": null
+    },
+    {
+      "date": "2026-06-29",
+      "description": "Bargeldauszahlung GA 33002",
+      "amount": -246.39,
+      "balance": null
+    },
+    {
+      "date": "2026-06-30",
+      "description": "Kartenzahlung Rossmann 2231",
+      "amount": -29.85,
+      "balance": null
+    }
+  ]
+}

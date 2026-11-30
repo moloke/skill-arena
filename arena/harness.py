@@ -118,7 +118,15 @@ async def run_claude(wd: Path, prompt: str, skill_name: str | None, model: str, 
 def run_mock(wd: Path, task: Path, noisy: bool, rng: random.Random, skill_name: str | None) -> dict:
     exp = json.loads((task / "expected.json").read_text())
     out = copy.deepcopy(exp)
-    if noisy:
+    if noisy and "transactions" in out:
+        tx = out["transactions"]
+        if tx and rng.random() < 0.5:
+            tx.pop(rng.randrange(len(tx)))
+        if tx and rng.random() < 0.3:
+            tx[0]["amount"] = -tx[0]["amount"]
+        if rng.random() < 0.2:
+            out["account"]["closing_balance"] += 1
+    elif noisy:
         if rng.random() < 0.5:
             out["total"] = round(out["total"] * 1.01, 2)
         if rng.random() < 0.4:
@@ -178,7 +186,7 @@ async def run_one(sem, *, agent, cat, cat_dir, task, skill, skill_dir, repeat, m
         return rec
 
 
-def aggregate(records: list[dict], repeats: int) -> dict:
+def aggregate(records: list[dict], repeats: int, fail_below: float = 0.9) -> dict:
     by_repeat = {}
     for r in records:
         by_repeat.setdefault(r["repeat"], []).append(r["score"])
@@ -192,6 +200,8 @@ def aggregate(records: list[dict], repeats: int) -> dict:
         "score": round(statistics.mean(r["score"] for r in records), 4),
         "score_spread": round(statistics.pstdev(repeat_means), 4) if len(repeat_means) > 1 else 0.0,
         "perfect_rate": round(sum(r["perfect"] for r in records) / len(records), 4),
+        # share of runs a user would have to redo: score under the category's bar (or no usable output)
+        "fail_rate": round(sum(r["score"] < fail_below for r in records) / len(records), 4),
         "cost_per_task_usd": round(statistics.mean(costs), 4) if costs else None,
         "seconds_per_task": round(statistics.mean(r["seconds"] for r in records), 2),
         "trigger_rate": round(sum(trig) / len(trig), 4) if trig else None,
@@ -246,11 +256,12 @@ async def run(args):
             "agent": args.agent, "model": args.model if args.agent == "claude" else None,
             "mode": "invoked" if args.invoke else "unprompted",
             "run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-            "summary": aggregate(records, len({r["repeat"] for r in records})), "records": records,
+            "summary": aggregate(records, len({r["repeat"] for r in records}), cat["scoring"].get("fail_below", 0.9)),
+            "records": records,
         }
         (out_dir / f"{skill['id']}.json").write_text(json.dumps(result, indent=2))
         s = result["summary"]
-        print(f"   -> score {s['score']:.3f}  perfect {s['perfect_rate']:.0%}  trigger {s['trigger_rate']}  "
+        print(f"   -> score {s['score']:.3f}  perfect {s['perfect_rate']:.0%}  fail {s['fail_rate']:.0%}  trigger {s['trigger_rate']}  "
               f"cost/task {s['cost_per_task_usd']}  (total spent ${SPENT['usd']:.2f})")
 
 

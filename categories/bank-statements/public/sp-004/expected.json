@@ -1,0 +1,723 @@
+{
+  "account": {
+    "bank_name": "First Prairie Bank, N.A.",
+    "account_number": "372051165696",
+    "currency": "USD",
+    "period_start": "2026-08-01",
+    "period_end": "2026-08-31",
+    "opening_balance": 1633.19,
+    "closing_balance": 3374.43
+  },
+  "transactions": [
+    {
+      "date": "2026-08-01",
+      "description": "Card Purchase Target T-2181",
+      "amount": -44.09,
+      "balance": null
+    },
+    {
+      "date": "2026-08-01",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -121.81,
+      "balance": null
+    },
+    {
+      "date": "2026-08-01",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -40.95,
+      "balance": null
+    },
+    {
+      "date": "2026-08-01",
+      "description": "Venmo Cashout PPD ID: 3264681992",
+      "amount": 193.33,
+      "balance": null
+    },
+    {
+      "date": "2026-08-01",
+      "description": "Card Purchase Target T-2181",
+      "amount": -30.48,
+      "balance": null
+    },
+    {
+      "date": "2026-08-01",
+      "description": "Card Purchase Target T-2181",
+      "amount": -15.01,
+      "balance": null
+    },
+    {
+      "date": "2026-08-02",
+      "description": "Direct Deposit ACME CORP PAYROLL PPD ID: 9111111101",
+      "amount": 2428.53,
+      "balance": null
+    },
+    {
+      "date": "2026-08-02",
+      "description": "Card Purchase Amazon Mktpl*2B7",
+      "amount": -103.17,
+      "balance": null
+    },
+    {
+      "date": "2026-08-02",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -61.57,
+      "balance": null
+    },
+    {
+      "date": "2026-08-02",
+      "description": "Card Purchase Starbucks Store 11234 Web ID: 1462141101",
+      "amount": -4.62,
+      "balance": null,
+      "description_main": "Card Purchase Starbucks Store 11234"
+    },
+    {
+      "date": "2026-08-02",
+      "description": "Card Purchase Trader Joe's #552 Card 4417 Trace 021000021448",
+      "amount": -119.97,
+      "balance": null,
+      "description_main": "Card Purchase Trader Joe's #552"
+    },
+    {
+      "date": "2026-08-02",
+      "description": "Card Purchase Target T-2181",
+      "amount": -70.39,
+      "balance": null
+    },
+    {
+      "date": "2026-08-03",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -27.15,
+      "balance": null
+    },
+    {
+      "date": "2026-08-03",
+      "description": "Duke Energy Payment Card 4417 Trace 021000021448",
+      "amount": -89.59,
+      "balance": null,
+      "description_main": "Duke Energy Payment"
+    },
+    {
+      "date": "2026-08-03",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -67.35,
+      "balance": null
+    },
+    {
+      "date": "2026-08-03",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -67.35,
+      "balance": null
+    },
+    {
+      "date": "2026-08-04",
+      "description": "State Farm Insurance PPD",
+      "amount": -104.5,
+      "balance": null
+    },
+    {
+      "date": "2026-08-04",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -122.03,
+      "balance": null
+    },
+    {
+      "date": "2026-08-04",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -122.03,
+      "balance": null
+    },
+    {
+      "date": "2026-08-04",
+      "description": "Direct Deposit ACME CORP PAYROLL PPD ID: 9111111101",
+      "amount": 2459.15,
+      "balance": null
+    },
+    {
+      "date": "2026-08-04",
+      "description": "Check 2139",
+      "amount": -687.78,
+      "balance": null
+    },
+    {
+      "date": "2026-08-05",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -48.88,
+      "balance": null
+    },
+    {
+      "date": "2026-08-05",
+      "description": "Card Purchase Amazon Mktpl*2B7 Web ID: 1462141101",
+      "amount": -119.9,
+      "balance": null,
+      "description_main": "Card Purchase Amazon Mktpl*2B7"
+    },
+    {
+      "date": "2026-08-06",
+      "description": "Check 2140",
+      "amount": -1113.18,
+      "balance": null
+    },
+    {
+      "date": "2026-08-06",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -5.58,
+      "balance": null
+    },
+    {
+      "date": "2026-08-06",
+      "description": "Venmo Cashout PPD ID: 3264681992",
+      "amount": 79.83,
+      "balance": null
+    },
+    {
+      "date": "2026-08-07",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -172.61,
+      "balance": null
+    },
+    {
+      "date": "2026-08-07",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -172.61,
+      "balance": null
+    },
+    {
+      "date": "2026-08-07",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -83.45,
+      "balance": null
+    },
+    {
+      "date": "2026-08-08",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -66.08,
+      "balance": null
+    },
+    {
+      "date": "2026-08-08",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -66.08,
+      "balance": null
+    },
+    {
+      "date": "2026-08-08",
+      "description": "Card Purchase Target T-2181 Card 4417 Trace 021000021448",
+      "amount": -62.53,
+      "balance": null,
+      "description_main": "Card Purchase Target T-2181"
+    },
+    {
+      "date": "2026-08-08",
+      "description": "Venmo Cashout PPD ID: 3264681992",
+      "amount": 118.23,
+      "balance": null
+    },
+    {
+      "date": "2026-08-09",
+      "description": "Card Purchase Amazon Mktpl*2B7",
+      "amount": -25.76,
+      "balance": null
+    },
+    {
+      "date": "2026-08-09",
+      "description": "Card Purchase Shell Oil 5744 Web ID: 1462141101",
+      "amount": -64.34,
+      "balance": null,
+      "description_main": "Card Purchase Shell Oil 5744"
+    },
+    {
+      "date": "2026-08-09",
+      "description": "ATM Withdrawal 1450 Main St Ref# 0314 A7Z9",
+      "amount": -65.89,
+      "balance": null,
+      "description_main": "ATM Withdrawal 1450 Main St"
+    },
+    {
+      "date": "2026-08-09",
+      "description": "Card Purchase Shell Oil 5744 Card 4417 Trace 021000021448",
+      "amount": -68.99,
+      "balance": null,
+      "description_main": "Card Purchase Shell Oil 5744"
+    },
+    {
+      "date": "2026-08-10",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -85.74,
+      "balance": null
+    },
+    {
+      "date": "2026-08-10",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -113.67,
+      "balance": null
+    },
+    {
+      "date": "2026-08-10",
+      "description": "Direct Deposit ACME CORP PAYROLL PPD ID: 9111111101",
+      "amount": 1821.96,
+      "balance": null
+    },
+    {
+      "date": "2026-08-10",
+      "description": "Direct Deposit ACME CORP PAYROLL PPD ID: 9111111101",
+      "amount": 2773.27,
+      "balance": null
+    },
+    {
+      "date": "2026-08-10",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -139.47,
+      "balance": null
+    },
+    {
+      "date": "2026-08-11",
+      "description": "Card Purchase Amazon Mktpl*2B7",
+      "amount": -90.44,
+      "balance": null
+    },
+    {
+      "date": "2026-08-11",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -53.11,
+      "balance": null
+    },
+    {
+      "date": "2026-08-11",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -29.66,
+      "balance": null
+    },
+    {
+      "date": "2026-08-11",
+      "description": "State Farm Insurance PPD Card 4417 Trace 021000021448",
+      "amount": -128.54,
+      "balance": null,
+      "description_main": "State Farm Insurance PPD"
+    },
+    {
+      "date": "2026-08-11",
+      "description": "Direct Deposit ACME CORP PAYROLL PPD ID: 9111111101",
+      "amount": 2143.0,
+      "balance": null
+    },
+    {
+      "date": "2026-08-11",
+      "description": "State Farm Insurance PPD",
+      "amount": -180.73,
+      "balance": null
+    },
+    {
+      "date": "2026-08-12",
+      "description": "Check 2142",
+      "amount": -924.16,
+      "balance": null
+    },
+    {
+      "date": "2026-08-12",
+      "description": "ATM Withdrawal 1450 Main St Card 4417 Trace 021000021448",
+      "amount": -64.21,
+      "balance": null,
+      "description_main": "ATM Withdrawal 1450 Main St"
+    },
+    {
+      "date": "2026-08-12",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -83.64,
+      "balance": null
+    },
+    {
+      "date": "2026-08-12",
+      "description": "Zelle Payment From J SMITH",
+      "amount": 254.88,
+      "balance": null
+    },
+    {
+      "date": "2026-08-12",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -59.44,
+      "balance": null
+    },
+    {
+      "date": "2026-08-13",
+      "description": "Check 2143",
+      "amount": -671.51,
+      "balance": null
+    },
+    {
+      "date": "2026-08-13",
+      "description": "Card Purchase Shell Oil 5744 Web ID: 1462141101",
+      "amount": -69.9,
+      "balance": null,
+      "description_main": "Card Purchase Shell Oil 5744"
+    },
+    {
+      "date": "2026-08-13",
+      "description": "Zelle Payment From J SMITH",
+      "amount": 211.39,
+      "balance": null
+    },
+    {
+      "date": "2026-08-13",
+      "description": "Check 2144",
+      "amount": -1057.24,
+      "balance": null
+    },
+    {
+      "date": "2026-08-13",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -30.78,
+      "balance": null
+    },
+    {
+      "date": "2026-08-15",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -54.23,
+      "balance": null
+    },
+    {
+      "date": "2026-08-16",
+      "description": "Card Purchase Whole Foods Mkt Web ID: 1462141101",
+      "amount": -57.65,
+      "balance": null,
+      "description_main": "Card Purchase Whole Foods Mkt"
+    },
+    {
+      "date": "2026-08-16",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -8.28,
+      "balance": null
+    },
+    {
+      "date": "2026-08-16",
+      "description": "Check 2146",
+      "amount": -1071.11,
+      "balance": null
+    },
+    {
+      "date": "2026-08-17",
+      "description": "Card Purchase Amazon Mktpl*2B7 Web ID: 1462141101",
+      "amount": -106.72,
+      "balance": null,
+      "description_main": "Card Purchase Amazon Mktpl*2B7"
+    },
+    {
+      "date": "2026-08-17",
+      "description": "Card Purchase Amazon Mktpl*2B7 Web ID: 1462141101",
+      "amount": -106.72,
+      "balance": null,
+      "description_main": "Card Purchase Amazon Mktpl*2B7"
+    },
+    {
+      "date": "2026-08-18",
+      "description": "Duke Energy Payment",
+      "amount": -131.99,
+      "balance": null
+    },
+    {
+      "date": "2026-08-18",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -140.0,
+      "balance": null
+    },
+    {
+      "date": "2026-08-18",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -119.67,
+      "balance": null
+    },
+    {
+      "date": "2026-08-19",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -92.33,
+      "balance": null
+    },
+    {
+      "date": "2026-08-19",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -77.85,
+      "balance": null
+    },
+    {
+      "date": "2026-08-19",
+      "description": "Citi Card Online Payment",
+      "amount": -536.3,
+      "balance": null
+    },
+    {
+      "date": "2026-08-19",
+      "description": "Duke Energy Payment",
+      "amount": -155.95,
+      "balance": null
+    },
+    {
+      "date": "2026-08-19",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -9.16,
+      "balance": null
+    },
+    {
+      "date": "2026-08-19",
+      "description": "Check 2148",
+      "amount": -1123.79,
+      "balance": null
+    },
+    {
+      "date": "2026-08-19",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -114.13,
+      "balance": null
+    },
+    {
+      "date": "2026-08-20",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -26.57,
+      "balance": null
+    },
+    {
+      "date": "2026-08-20",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -11.61,
+      "balance": null
+    },
+    {
+      "date": "2026-08-21",
+      "description": "Card Purchase Shell Oil 5744 Ref# 0314 A7Z9",
+      "amount": -32.56,
+      "balance": null,
+      "description_main": "Card Purchase Shell Oil 5744"
+    },
+    {
+      "date": "2026-08-21",
+      "description": "Card Purchase Whole Foods Mkt",
+      "amount": -22.17,
+      "balance": null
+    },
+    {
+      "date": "2026-08-23",
+      "description": "Check 2149",
+      "amount": -1030.77,
+      "balance": null
+    },
+    {
+      "date": "2026-08-23",
+      "description": "Card Purchase Target T-2181",
+      "amount": -95.34,
+      "balance": null
+    },
+    {
+      "date": "2026-08-23",
+      "description": "Mobile Deposit Ref 004418",
+      "amount": 84.36,
+      "balance": null
+    },
+    {
+      "date": "2026-08-23",
+      "description": "Card Purchase Target T-2181",
+      "amount": -69.71,
+      "balance": null
+    },
+    {
+      "date": "2026-08-23",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -59.52,
+      "balance": null
+    },
+    {
+      "date": "2026-08-24",
+      "description": "Card Purchase Whole Foods Mkt Card 4417 Trace 021000021448",
+      "amount": -39.97,
+      "balance": null,
+      "description_main": "Card Purchase Whole Foods Mkt"
+    },
+    {
+      "date": "2026-08-24",
+      "description": "Card Purchase Target T-2181 Ref# 0314 A7Z9",
+      "amount": -156.73,
+      "balance": null,
+      "description_main": "Card Purchase Target T-2181"
+    },
+    {
+      "date": "2026-08-24",
+      "description": "Comcast Cable 8774 ACH",
+      "amount": -61.07,
+      "balance": null
+    },
+    {
+      "date": "2026-08-24",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -27.83,
+      "balance": null
+    },
+    {
+      "date": "2026-08-25",
+      "description": "Card Purchase Trader Joe's #552 Ref# 0314 A7Z9",
+      "amount": -108.86,
+      "balance": null,
+      "description_main": "Card Purchase Trader Joe's #552"
+    },
+    {
+      "date": "2026-08-25",
+      "description": "Citi Card Online Payment",
+      "amount": -586.08,
+      "balance": null
+    },
+    {
+      "date": "2026-08-25",
+      "description": "Card Purchase Target T-2181",
+      "amount": -34.77,
+      "balance": null
+    },
+    {
+      "date": "2026-08-25",
+      "description": "State Farm Insurance PPD Web ID: 1462141101",
+      "amount": -162.66,
+      "balance": null,
+      "description_main": "State Farm Insurance PPD"
+    },
+    {
+      "date": "2026-08-25",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -9.18,
+      "balance": null
+    },
+    {
+      "date": "2026-08-25",
+      "description": "Check 2151",
+      "amount": -224.85,
+      "balance": null
+    },
+    {
+      "date": "2026-08-25",
+      "description": "Card Purchase Target T-2181",
+      "amount": -127.87,
+      "balance": null
+    },
+    {
+      "date": "2026-08-26",
+      "description": "Citi Card Online Payment",
+      "amount": -768.4,
+      "balance": null
+    },
+    {
+      "date": "2026-08-26",
+      "description": "Duke Energy Payment Card 4417 Trace 021000021448",
+      "amount": -183.85,
+      "balance": null,
+      "description_main": "Duke Energy Payment"
+    },
+    {
+      "date": "2026-08-27",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -6.51,
+      "balance": null
+    },
+    {
+      "date": "2026-08-27",
+      "description": "Venmo Cashout PPD ID: 3264681992",
+      "amount": 138.5,
+      "balance": null
+    },
+    {
+      "date": "2026-08-27",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -109.24,
+      "balance": null
+    },
+    {
+      "date": "2026-08-27",
+      "description": "Direct Deposit ACME CORP PAYROLL PPD ID: 9111111101",
+      "amount": 2040.65,
+      "balance": null
+    },
+    {
+      "date": "2026-08-27",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -8.33,
+      "balance": null
+    },
+    {
+      "date": "2026-08-28",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -61.5,
+      "balance": null
+    },
+    {
+      "date": "2026-08-28",
+      "description": "Direct Deposit ACME CORP PAYROLL PPD ID: 9111111101",
+      "amount": 2414.38,
+      "balance": null
+    },
+    {
+      "date": "2026-08-29",
+      "description": "Check 2152",
+      "amount": -245.32,
+      "balance": null
+    },
+    {
+      "date": "2026-08-29",
+      "description": "Card Purchase Trader Joe's #552",
+      "amount": -63.58,
+      "balance": null
+    },
+    {
+      "date": "2026-08-29",
+      "description": "Check 2153",
+      "amount": -442.04,
+      "balance": null
+    },
+    {
+      "date": "2026-08-29",
+      "description": "Card Purchase Target T-2181",
+      "amount": -125.89,
+      "balance": null
+    },
+    {
+      "date": "2026-08-30",
+      "description": "Card Purchase Starbucks Store 11234",
+      "amount": -6.32,
+      "balance": null
+    },
+    {
+      "date": "2026-08-30",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -75.3,
+      "balance": null
+    },
+    {
+      "date": "2026-08-31",
+      "description": "ATM Withdrawal 1450 Main St",
+      "amount": -171.68,
+      "balance": null
+    },
+    {
+      "date": "2026-08-31",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -35.22,
+      "balance": null
+    },
+    {
+      "date": "2026-08-31",
+      "description": "Card Purchase Shell Oil 5744",
+      "amount": -49.99,
+      "balance": null
+    },
+    {
+      "date": "2026-08-31",
+      "description": "Card Purchase Amazon Mktpl*2B7",
+      "amount": -83.55,
+      "balance": null
+    },
+    {
+      "date": "2026-08-31",
+      "description": "Direct Deposit ACME CORP PAYROLL PPD ID: 9111111101",
+      "amount": 1709.27,
+      "balance": null
+    },
+    {
+      "date": "2026-08-31",
+      "description": "Card Purchase Target T-2181",
+      "amount": -80.81,
+      "balance": null
+    }
+  ]
+}

@@ -101,6 +101,7 @@ footer{border-top:1px solid var(--ink);color:var(--soft);font-size:13px;padding-
 .rc .figs{border-top-color:var(--teal)}
 .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .actions .copy{margin-left:0;min-height:44px;padding:8px 14px;font-size:14px}
+.cats{display:flex;gap:14px;font-size:14px;margin-right:auto;margin-left:22px}.cats a{color:inherit}.cats b{font-weight:600;border-bottom:2px solid var(--teal)}
 .code{display:block;background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:10px 12px;font-size:13px;overflow-wrap:anywhere;margin-top:14px}
 @media(max-width:900px){.grid,.split,.rc{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.row{grid-template-columns:1.8em minmax(0,1fr) auto}.row .track{grid-column:2/-1;grid-row:2}.flags,.detail{grid-column:1/-1}.thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mixrow{grid-template-columns:7em minmax(0,1fr) 2em}}
@@ -111,6 +112,7 @@ __ANALYTICS__
 <div id="demo" class="demo" hidden>Demo data from a simulated agent. These are not real scores.</div>
 <header class="top" id="top"><div class="wrap mast">
   <span class="brand">Skill Arena</span>
+  <nav class="cats" id="cats"></nav>
   <span class="meta" id="mastmeta"></span>
 </div></header>
 
@@ -151,8 +153,8 @@ __ANALYTICS__
   <div>
     <h2 id="method">Scores measure what a skill does, not how popular it is</h2>
     <ul class="rules">
-      <li><b>Hidden tests.</b> Most tasks are never published, and fresh ones replace them over time. Skills can’t be tuned to the answers. Our first suite (72 cleaner invoices) was retired because Claude with no skill scored 100% on it.</li>
-      <li><b>Exact grading.</b> Eight header fields (vendor, number, dates, currency, subtotal, tax, total) make up 60% of the score. Line items, matched one-to-one, make up 40%. Numbers must be within one penny.</li>
+      <li><b>Hidden tests.</b> Most tasks are never published, and fresh ones replace them over time. Skills can’t be tuned to the answers. <span id="retired"></span></li>
+      <li><b>Exact grading.</b> <span id="grading"></span></li>
       <li><b>A no-skill baseline.</b> The same agent runs with no skill installed. A skill only earns credit for beating it.</li>
       <li><b>Two ways of using a skill.</b> Unprompted: the skill is installed and the agent decides whether to use it, as most people run skills. Told to use it: the prompt ends with “Use the [name] skill for this”, as when a person picks the skill themselves.</li>
       <li><b>Ties are ties.</b> Skills within half a point of each other are shown as joint, then listed by cost. Smaller gaps are within run-to-run noise.</li>
@@ -197,6 +199,8 @@ __ANALYTICS__
 <script>
 {
 const D = __DATA__;
+const C = D.copy;
+const Noun = C.noun[0].toUpperCase() + C.noun.slice(1);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pct = x => (x * 100).toFixed(1);
 const $ = id => document.getElementById(id);
@@ -234,13 +238,13 @@ if (scored.length && base && !beat.length) {
   $('kicker').textContent = `${D.category.name} \u00b7 ${scored.length} skills \u00b7 ${models}`;
   const maxPct = Math.max(st.max_extra ? st.max_extra.pct : 0, st.inv && st.inv.max_cost ? st.inv.max_cost.pct : 0);
   $('finding').textContent = st.max_extra
-    ? (st.inv ? `Invoice skills made Claude no more accurate, even when it used them, and added up to ${maxPct}% to the cost per task`
-              : `Invoice skills made Claude no more accurate, and cost up to ${maxPct}% more per task`)
-    : `No invoice skill beat Claude on its own: all ${scored.length} landed within half a point of using no skill`;
+    ? (st.inv ? `${Noun} skills made Claude no more accurate, even when it used them, and added up to ${maxPct}% to the cost per task`
+              : `${Noun} skills made Claude no more accurate, and cost up to ${maxPct}% more per task`)
+    : `No ${C.noun} skill beat Claude on its own: all ${scored.length} landed within half a point of using no skill`;
   const eu = st.max_extra_unused;
   const inv = st.inv;
   $('lede').textContent = [
-    `We ran ${scored.length} public invoice skills on ${base.tasks} hidden hard invoices: phone photos, deposits, mixed tax rates and multi-page tables. With no skill, ${nice(base.model)} scored ${pct(base.score)}, and every skill landed within half a point of it.`,
+    `We ran ${scored.length} public ${C.noun} skills on ${base.tasks} hidden ${C.docs}: ${C.traps}. With no skill, ${nice(base.model)} scored ${pct(base.score)}, and every skill landed within half a point of it.`,
     `The agent mostly ignored the skills: the one it used most, ${used.name}, was picked up on ${Math.round((used.result.trigger ?? 0) * 100)}% of tasks${extra !== null ? ` and added ${extra}% to the cost per task` : ''}.`,
     eu ? `Skills cost tokens even when unused, because each one\u2019s description goes into the prompt: ${nice(eu.model)} never used ${eu.skill}, yet it added ${eu.pct}% per task.` : '',
     inv ? `Told to use the skill, ${nice(inv.model)} did so on ${Math.round(inv.trigger_mean * 100)}% of tasks: accuracy still didn\u2019t move (${pct(inv.worst)}\u2013${pct(inv.best)}, against ${pct(inv.base)} with no skill), while cost rose ${inv.cost_extra_pct}% on average${inv.max_cost ? ` and ${inv.max_cost.pct}% for ${inv.max_cost.skill}` : ''}.` : '',
@@ -248,18 +252,23 @@ if (scored.length && base && !beat.length) {
   ].filter(Boolean).join(' ');
   $('boardtitle').innerHTML = '<b>Score</b> (0\u2013100) \u00b7 cost per task below';
   $('boardnote').textContent = `Baseline ${pct(base.score)} \u00b7 $${base.cost.toFixed(3)}/task \u00b7 axis from ${Math.round(floor * 100)}`;
-  $('legend').textContent = `${nice(base.model)}, skill installed but not mentioned. Score = 60% header fields + 40% line items, exact match. Bars start at ${Math.round(floor * 100)}, not 0, so small gaps are visible. Ties go to the cheaper skill. ${base.repeats > 1 ? base.repeats + ' runs' : 'One run'} per task; differences under about half a point are within noise.`;
+  $('legend').textContent = `${nice(base.model)}, skill installed but not mentioned. Score = ${C.rule}, exact match. Bars start at ${Math.round(floor * 100)}, not 0, so small gaps are visible. Ties go to the cheaper skill. ${base.repeats > 1 ? base.repeats + ' runs' : 'One run'} per task; differences under about half a point are within noise.`;
 } else if (scored.length) {
   const top = scored[0];
   const lift = base ? (top.result.score - base.score) * 100 : null;
-  $('finding').textContent = `${top.name} leads invoice extraction at ${pct(top.result.score)}` +
+  const models = [nice(top.result.model), D.alt_baseline ? nice(D.alt_baseline.model) : null].filter(Boolean).join(' and ');
+  $('kicker').textContent = `${D.category.name} \u00b7 ${scored.length} skills \u00b7 ${models}`;
+  $('finding').textContent = `${top.name} leads ${C.lead} at ${pct(top.result.score)}` +
     (lift !== null ? `, ${Math.abs(lift).toFixed(1)} points ${lift >= 0 ? 'above' : 'below'} using no skill` : '');
-  $('lede').textContent = `${scored.length} skills scored on ${top.result.tasks} ${top.result.split} tasks with ${top.result.model}. The dashed line is the same agent with no skill installed.`;
-  $('boardtitle').innerHTML = '<b>Score</b> (0–100)';
-  $('boardnote').textContent = base ? `Baseline ${pct(base.score)}` : '';
-  $('legend').textContent = 'Score = 60% header fields + 40% line items. Second figure: cost per task.';
+  const redo = base && base.fail != null && top.result.fail != null
+    ? ` With no skill, ${pct(base.fail)}% of runs would need redoing (score under 95); with ${top.name}, ${pct(top.result.fail)}%.` : '';
+  const alt = D.alt_baseline ? ` For comparison, ${nice(D.alt_baseline.model)} with no skill scored ${pct(D.alt_baseline.score)} at $${(D.alt_baseline.cost ?? 0).toFixed(3)} per task.` : '';
+  $('lede').textContent = `We ran ${scored.length} public ${C.noun} skills on ${top.result.tasks} hidden ${C.docs}: ${C.traps}. The dashed line is ${nice(top.result.model)} with no skill installed.` + redo + alt;
+  $('boardtitle').innerHTML = '<b>Score</b> (0\u2013100) \u00b7 cost per task below';
+  $('boardnote').textContent = base ? `Baseline ${pct(base.score)}${base.cost != null ? ` \u00b7 $${base.cost.toFixed(3)}/task` : ''} \u00b7 axis from ${Math.round(floor * 100)}` : '';
+  $('legend').textContent = `${nice(top.result.model)}, skill installed but not mentioned. Score = ${C.rule}, exact match. Bars start at ${Math.round(floor * 100)}, not 0. Ties go to the cheaper skill. ${base && base.repeats > 1 ? 'Baseline: ' + base.repeats + ' runs per task; ' : ''}differences under about half a point are within noise.`;
 } else {
-  $('finding').textContent = `${skills.length} public invoice skills checked before a single test: ${dupGroup} are the same skill under different names and ${extCount} need an account with an outside service before they work`;
+  $('finding').textContent = `${skills.length} public ${C.noun} skills checked before a single test: ${dupGroup} are the same skill under different names and ${extCount} need an account with an outside service before they work`;
   $('lede').textContent = `Benchmark scores land with the first scored run on the ${hidden}-task hidden suite. Until then, here is what the pre-run check found. Bars show how much context each skill loads (approximate tokens), a cost paid on every task.`;
   $('boardtitle').innerHTML = '<b>Pre-run check</b> · instruction length, approx. tokens';
   $('boardnote').textContent = 'Scores pending';
@@ -317,7 +326,7 @@ const STATS = D.stats || {};
 const figs = [
   [skills.length, 'Skills checked', 'From skills.sh, Claude marketplaces and GitHub'],
   [dupCount, 'Copies', 'Word-for-word clones of another listed skill'],
-  [metaCount, 'Broken metadata', 'Wrong filename, or missing name or description'],
+  [metaCount, 'Broken setup', 'Wrong filename, unusable description or missing files'],
   [hidden, 'Hidden test tasks', `Plus ${pub} public samples anyone can run`],
 ];
 if (scored.length && base) figs.splice(1, 0, [pct(base.score), 'No-skill baseline', `${nice(base.model)} with nothing installed`]);
@@ -328,7 +337,10 @@ if (RF.length) $('runfacts').innerHTML = '<tr><th>Model</th><th>Skill use</th><t
   RF.map(r => `<tr><td>${esc(nice(r.model))}</td><td>${esc(r.mode)}</td><td class="num">${r.entries}</td><td class="num">${r.runs.toLocaleString('en-GB')} <span style="color:var(--soft)">(${r.tasks}\u00d7${r.repeats})</span></td><td>${esc(r.dates.join(', '))}</td></tr>`).join('');
 $('figs').innerHTML = figs.map(([n, l, d]) => `<div class="fig"><span class="l"><b>${esc(l)}</b>${esc(d)}</span><span class="n">${esc(n)}</span></div>`).join('');
 
-$('suitetitle').textContent = `The test: ${hidden + pub} hard invoices, ${hidden} kept hidden`;
+$('suitetitle').textContent = `The test: ${hidden + pub} ${C.docs}, ${hidden} kept hidden`;
+$('grading').textContent = C.grading;
+$('retired').textContent = C.retired;
+$('cats').innerHTML = (D.nav || []).length > 1 ? D.nav.map(n => n.current ? `<b>${esc(n.name)}</b>` : `<a href="${esc(n.href || './')}">${esc(n.name)}</a>`).join('') : '';
 $('thumbs').innerHTML = D.thumbs.map(t => `<figure><div class="img"><img src="${t.src}" alt="${esc(t.label)}"></div><figcaption>${esc(t.label)} · ${esc(t.difficulty)}</figcaption></figure>`).join('');
 const mix = (obj, labels) => {
   const tot = Object.values(obj).reduce((a, b) => a + b, 0) || 1;
@@ -336,7 +348,7 @@ const mix = (obj, labels) => {
     `<div class="mixrow"><span>${esc(l)}</span><span class="track"><span class="bar" style="width:${obj[k] / tot * 100}%"></span></span><span class="num">${obj[k]}</span></div>`).join('');
 };
 if (D.suite.hidden) {
-  $('mixdiff').innerHTML = mix(D.suite.hidden.template, {hard: 'Single page', hard_multipage: 'Multi-page', classic: 'Classic', modern: 'Modern', receipt: 'Receipt'});
+  $('mixdiff').innerHTML = mix(D.suite.hidden.template, C.templates);
   $('mixvar').innerHTML = mix(D.suite.hidden.variant, {pdf: 'Digital PDF', scan_pdf: 'Scanned PDF', image: 'Phone photo', photo: 'Phone photo'});
 }
 const issueUrl = (tpl, title) => `${D.repo_url}/issues/new?template=${tpl}${title ? '&title=' + encodeURIComponent(title) : ''}`;
@@ -347,7 +359,7 @@ if (D.repo_url) {
   $('teamscta').href = issueUrl('teams-waitlist.yml', '[waitlist] ');
 }
 const track = (name) => { try { window.goatcounter && window.goatcounter.count({path: name, title: name, event: true}); } catch (e) {} };
-const FIELD = {vendor_name: 'Vendor', document_number: 'Document number', issue_date: 'Issue date', due_date: 'Due date', currency: 'Currency', subtotal: 'Subtotal', tax: 'Tax', total: 'Total', line_items: 'Line items'};
+const FIELD = C.fields;
 const rowsOf = obj => Object.entries(obj).map(([k, v]) =>
   `<div class="mixrow"><span>${esc(FIELD[k] || k)}</span><span class="track"><span class="bar" style="width:${(v * 100).toFixed(1)}%"></span></span><span class="num">${Math.round(v * 100)}</span></div>`).join('');
 const showReport = scroll => {
@@ -367,9 +379,9 @@ const showReport = scroll => {
     ? s.flags.map(f => `<div class="issue"><span class="flag ${esc(f.kind)}">${esc(f.text)}</span><p>${esc(f.fix || '')}</p>${f.evidence ? `<p class="ev">Evidence: ${esc(f.evidence)}</p>` : ''}<p class="ev">${f.checked ? `Checked by hand${D.reviewed ? ' on ' + esc(D.reviewed) : ''}.` : 'Automatic scan, not yet checked by hand.'}${D.repo_url ? ` <a href="${esc(issueUrl('dispute.yml', '[dispute] ' + s.id))}" rel="noopener">Dispute this</a>` : ''}</p></div>`).join('')
     : '<div class="issue"><p>No issues found in the pre-run check.</p></div>';
   const scoredParts = r ? `<p class="sub">Accuracy by field (% of runs right)</p><div class="mix">${rowsOf(r.fields || {})}</div>
-      ${Object.keys(r.by_difficulty).length > 1 ? `<p class="sub">Score by difficulty</p><div class="mix">${rowsOf(Object.fromEntries(['easy', 'medium', 'hard'].filter(k => k in r.by_difficulty).map(k => [k[0].toUpperCase() + k.slice(1), r.by_difficulty[k]])))}</div>` : ''}` : '';
+      ${Object.keys(r.by_difficulty).length > 1 ? `<p class="sub">Score by difficulty</p><div class="mix">${rowsOf(Object.fromEntries(C.difficulty.filter(k => k in r.by_difficulty).map(k => [k[0].toUpperCase() + k.slice(1), r.by_difficulty[k]])))}</div>` : ''}` : '';
   const figs2 = [
-    [r ? pct(r.score) : '\u2014', 'Score', r ? `Perfect extractions ${pct(r.perfect)}%` : 'Pending first run'],
+    [r ? pct(r.score) : '\u2014', 'Score', r ? `Perfect extractions ${pct(r.perfect)}%${r.fail != null ? ` \u00b7 redo ${pct(r.fail)}%` : ''}` : 'Pending first run'],
     [s.tokens.toLocaleString('en-GB'), 'Context cost', 'Approx. tokens loaded per task'],
     [r && r.cost != null ? '$' + r.cost.toFixed(3) : '\u2014', 'Cost per task', r ? `${r.secs}s per task` : 'Measured in the scored run'],
     [r && r.trigger != null ? pct(r.trigger) + '%' : '\u2014', 'Trigger rate', 'Picked up without being told'],

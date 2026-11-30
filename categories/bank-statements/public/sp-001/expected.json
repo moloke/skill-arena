@@ -1,0 +1,358 @@
+{
+  "account": {
+    "bank_name": "Fenland Building Society",
+    "account_number": "86636799",
+    "currency": "GBP",
+    "period_start": "2026-01-12",
+    "period_end": "2026-02-11",
+    "opening_balance": 6419.8,
+    "closing_balance": 3653.29
+  },
+  "transactions": [
+    {
+      "date": "2026-01-12",
+      "description": "BRITISH GAS",
+      "amount": -74.71,
+      "balance": null
+    },
+    {
+      "date": "2026-01-12",
+      "description": "GREGGS 0412",
+      "amount": -5.32,
+      "balance": 6339.77
+    },
+    {
+      "date": "2026-01-14",
+      "description": "BRITISH GAS",
+      "amount": -116.81,
+      "balance": null
+    },
+    {
+      "date": "2026-01-14",
+      "description": "APPLE.COM/BILL USD 117.15 @ 1.3083",
+      "amount": -89.54,
+      "balance": null,
+      "description_main": "APPLE.COM/BILL"
+    },
+    {
+      "date": "2026-01-14",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -2.68,
+      "balance": null
+    },
+    {
+      "date": "2026-01-14",
+      "description": "PAYPAL *EBAY",
+      "amount": -36.11,
+      "balance": 6094.63
+    },
+    {
+      "date": "2026-01-15",
+      "description": "COSTA COFFEE 41922 REF 0042 8812 76",
+      "amount": -8.2,
+      "balance": 6086.43,
+      "description_main": "COSTA COFFEE 41922"
+    },
+    {
+      "date": "2026-01-17",
+      "description": "AMAZON.DE EUR 219.86 @ 1.1881",
+      "amount": -185.05,
+      "balance": null,
+      "description_main": "AMAZON.DE"
+    },
+    {
+      "date": "2026-01-17",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -5.53,
+      "balance": null
+    },
+    {
+      "date": "2026-01-17",
+      "description": "HMRC TAX REFUND",
+      "amount": 211.74,
+      "balance": 6107.59
+    },
+    {
+      "date": "2026-01-18",
+      "description": "APPLE.COM/BILL USD 157.07 @ 1.2634",
+      "amount": -124.32,
+      "balance": null,
+      "description_main": "APPLE.COM/BILL"
+    },
+    {
+      "date": "2026-01-18",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -3.72,
+      "balance": null
+    },
+    {
+      "date": "2026-01-18",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -42.92,
+      "balance": null
+    },
+    {
+      "date": "2026-01-18",
+      "description": "TRANSFER FROM 20-11-04 31884410",
+      "amount": 123.83,
+      "balance": 6060.46
+    },
+    {
+      "date": "2026-01-19",
+      "description": "REFUND AMAZON.CO.UK",
+      "amount": 83.17,
+      "balance": 6143.63
+    },
+    {
+      "date": "2026-01-20",
+      "description": "BOOTS 1123",
+      "amount": -19.01,
+      "balance": 6124.62
+    },
+    {
+      "date": "2026-01-21",
+      "description": "BOOTS 1123",
+      "amount": -26.62,
+      "balance": 6098.0
+    },
+    {
+      "date": "2026-01-22",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -82.63,
+      "balance": null
+    },
+    {
+      "date": "2026-01-22",
+      "description": "SHELL WISBECH RD",
+      "amount": -58.91,
+      "balance": 5956.46
+    },
+    {
+      "date": "2026-01-24",
+      "description": "DELIVEROO VIA MOBILE - PYMT",
+      "amount": -28.67,
+      "balance": null,
+      "description_main": "DELIVEROO"
+    },
+    {
+      "date": "2026-01-24",
+      "description": "THAMES WATER",
+      "amount": -41.2,
+      "balance": 5886.59
+    },
+    {
+      "date": "2026-01-28",
+      "description": "REFUND AMAZON.CO.UK",
+      "amount": 67.56,
+      "balance": 5954.15
+    },
+    {
+      "date": "2026-01-30",
+      "description": "APPLE.COM/BILL USD 250.72 @ 1.3072",
+      "amount": -191.8,
+      "balance": null,
+      "description_main": "APPLE.COM/BILL"
+    },
+    {
+      "date": "2026-01-30",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -5.73,
+      "balance": null
+    },
+    {
+      "date": "2026-01-30",
+      "description": "TFL TRAVEL CH",
+      "amount": -4.39,
+      "balance": 5752.23
+    },
+    {
+      "date": "2026-01-31",
+      "description": "REFUND AMAZON.CO.UK",
+      "amount": 11.46,
+      "balance": 5763.69
+    },
+    {
+      "date": "2026-02-01",
+      "description": "THAMES WATER",
+      "amount": -33.0,
+      "balance": null
+    },
+    {
+      "date": "2026-02-01",
+      "description": "SHELL WISBECH RD",
+      "amount": -53.17,
+      "balance": null
+    },
+    {
+      "date": "2026-02-01",
+      "description": "BOOKING.COM EUR 280.28 @ 1.158",
+      "amount": -242.04,
+      "balance": null,
+      "description_main": "BOOKING.COM"
+    },
+    {
+      "date": "2026-02-01",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -7.24,
+      "balance": 5428.24
+    },
+    {
+      "date": "2026-02-02",
+      "description": "JOHN LEWIS",
+      "amount": -64.86,
+      "balance": null
+    },
+    {
+      "date": "2026-02-02",
+      "description": "JOHN LEWIS",
+      "amount": -206.35,
+      "balance": null
+    },
+    {
+      "date": "2026-02-02",
+      "description": "JOHN LEWIS",
+      "amount": -206.35,
+      "balance": null
+    },
+    {
+      "date": "2026-02-02",
+      "description": "PETERBOROUGH CC CTAX",
+      "amount": -203.9,
+      "balance": null
+    },
+    {
+      "date": "2026-02-02",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -25.11,
+      "balance": 4721.67
+    },
+    {
+      "date": "2026-02-04",
+      "description": "TFL TRAVEL CH FP 14/03/26 1402 5739284",
+      "amount": -9.66,
+      "balance": null,
+      "description_main": "TFL TRAVEL CH"
+    },
+    {
+      "date": "2026-02-04",
+      "description": "SHELL WISBECH RD",
+      "amount": -60.3,
+      "balance": null
+    },
+    {
+      "date": "2026-02-04",
+      "description": "APPLE.COM/BILL USD 12.94 @ 1.2988",
+      "amount": -9.96,
+      "balance": null,
+      "description_main": "APPLE.COM/BILL"
+    },
+    {
+      "date": "2026-02-04",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -0.3,
+      "balance": 4641.45
+    },
+    {
+      "date": "2026-02-06",
+      "description": "SHELL WISBECH RD",
+      "amount": -54.07,
+      "balance": null
+    },
+    {
+      "date": "2026-02-06",
+      "description": "BRITISH GAS",
+      "amount": -157.79,
+      "balance": null
+    },
+    {
+      "date": "2026-02-06",
+      "description": "PAYPAL *EBAY",
+      "amount": -19.02,
+      "balance": 4410.57
+    },
+    {
+      "date": "2026-02-07",
+      "description": "AMAZON.DE EUR 244.80 @ 1.1674",
+      "amount": -209.7,
+      "balance": null,
+      "description_main": "AMAZON.DE"
+    },
+    {
+      "date": "2026-02-07",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -6.27,
+      "balance": null
+    },
+    {
+      "date": "2026-02-07",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -80.72,
+      "balance": 4113.88
+    },
+    {
+      "date": "2026-02-08",
+      "description": "TESCO STORES 3021 REF 0042 8812 76",
+      "amount": -19.79,
+      "balance": null,
+      "description_main": "TESCO STORES 3021"
+    },
+    {
+      "date": "2026-02-08",
+      "description": "BOOTS 1123 REF 0042 8812 76",
+      "amount": -29.5,
+      "balance": null,
+      "description_main": "BOOTS 1123"
+    },
+    {
+      "date": "2026-02-08",
+      "description": "BRITISH GAS VIA MOBILE - PYMT",
+      "amount": -124.88,
+      "balance": 3939.71,
+      "description_main": "BRITISH GAS"
+    },
+    {
+      "date": "2026-02-09",
+      "description": "COSTA COFFEE 41922",
+      "amount": -3.96,
+      "balance": null
+    },
+    {
+      "date": "2026-02-09",
+      "description": "SHELL WISBECH RD",
+      "amount": -74.05,
+      "balance": null
+    },
+    {
+      "date": "2026-02-09",
+      "description": "TESCO STORES 3021",
+      "amount": -56.45,
+      "balance": 3805.25
+    },
+    {
+      "date": "2026-02-11",
+      "description": "AMAZON.DE EUR 133.25 @ 1.1643",
+      "amount": -114.45,
+      "balance": null,
+      "description_main": "AMAZON.DE"
+    },
+    {
+      "date": "2026-02-11",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -3.42,
+      "balance": null
+    },
+    {
+      "date": "2026-02-11",
+      "description": "TRANSFER FROM 20-11-04 31884410 CARD 4417 CONTACTLESS",
+      "amount": 51.4,
+      "balance": null,
+      "description_main": "TRANSFER FROM 20-11-04 31884410"
+    },
+    {
+      "date": "2026-02-11",
+      "description": "BRITISH GAS",
+      "amount": -85.49,
+      "balance": 3653.29
+    }
+  ]
+}

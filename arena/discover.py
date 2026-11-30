@@ -38,6 +38,27 @@ CANDIDATES = {
         ("deepread-invoice", "deepread-tech/skills", "skills/invoice", "invoice (DeepRead)", False, "Needs DeepRead API key"),
         ("laiye-adp-invoice", "Laiye-ADP/adp-skills", "adp-global-invoice-extraction-free", "adp-global-invoice-extraction", False, "Needs Laiye ADP account"),
     ],
+    "bank-statements": [
+        # statement specialists
+        ("onewave-statement-extract-and-prove", "OneWave-AI/claude-skills", "statement-extract-and-prove", "statement-extract-and-prove", True, "Extracts, then proves balances tie"),
+        ("bankgpt-statement-extract-and-prove", "BankGPT/bankgpt-skills", "skills/statement-extract-and-prove", "statement-extract-and-prove", True, "Added 24 Nov 2026; OneWave published the same skill on 22 Sep"),
+        ("onewave-financial-parser", "OneWave-AI/claude-skills", "financial-parser", "financial-parser", True, ""),
+        ("snehangshu-bank-statement-expense-analysis", "snehangshu2002/bank-statement-expense-analysis-skill", "bank-statement-expense-analysis", "bank-statement-expense-analysis", True, "Built for spending analysis; extraction is its first step"),
+        ("egadams-bank-statement-parser", "EGAdams/planner", ".claude/skills/bank-statement-parser", "bank-statement-parser", True, "Written for one nonprofit's database"),
+        ("eurth-bank-statement-processor", "eurth/claude-for-ca", "document-intake/skills/bank-statement-processor", "bank-statement-processor", True, "Tuned for Indian banks and Tally"),
+        ("amstaff-pdf-bank-statement-parser", "amstaff666/ATOM", "PDF_agents/skills/pdf-bank-statement-parser", "pdf-bank-statement-parser", True, "Tuned for Estonian banks"),
+        # general PDF / OCR skills that people reach for
+        ("anthropic-pdf", "anthropics/skills", "skills/pdf", "pdf (Anthropic)", True, "General PDF skill, official"),
+        ("letta-pdf", "letta-ai/skills", "tools/pdf", "pdf (Letta)", True, ""),
+        ("office-pdf-ocr", "claude-office-skills/skills", "pdf-ocr", "pdf-ocr", True, ""),
+        ("office-data-extractor", "claude-office-skills/skills", "data-extractor", "data-extractor", True, ""),
+        ("office-smart-ocr", "claude-office-skills/skills", "smart-ocr", "smart-ocr", True, "General OCR"),
+        ("dkyaz-ocr-document-processor", "dkyazzentwatwa/chatgpt-skills", "ocr-document-processor", "ocr-document-processor", True, ""),
+        ("davila7-pdf-processing-pro", "davila7/claude-code-templates", "cli-tool/components/skills/document-processing/pdf-processing-pro", "pdf-processing-pro", True, ""),
+        # hosted services (need an account; listed, not run)
+        ("deepread-bank-statements", "deepread-tech/skills", "skills/bank-statements", "bank-statements (DeepRead)", False, "Needs DeepRead API key"),
+        ("iterationlayer-extract-bank-statements-data", "iterationlayer/skills", "skills/extract-bank-statements-data", "extract-bank-statements-data", False, "Needs Iteration Layer API key"),
+    ],
 }
 
 

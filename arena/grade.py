@@ -119,6 +119,23 @@ def score_lines(exp: list, got, tol: float) -> tuple[float, dict]:
 
 
 def grade(expected: dict, output_path: Path, config: dict) -> dict:
+    """Grade one output with the category's grader (config["grader"], default: invoice)."""
+    return GRADERS[config.get("grader", "invoice")](expected, output_path, config)
+
+
+def _load(output_path: Path):
+    if not output_path.exists():
+        return None, {"score": 0.0, "error": "no output.json written", "fields": {}, "lines": None}
+    try:
+        got = json.loads(output_path.read_text())
+    except Exception as e:  # noqa: BLE001
+        return None, {"score": 0.0, "error": f"invalid JSON: {e.__class__.__name__}", "fields": {}, "lines": None}
+    if not isinstance(got, dict):
+        return None, {"score": 0.0, "error": "top-level JSON is not an object", "fields": {}, "lines": None}
+    return got, None
+
+
+def grade_invoice(expected: dict, output_path: Path, config: dict) -> dict:
     sc = config["scoring"]
     tol = sc["numeric_tolerance"]
     if not output_path.exists():
@@ -135,6 +152,84 @@ def grade(expected: dict, output_path: Path, config: dict) -> dict:
     score = sc["header_weight"] * header + sc["line_items_weight"] * lines
     return {"score": round(score, 4), "header": round(header, 4), "lines": round(lines, 4),
             "line_info": line_info, "fields": fields, "perfect": score > 0.9999, "error": None}
+
+
+# ------------------------------------------------------------------ bank statements
+
+def _acct(x) -> str:
+    return re.sub(r"[^A-Z0-9]", "", str(x or "").upper())
+
+
+def score_account_field(name: str, exp, got, tol: float) -> float:
+    if name == "bank_name":
+        return 1.0 if sim(exp, got) >= 0.85 else 0.0
+    if name == "account_number":
+        return 1.0 if _acct(exp) and _acct(exp) == _acct(got) else 0.0
+    if name == "currency":
+        return 1.0 if isinstance(got, str) and got.strip().upper() == exp else 0.0
+    if name in ("period_start", "period_end"):
+        return 1.0 if _iso(got) == exp else 0.0
+    return 1.0 if num_eq(exp, got, tol) else 0.0
+
+
+def _txn_score(e: dict, g: dict, tol: float) -> float:
+    """0 unless the amount matches; then date, description and (where printed) balance."""
+    if not num_eq(e["amount"], g.get("amount"), tol):
+        return 0.0
+    parts = [1.0 if _iso(g.get("date")) == e["date"] else 0.0,
+             1.0 if max(sim(e["description"], g.get("description")),
+                        sim(e.get("description_main") or e["description"], g.get("description"))) >= 0.7 else 0.0]
+    if e.get("balance") is not None:
+        parts.append(1.0 if num_eq(e["balance"], g.get("balance"), tol) else 0.0)
+    return (1.0 + sum(parts)) / (1 + len(parts))
+
+
+def score_transactions(exp: list, got, tol: float) -> tuple[float, dict]:
+    if not isinstance(got, list):
+        return 0.0, {"matched": 0, "expected": len(exp), "got": 0, "exact": 0}
+    got = [g for g in got if isinstance(g, dict)]
+    by_amount: dict[int, list[int]] = {}
+    for j, g in enumerate(got):
+        a = _num(g.get("amount"))
+        if a is not None:
+            by_amount.setdefault(round(a * 100), []).append(j)
+    pairs = []
+    for i, e in enumerate(exp):
+        key = round(e["amount"] * 100)
+        for k in (key - 1, key, key + 1):
+            for j in by_amount.get(k, []):
+                s = _txn_score(e, got[j], tol)
+                if s:
+                    pairs.append((s, -abs(i - j), i, j))  # prefer the same position on ties (identical twins)
+    pairs.sort(reverse=True)
+    used_e, used_g, total, exact = set(), set(), 0.0, 0
+    for s, _, i, j in pairs:
+        if i in used_e or j in used_g:
+            continue
+        used_e.add(i)
+        used_g.add(j)
+        total += s
+        exact += s > 0.9999
+    denom = max(len(exp), len(got)) or 1
+    return total / denom, {"matched": len(used_e), "expected": len(exp), "got": len(got), "exact": exact}
+
+
+def grade_statement(expected: dict, output_path: Path, config: dict) -> dict:
+    sc = config["scoring"]
+    tol = sc["numeric_tolerance"]
+    got, err = _load(output_path)
+    if err:
+        return err
+    acct = got.get("account") if isinstance(got.get("account"), dict) else {}
+    fields = {f: score_account_field(f, expected["account"][f], acct.get(f), tol) for f in sc["header_fields"]}
+    header = sum(fields.values()) / len(fields)
+    lines, info = score_transactions(expected["transactions"], got.get("transactions"), tol)
+    score = sc["header_weight"] * header + sc["line_items_weight"] * lines
+    return {"score": round(score, 4), "header": round(header, 4), "lines": round(lines, 4),
+            "line_info": info, "fields": fields, "perfect": score > 0.9999, "error": None}
+
+
+GRADERS = {"invoice": grade_invoice, "statement": grade_statement}
 
 
 if __name__ == "__main__":

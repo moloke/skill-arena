@@ -2,8 +2,9 @@
 
     python -m arena.leaderboard                 # real results only
     python -m arena.leaderboard --demo          # include mock results, with a DEMO banner (never publish)
+    python -m arena.leaderboard --category bank-statements
 
-Writes site/index.html (self-contained).
+Writes one self-contained page per category (site/index.html for the first).
 """
 from __future__ import annotations
 
@@ -20,6 +21,45 @@ from pathlib import Path
 from arena.skills import CACHE, ROOT, load_registry
 
 CAT = "invoice-extraction"
+
+# Per-category settings and page copy. The template reads D.copy, so it never names a document type itself.
+CATS = {
+    "invoice-extraction": {
+        "split": "hidden-hard", "model": "claude-sonnet-5-5", "alt": "claude-haiku-5-5",
+        "invoked": "claude-haiku-5-5+invoked", "out": "index.html", "path": "",
+        "thumbs": [("ph-001", "public-hard", "Digital PDF, deposit paid"), ("ph-002", "public-hard", "Phone photo, skewed and shadowed"),
+                   ("ph-005", "public-hard", "Scanned multi-page")],
+        "copy": {
+            "nav": "Invoices", "noun": "invoice", "lead": "invoice extraction", "docs": "hard invoices",
+            "traps": "phone photos, deposits, mixed tax rates and multi-page tables",
+            "rule": "60% header fields + 40% line items",
+            "grading": "Eight header fields (vendor, number, dates, currency, subtotal, tax, total) make up 60% of the score. Line items, matched one-to-one, make up 40%. Numbers must be within one penny.",
+            "retired": "Our first suite (72 cleaner invoices) was retired because Claude with no skill scored 100% on it.",
+            "templates": {"hard": "Single page", "hard_multipage": "Multi-page", "classic": "Classic", "modern": "Modern", "receipt": "Receipt"},
+            "difficulty": ["easy", "medium", "hard"],
+            "fields": {"vendor_name": "Vendor", "document_number": "Document number", "issue_date": "Issue date", "due_date": "Due date",
+                       "currency": "Currency", "subtotal": "Subtotal", "tax": "Tax", "total": "Total", "line_items": "Line items"},
+        },
+    },
+    "bank-statements": {
+        "split": "hidden", "model": "claude-haiku-5-5", "alt": "claude-sonnet-5-5", "invoked": None,
+        "out": "bank-statements/index.html", "path": "bank-statements/",
+        "thumbs": [("sp-001", "public", "UK, balance once a day"), ("sp-007", "public", "German, scanned"),
+                   ("sp-012", "public", "US, phone photos")],
+        "copy": {
+            "nav": "Bank statements", "noun": "statement", "lead": "bank statement extraction", "docs": "bank statements",
+            "traps": "two to six pages each, phone photos and scans, UK, German and US layouts, overdrafts and periods that cross New Year",
+            "rule": "25% account summary + 75% transactions",
+            "grading": "Seven account fields (bank, account number, currency, period, opening and closing balance) make up 25% of the score. Every transaction, matched one-to-one on amount, date, description and printed balance, makes up 75%; missing or extra rows count against it. Amounts must be exact to the penny. A run under 95 counts as one you would have to redo.",
+            "retired": "",
+            "templates": {"uk_daily": "UK, daily balance", "uk_signed": "UK, signed amounts", "de_konto": "German Kontoauszug", "us_checking": "US checking"},
+            "difficulty": ["digital", "scan", "photo"],
+            "fields": {"bank_name": "Bank", "account_number": "Account number", "currency": "Currency", "period_start": "Period start",
+                       "period_end": "Period end", "opening_balance": "Opening balance", "closing_balance": "Closing balance",
+                       "line_items": "Transactions"},
+        },
+    },
+}
 
 
 def _skill_text(entry: dict) -> str:
@@ -106,7 +146,7 @@ def load_results(demo: bool, split_pref: str = "hidden-hard", model_pref: str | 
                 out[r["skill"]["id"]] = {
                     "score": s["score"], "spread": s["score_spread"], "perfect": s["perfect_rate"],
                     "cost": s["cost_per_task_usd"], "secs": s["seconds_per_task"], "trigger": s["trigger_rate"],
-                    "errors": s["error_rate"], "by_difficulty": s["by_difficulty"], "tasks": s["tasks"],
+                    "errors": s["error_rate"], "fail": s.get("fail_rate"), "by_difficulty": s["by_difficulty"], "tasks": s["tasks"],
                     "repeats": s["repeats"], "split": split, "model": r.get("model") or model_dir.name,
                     "run_at": r["run_at"], "mock": is_mock,
                     "fields": field_accuracy(r["records"]),
@@ -117,10 +157,9 @@ def load_results(demo: bool, split_pref: str = "hidden-hard", model_pref: str | 
 def thumbs() -> list[dict]:
     from pdf2image import convert_from_path
     from PIL import Image
-    pub = ROOT / "categories" / CAT / "public-hard"
-    picks = [("ph-001", "Digital PDF, deposit paid"), ("ph-002", "Phone photo, skewed and shadowed"), ("ph-005", "Scanned multi-page")]
     out = []
-    for tid, label in picks:
+    for tid, split, label in CATS[CAT]["thumbs"]:
+        pub = ROOT / "categories" / CAT / split
         meta = json.loads((pub / tid / "meta.json").read_text())
         src = pub / tid / meta["input"]
         img = convert_from_path(str(src), dpi=50, first_page=1, last_page=1)[0] if src.suffix == ".pdf" else Image.open(src)
@@ -198,13 +237,15 @@ def meta_tags(data: dict, page_url: str | None) -> str:
     from html import escape
     st = data.get("stats") or {}
     title = "Skill Arena: do agent skills actually help?"
-    if st.get("max_extra"):
+    if st.get("max_extra") and CAT == "invoice-extraction":
         top = max(st["max_extra"]["pct"], ((st.get("inv") or {}).get("max_cost") or {}).get("pct", 0))
         desc = (f"We ran {sum(1 for x in data['skills'] if x['result'])} public invoice-extraction skills on hidden hard invoices. "
                 f"None made Claude more accurate, even when it used them; skills added up to {top}% to cost per task.")
     else:
-        desc = "Independent, hidden-test benchmarks for agent skills: accuracy, cost per task and whether agents actually use them."
+        desc = (f"Independent, hidden-test benchmark of {data['copy']['lead']} skills: accuracy, "
+                "cost per task and whether agents actually use them.")
     url = page_url or ""
+    og = data.get("site_url") or url
     tags = [f'<meta name="description" content="{escape(desc)}">',
             '<meta property="og:type" content="website">',
             f'<meta property="og:title" content="{escape(title)}">',
@@ -213,7 +254,7 @@ def meta_tags(data: dict, page_url: str | None) -> str:
             '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230b5d63%27/%3E%3Cpath d=%27M7 23h4V13H7zm7 0h4V8h-4zm7 0h4v-7h-4z%27 fill=%27white%27/%3E%3C/svg%3E">']
     if url.startswith("http"):
         tags += [f'<link rel="canonical" href="{escape(url)}">', f'<meta property="og:url" content="{escape(url)}">',
-                 f'<meta property="og:image" content="{escape(url.rstrip("/") + "/og.png")}">',
+                 f'<meta property="og:image" content="{escape(og.rstrip("/") + "/og.png")}">',
                  '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">']
     return "\n".join(tags)
 
@@ -226,14 +267,18 @@ def analytics_tag(goatcounter: str | None) -> str:
             'async src="https://gc.zgo.at/count.js"></script>')
 
 
-def build(demo: bool, repo_url: str | None, page_url: str | None = None, split: str = "hidden-hard",
-          model: str | None = "claude-sonnet-5-5", goatcounter: str | None = None) -> Path:
+def build(demo: bool, repo_url: str | None, page_url: str | None = None, split: str | None = None,
+          model: str | None = None, goatcounter: str | None = None) -> Path:
+    cfg = CATS[CAT]
+    split, model = split or cfg["split"], model or cfg["model"]
+    site_url = page_url
+    page_url = (page_url.rstrip("/") + "/" + cfg["path"]) if page_url else None
     cat = json.loads((ROOT / "categories" / CAT / "category.json").read_text())
     reg = load_registry(CAT, include_unrunnable=True)
     dups = find_duplicates(reg)
     results = load_results(demo, split, model)
-    alt = {} if demo else load_results(False, split, "claude-haiku-5-5") if model != "claude-haiku-5-5" else {}
-    inv = {} if demo else load_results(False, split, "claude-haiku-5-5+invoked")
+    alt = {} if demo else load_results(False, split, cfg["alt"]) if cfg["alt"] and cfg["alt"] != model else {}
+    inv = {} if demo or not cfg["invoked"] else load_results(False, split, cfg["invoked"])
     n_runnable = sum(1 for e in load_registry(CAT) if e.get("runnable", True))
     if len(inv) < n_runnable:  # never publish a half-finished pass
         inv = {}
@@ -266,7 +311,10 @@ def build(demo: bool, repo_url: str | None, page_url: str | None = None, split: 
                        "result": results.get(e["id"])})
     st = suite_stats(split)
     data = {
-        "category": {"name": cat["name"], "summary": cat["summary"], "version": cat["version"]},
+        "category": {"id": CAT, "name": cat["name"], "summary": cat["summary"], "version": cat["version"]},
+        "copy": cfg["copy"], "site_url": site_url,
+        "nav": [{"name": c["copy"]["nav"], "href": ("../" * cfg["path"].count("/")) + c["path"], "current": k == CAT}
+                for k, c in CATS.items() if k == CAT or (ROOT / "site" / c["out"]).exists() or k == "invoice-extraction"],
         "suite": {k: {"count": v["count"], "difficulty": dict(v["difficulty"]), "variant": dict(v["variant"]),
                        "template": dict(v["template"])} for k, v in st.items()},
         "baseline": results.get("baseline-no-skill"),
@@ -280,7 +328,7 @@ def build(demo: bool, repo_url: str | None, page_url: str | None = None, split: 
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     html = (ROOT / "arena" / "site_template.html").read_text().replace("__DATA__", blob)
     html = html.replace("__META__", meta_tags(data, page_url)).replace("__ANALYTICS__", analytics_tag(goatcounter))
-    out = ROOT / "site" / ("demo.html" if demo else "index.html")
+    out = ROOT / "site" / (cfg["out"].replace("index.html", "demo.html") if demo else cfg["out"])
     out.parent.mkdir(exist_ok=True)
     out.write_text(html)
     print(f"wrote {out} ({len(html) // 1024} KB, {sum(1 for s in skills if s['result'])} scored)")
@@ -291,10 +339,12 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--repo-url", default="https://github.com/moloke/skill-arena")
-    ap.add_argument("--split", default="hidden-hard")
+    ap.add_argument("--category", default=CAT, choices=list(CATS))
+    ap.add_argument("--split", default=None, help="results split (default: the category's)")
     ap.add_argument("--goatcounter", default="skillarena", help="GoatCounter site code, e.g. skillarena (enables analytics)")
-    ap.add_argument("--model", default="claude-sonnet-5-5")
+    ap.add_argument("--model", default=None, help="headline model (default: the category's)")
     ap.add_argument("--page-url", default="https://moloke.github.io/skill-arena/",
                     help="public URL of the leaderboard, used for share links")
     a = ap.parse_args()
+    CAT = a.category
     build(a.demo, a.repo_url, a.page_url, a.split, a.model, a.goatcounter)

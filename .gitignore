@@ -4,6 +4,7 @@ private/
 __pycache__/
 .pytest_cache/
 results/*/*/mock-*/
+site/**/demo.html
 site/demo.html
 .runs/
 .env

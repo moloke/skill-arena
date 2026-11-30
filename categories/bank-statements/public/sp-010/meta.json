@@ -1,0 +1,11 @@
+{
+  "id": "sp-010",
+  "template": "uk_signed",
+  "variant": "photo",
+  "difficulty": "photo",
+  "input": "input/statement_photos.pdf",
+  "kind": "statement",
+  "n_txns": 100,
+  "pages": 3,
+  "cross_year": true
+}

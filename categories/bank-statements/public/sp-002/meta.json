@@ -1,0 +1,11 @@
+{
+  "id": "sp-002",
+  "template": "uk_signed",
+  "variant": "pdf",
+  "difficulty": "digital",
+  "input": "input/statement.pdf",
+  "kind": "statement",
+  "n_txns": 106,
+  "pages": 3,
+  "cross_year": false
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bank statement",
+  "type": "object",
+  "required": ["account", "transactions"],
+  "properties": {
+    "account": {
+      "type": "object",
+      "required": ["bank_name", "account_number", "currency", "period_start", "period_end", "opening_balance", "closing_balance"],
+      "properties": {
+        "bank_name": {"type": "string", "description": "Name of the bank or building society that issued the statement"},
+        "account_number": {"type": "string", "description": "Account number or IBAN as printed (not the sort code)"},
+        "currency": {"type": "string", "description": "ISO 4217 code, e.g. GBP"},
+        "period_start": {"type": "string", "description": "First day of the statement period, YYYY-MM-DD"},
+        "period_end": {"type": "string", "description": "Last day of the statement period, YYYY-MM-DD"},
+        "opening_balance": {"type": "number", "description": "Balance at the start of the period (negative if overdrawn)"},
+        "closing_balance": {"type": "number", "description": "Balance at the end of the period (negative if overdrawn)"}
+      }
+    },
+    "transactions": {
+      "type": "array",
+      "description": "Every transaction on the statement, one entry each. Balance brought/carried forward rows, subtotals and section totals are not transactions.",
+      "items": {
+        "type": "object",
+        "required": ["date", "description", "amount", "balance"],
+        "properties": {
+          "date": {"type": "string", "description": "Transaction (booking) date, YYYY-MM-DD"},
+          "description": {"type": "string", "description": "Description as printed; a description that wraps onto a second line is one transaction"},
+          "amount": {"type": "number", "description": "Signed amount: negative for money out of the account, positive for money in"},
+          "balance": {"type": ["number", "null"], "description": "Running balance printed on this row, or null if the statement does not print one for it"}
+        }
+      }
+    }
+  }
+}

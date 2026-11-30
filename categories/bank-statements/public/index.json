@@ -1,0 +1,137 @@
+{
+  "count": 12,
+  "tasks": [
+    {
+      "id": "sp-001",
+      "template": "uk_daily",
+      "variant": "pdf",
+      "difficulty": "digital",
+      "input": "input/statement.pdf",
+      "kind": "statement",
+      "n_txns": 55,
+      "pages": 2,
+      "cross_year": false
+    },
+    {
+      "id": "sp-002",
+      "template": "uk_signed",
+      "variant": "pdf",
+      "difficulty": "digital",
+      "input": "input/statement.pdf",
+      "kind": "statement",
+      "n_txns": 106,
+      "pages": 3,
+      "cross_year": false
+    },
+    {
+      "id": "sp-003",
+      "template": "de_konto",
+      "variant": "pdf",
+      "difficulty": "digital",
+      "input": "input/statement.pdf",
+      "kind": "statement",
+      "n_txns": 82,
+      "pages": 3,
+      "cross_year": true
+    },
+    {
+      "id": "sp-004",
+      "template": "us_checking",
+      "variant": "pdf",
+      "difficulty": "digital",
+      "input": "input/statement.pdf",
+      "kind": "statement",
+      "n_txns": 115,
+      "pages": 4,
+      "cross_year": false
+    },
+    {
+      "id": "sp-005",
+      "template": "uk_daily",
+      "variant": "scan_pdf",
+      "difficulty": "scan",
+      "input": "input/statement_scan.pdf",
+      "kind": "statement",
+      "n_txns": 43,
+      "pages": 1,
+      "cross_year": true
+    },
+    {
+      "id": "sp-006",
+      "template": "uk_signed",
+      "variant": "scan_pdf",
+      "difficulty": "scan",
+      "input": "input/statement_scan.pdf",
+      "kind": "statement",
+      "n_txns": 107,
+      "pages": 3,
+      "cross_year": false
+    },
+    {
+      "id": "sp-007",
+      "template": "de_konto",
+      "variant": "scan_pdf",
+      "difficulty": "scan",
+      "input": "input/statement_scan.pdf",
+      "kind": "statement",
+      "n_txns": 88,
+      "pages": 3,
+      "cross_year": false
+    },
+    {
+      "id": "sp-008",
+      "template": "us_checking",
+      "variant": "scan_pdf",
+      "difficulty": "scan",
+      "input": "input/statement_scan.pdf",
+      "kind": "statement",
+      "n_txns": 91,
+      "pages": 3,
+      "cross_year": false
+    },
+    {
+      "id": "sp-009",
+      "template": "uk_daily",
+      "variant": "photo",
+      "difficulty": "photo",
+      "input": "input/statement_photos.pdf",
+      "kind": "statement",
+      "n_txns": 79,
+      "pages": 3,
+      "cross_year": false
+    },
+    {
+      "id": "sp-010",
+      "template": "uk_signed",
+      "variant": "photo",
+      "difficulty": "photo",
+      "input": "input/statement_photos.pdf",
+      "kind": "statement",
+      "n_txns": 100,
+      "pages": 3,
+      "cross_year": true
+    },
+    {
+      "id": "sp-011",
+      "template": "de_konto",
+      "variant": "photo",
+      "difficulty": "photo",
+      "input": "input/statement_photos.pdf",
+      "kind": "statement",
+      "n_txns": 52,
+      "pages": 2,
+      "cross_year": false
+    },
+    {
+      "id": "sp-012",
+      "template": "us_checking",
+      "variant": "photo",
+      "difficulty": "photo",
+      "input": "input/statement_photos.pdf",
+      "kind": "statement",
+      "n_txns": 108,
+      "pages": 4,
+      "cross_year": false
+    }
+  ]
+}

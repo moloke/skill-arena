@@ -1,0 +1,672 @@
+{
+  "account": {
+    "bank_name": "Calder Valley Bank",
+    "account_number": "47507711",
+    "currency": "GBP",
+    "period_start": "2026-10-01",
+    "period_end": "2026-10-31",
+    "opening_balance": 327.5,
+    "closing_balance": 11724.87
+  },
+  "transactions": [
+    {
+      "date": "2026-10-01",
+      "description": "PAYPAL *EBAY",
+      "amount": -45.48,
+      "balance": 282.02
+    },
+    {
+      "date": "2026-10-01",
+      "description": "BOOTS 1123",
+      "amount": -25.96,
+      "balance": 256.06
+    },
+    {
+      "date": "2026-10-01",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -101.57,
+      "balance": 154.49
+    },
+    {
+      "date": "2026-10-01",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -7.46,
+      "balance": 147.03
+    },
+    {
+      "date": "2026-10-02",
+      "description": "TFL TRAVEL CH",
+      "amount": -5.28,
+      "balance": 141.75
+    },
+    {
+      "date": "2026-10-02",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 2048.16,
+      "balance": 2189.91
+    },
+    {
+      "date": "2026-10-02",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -53.56,
+      "balance": 2136.35
+    },
+    {
+      "date": "2026-10-03",
+      "description": "TRANSFER FROM 20-11-04 31884410",
+      "amount": 343.44,
+      "balance": 2479.79
+    },
+    {
+      "date": "2026-10-03",
+      "description": "ARGOS LTD",
+      "amount": -113.13,
+      "balance": 2366.66
+    },
+    {
+      "date": "2026-10-03",
+      "description": "UBER *TRIP",
+      "amount": -7.24,
+      "balance": 2359.42
+    },
+    {
+      "date": "2026-10-04",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -48.71,
+      "balance": 2310.71
+    },
+    {
+      "date": "2026-10-04",
+      "description": "GREGGS 0412",
+      "amount": -4.84,
+      "balance": 2305.87
+    },
+    {
+      "date": "2026-10-04",
+      "description": "PAYPAL *EBAY",
+      "amount": -83.78,
+      "balance": 2222.09
+    },
+    {
+      "date": "2026-10-04",
+      "description": "RYANAIR DAC EUR 181.52 @ 1.1459",
+      "amount": -158.41,
+      "balance": 2063.68,
+      "description_main": "RYANAIR DAC"
+    },
+    {
+      "date": "2026-10-04",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -4.74,
+      "balance": 2058.94
+    },
+    {
+      "date": "2026-10-05",
+      "description": "PRET A MANGER ON 12 MAR BCC",
+      "amount": -5.27,
+      "balance": 2053.67,
+      "description_main": "PRET A MANGER"
+    },
+    {
+      "date": "2026-10-05",
+      "description": "TRANSFER FROM 20-11-04 31884410 VIA MOBILE - PYMT",
+      "amount": 191.24,
+      "balance": 2244.91,
+      "description_main": "TRANSFER FROM 20-11-04 31884410"
+    },
+    {
+      "date": "2026-10-06",
+      "description": "TFL TRAVEL CH",
+      "amount": -5.08,
+      "balance": 2239.83
+    },
+    {
+      "date": "2026-10-06",
+      "description": "HMRC TAX REFUND",
+      "amount": 386.96,
+      "balance": 2626.79
+    },
+    {
+      "date": "2026-10-07",
+      "description": "SPOTIFY",
+      "amount": -11.99,
+      "balance": 2614.8
+    },
+    {
+      "date": "2026-10-08",
+      "description": "PETERBOROUGH CC CTAX",
+      "amount": -144.8,
+      "balance": 2470.0
+    },
+    {
+      "date": "2026-10-08",
+      "description": "ARGOS LTD",
+      "amount": -49.05,
+      "balance": 2420.95
+    },
+    {
+      "date": "2026-10-08",
+      "description": "JOHN LEWIS",
+      "amount": -52.29,
+      "balance": 2368.66
+    },
+    {
+      "date": "2026-10-08",
+      "description": "JOHN LEWIS",
+      "amount": -97.72,
+      "balance": 2270.94
+    },
+    {
+      "date": "2026-10-09",
+      "description": "PAYPAL *EBAY",
+      "amount": -41.17,
+      "balance": 2229.77
+    },
+    {
+      "date": "2026-10-09",
+      "description": "PAYPAL *EBAY",
+      "amount": -74.59,
+      "balance": 2155.18
+    },
+    {
+      "date": "2026-10-09",
+      "description": "ARGOS LTD",
+      "amount": -62.02,
+      "balance": 2093.16
+    },
+    {
+      "date": "2026-10-09",
+      "description": "TESCO STORES 3021 ON 12 MAR BCC",
+      "amount": -9.07,
+      "balance": 2084.09,
+      "description_main": "TESCO STORES 3021"
+    },
+    {
+      "date": "2026-10-10",
+      "description": "APPLE.COM/BILL USD 41.84 @ 1.2478",
+      "amount": -33.53,
+      "balance": 2050.56,
+      "description_main": "APPLE.COM/BILL"
+    },
+    {
+      "date": "2026-10-10",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -1.0,
+      "balance": 2049.56
+    },
+    {
+      "date": "2026-10-10",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -23.4,
+      "balance": 2026.16
+    },
+    {
+      "date": "2026-10-11",
+      "description": "BOOTS 1123",
+      "amount": -33.96,
+      "balance": 1992.2
+    },
+    {
+      "date": "2026-10-11",
+      "description": "JOHN LEWIS FP 14/03/26 1402 5739284",
+      "amount": -180.99,
+      "balance": 1811.21,
+      "description_main": "JOHN LEWIS"
+    },
+    {
+      "date": "2026-10-11",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -15.41,
+      "balance": 1795.8
+    },
+    {
+      "date": "2026-10-11",
+      "description": "TRANSFER FROM 20-11-04 31884410",
+      "amount": 316.1,
+      "balance": 2111.9
+    },
+    {
+      "date": "2026-10-11",
+      "description": "TESCO STORES 3021 VIA MOBILE - PYMT",
+      "amount": -48.65,
+      "balance": 2063.25,
+      "description_main": "TESCO STORES 3021"
+    },
+    {
+      "date": "2026-10-11",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 2577.2,
+      "balance": 4640.45
+    },
+    {
+      "date": "2026-10-11",
+      "description": "VODAFONE LTD",
+      "amount": -23.4,
+      "balance": 4617.05
+    },
+    {
+      "date": "2026-10-12",
+      "description": "ARGOS LTD",
+      "amount": -56.67,
+      "balance": 4560.38
+    },
+    {
+      "date": "2026-10-12",
+      "description": "UBER *TRIP",
+      "amount": -7.17,
+      "balance": 4553.21
+    },
+    {
+      "date": "2026-10-12",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -70.33,
+      "balance": 4482.88
+    },
+    {
+      "date": "2026-10-13",
+      "description": "AMAZON.CO.UK*2K4L1 VIA MOBILE - PYMT",
+      "amount": -41.93,
+      "balance": 4440.95,
+      "description_main": "AMAZON.CO.UK*2K4L1"
+    },
+    {
+      "date": "2026-10-13",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -103.97,
+      "balance": 4336.98
+    },
+    {
+      "date": "2026-10-13",
+      "description": "DELIVEROO VIA MOBILE - PYMT",
+      "amount": -19.99,
+      "balance": 4316.99,
+      "description_main": "DELIVEROO"
+    },
+    {
+      "date": "2026-10-13",
+      "description": "RYANAIR DAC EUR 177.59 @ 1.1884",
+      "amount": -149.44,
+      "balance": 4167.55,
+      "description_main": "RYANAIR DAC"
+    },
+    {
+      "date": "2026-10-13",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -4.47,
+      "balance": 4163.08
+    },
+    {
+      "date": "2026-10-14",
+      "description": "UBER *TRIP",
+      "amount": -20.77,
+      "balance": 4142.31
+    },
+    {
+      "date": "2026-10-14",
+      "description": "TFL TRAVEL CH",
+      "amount": -12.67,
+      "balance": 4129.64
+    },
+    {
+      "date": "2026-10-14",
+      "description": "TESCO STORES 3021",
+      "amount": -71.23,
+      "balance": 4058.41
+    },
+    {
+      "date": "2026-10-15",
+      "description": "AMAZON.DE EUR 28.49 @ 1.1511",
+      "amount": -24.75,
+      "balance": 4033.66,
+      "description_main": "AMAZON.DE"
+    },
+    {
+      "date": "2026-10-15",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -0.74,
+      "balance": 4032.92
+    },
+    {
+      "date": "2026-10-15",
+      "description": "SALARY ACME ENGINEERING LTD ON 12 MAR BCC",
+      "amount": 3046.27,
+      "balance": 7079.19,
+      "description_main": "SALARY ACME ENGINEERING LTD"
+    },
+    {
+      "date": "2026-10-15",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 2862.74,
+      "balance": 9941.93
+    },
+    {
+      "date": "2026-10-16",
+      "description": "AMAZON.CO.UK*2K4L1",
+      "amount": -113.13,
+      "balance": 9828.8
+    },
+    {
+      "date": "2026-10-16",
+      "description": "TFL TRAVEL CH CARD 4417 CONTACTLESS",
+      "amount": -10.43,
+      "balance": 9818.37,
+      "description_main": "TFL TRAVEL CH"
+    },
+    {
+      "date": "2026-10-17",
+      "description": "DELIVEROO CARD 4417 CONTACTLESS",
+      "amount": -19.98,
+      "balance": 9798.39,
+      "description_main": "DELIVEROO"
+    },
+    {
+      "date": "2026-10-17",
+      "description": "COSTA COFFEE 41922",
+      "amount": -7.27,
+      "balance": 9791.12
+    },
+    {
+      "date": "2026-10-18",
+      "description": "SHELL WISBECH RD",
+      "amount": -71.59,
+      "balance": 9719.53
+    },
+    {
+      "date": "2026-10-18",
+      "description": "ARGOS LTD",
+      "amount": -48.96,
+      "balance": 9670.57
+    },
+    {
+      "date": "2026-10-18",
+      "description": "ARGOS LTD",
+      "amount": -48.96,
+      "balance": 9621.61
+    },
+    {
+      "date": "2026-10-18",
+      "description": "ARGOS LTD",
+      "amount": -51.78,
+      "balance": 9569.83
+    },
+    {
+      "date": "2026-10-19",
+      "description": "PETERBOROUGH CC CTAX CARD 4417 CONTACTLESS",
+      "amount": -168.54,
+      "balance": 9401.29,
+      "description_main": "PETERBOROUGH CC CTAX"
+    },
+    {
+      "date": "2026-10-19",
+      "description": "THAMES WATER",
+      "amount": -59.71,
+      "balance": 9341.58
+    },
+    {
+      "date": "2026-10-19",
+      "description": "SHELL WISBECH RD",
+      "amount": -51.19,
+      "balance": 9290.39
+    },
+    {
+      "date": "2026-10-19",
+      "description": "SHELL WISBECH RD",
+      "amount": -51.19,
+      "balance": 9239.2
+    },
+    {
+      "date": "2026-10-19",
+      "description": "SPOTIFY",
+      "amount": -11.99,
+      "balance": 9227.21
+    },
+    {
+      "date": "2026-10-20",
+      "description": "COSTA COFFEE 41922 ON 12 MAR BCC",
+      "amount": -8.74,
+      "balance": 9218.47,
+      "description_main": "COSTA COFFEE 41922"
+    },
+    {
+      "date": "2026-10-20",
+      "description": "UBER *TRIP",
+      "amount": -11.6,
+      "balance": 9206.87
+    },
+    {
+      "date": "2026-10-21",
+      "description": "SHELL WISBECH RD",
+      "amount": -73.42,
+      "balance": 9133.45
+    },
+    {
+      "date": "2026-10-21",
+      "description": "TRANSFER FROM 20-11-04 31884410",
+      "amount": 58.63,
+      "balance": 9192.08
+    },
+    {
+      "date": "2026-10-21",
+      "description": "AMAZON.DE EUR 48.05 @ 1.1643",
+      "amount": -41.27,
+      "balance": 9150.81,
+      "description_main": "AMAZON.DE"
+    },
+    {
+      "date": "2026-10-21",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -1.23,
+      "balance": 9149.58
+    },
+    {
+      "date": "2026-10-21",
+      "description": "SALARY ACME ENGINEERING LTD",
+      "amount": 3186.67,
+      "balance": 12336.25
+    },
+    {
+      "date": "2026-10-22",
+      "description": "TESCO STORES 3021",
+      "amount": -7.16,
+      "balance": 12329.09
+    },
+    {
+      "date": "2026-10-22",
+      "description": "TFL TRAVEL CH",
+      "amount": -3.67,
+      "balance": 12325.42
+    },
+    {
+      "date": "2026-10-22",
+      "description": "ARGOS LTD FP 14/03/26 1402 5739284",
+      "amount": -102.2,
+      "balance": 12223.22,
+      "description_main": "ARGOS LTD"
+    },
+    {
+      "date": "2026-10-22",
+      "description": "DELIVEROO",
+      "amount": -31.49,
+      "balance": 12191.73
+    },
+    {
+      "date": "2026-10-23",
+      "description": "THAMES WATER",
+      "amount": -52.49,
+      "balance": 12139.24
+    },
+    {
+      "date": "2026-10-23",
+      "description": "TESCO STORES 3021",
+      "amount": -25.6,
+      "balance": 12113.64
+    },
+    {
+      "date": "2026-10-23",
+      "description": "VODAFONE LTD",
+      "amount": -18.09,
+      "balance": 12095.55
+    },
+    {
+      "date": "2026-10-24",
+      "description": "GREGGS 0412",
+      "amount": -7.23,
+      "balance": 12088.32
+    },
+    {
+      "date": "2026-10-24",
+      "description": "PETERBOROUGH CC CTAX",
+      "amount": -173.43,
+      "balance": 11914.89
+    },
+    {
+      "date": "2026-10-24",
+      "description": "SAINSBURYS S/MKT",
+      "amount": -50.31,
+      "balance": 11864.58
+    },
+    {
+      "date": "2026-10-24",
+      "description": "REFUND AMAZON.CO.UK",
+      "amount": 50.05,
+      "balance": 11914.63
+    },
+    {
+      "date": "2026-10-25",
+      "description": "GREGGS 0412",
+      "amount": -3.59,
+      "balance": 11911.04
+    },
+    {
+      "date": "2026-10-25",
+      "description": "PRET A MANGER",
+      "amount": -9.22,
+      "balance": 11901.82
+    },
+    {
+      "date": "2026-10-25",
+      "description": "PAYPAL *EBAY",
+      "amount": -78.72,
+      "balance": 11823.1
+    },
+    {
+      "date": "2026-10-25",
+      "description": "COSTA COFFEE 41922",
+      "amount": -8.12,
+      "balance": 11814.98
+    },
+    {
+      "date": "2026-10-26",
+      "description": "JOHN LEWIS",
+      "amount": -69.76,
+      "balance": 11745.22
+    },
+    {
+      "date": "2026-10-26",
+      "description": "UBER *TRIP FP 14/03/26 1402 5739284",
+      "amount": -34.51,
+      "balance": 11710.71,
+      "description_main": "UBER *TRIP"
+    },
+    {
+      "date": "2026-10-26",
+      "description": "TESCO STORES 3021",
+      "amount": -53.82,
+      "balance": 11656.89
+    },
+    {
+      "date": "2026-10-26",
+      "description": "DELIVEROO",
+      "amount": -26.1,
+      "balance": 11630.79
+    },
+    {
+      "date": "2026-10-26",
+      "description": "PRET A MANGER",
+      "amount": -3.73,
+      "balance": 11627.06
+    },
+    {
+      "date": "2026-10-26",
+      "description": "UBER *TRIP",
+      "amount": -16.11,
+      "balance": 11610.95
+    },
+    {
+      "date": "2026-10-27",
+      "description": "COSTA COFFEE 41922",
+      "amount": -7.28,
+      "balance": 11603.67
+    },
+    {
+      "date": "2026-10-27",
+      "description": "JOHN LEWIS",
+      "amount": -49.83,
+      "balance": 11553.84
+    },
+    {
+      "date": "2026-10-27",
+      "description": "BOOTS 1123",
+      "amount": -36.84,
+      "balance": 11517.0
+    },
+    {
+      "date": "2026-10-27",
+      "description": "BRITISH GAS",
+      "amount": -61.38,
+      "balance": 11455.62
+    },
+    {
+      "date": "2026-10-27",
+      "description": "UBER *TRIP FP 14/03/26 1402 5739284",
+      "amount": -13.09,
+      "balance": 11442.53,
+      "description_main": "UBER *TRIP"
+    },
+    {
+      "date": "2026-10-29",
+      "description": "BOOTS 1123",
+      "amount": -29.44,
+      "balance": 11413.09
+    },
+    {
+      "date": "2026-10-29",
+      "description": "RYANAIR DAC EUR 97.93 @ 1.1282",
+      "amount": -86.8,
+      "balance": 11326.29,
+      "description_main": "RYANAIR DAC"
+    },
+    {
+      "date": "2026-10-29",
+      "description": "NON-STERLING TRANSACTION FEE",
+      "amount": -2.6,
+      "balance": 11323.69
+    },
+    {
+      "date": "2026-10-29",
+      "description": "UBER *TRIP FP 14/03/26 1402 5739284",
+      "amount": -23.69,
+      "balance": 11300.0,
+      "description_main": "UBER *TRIP"
+    },
+    {
+      "date": "2026-10-30",
+      "description": "SHELL WISBECH RD ON 12 MAR BCC",
+      "amount": -58.26,
+      "balance": 11241.74,
+      "description_main": "SHELL WISBECH RD"
+    },
+    {
+      "date": "2026-10-31",
+      "description": "SHELL WISBECH RD",
+      "amount": -41.12,
+      "balance": 11200.62
+    },
+    {
+      "date": "2026-10-31",
+      "description": "TRANSFER FROM 20-11-04 31884410",
+      "amount": 524.25,
+      "balance": 11724.87
+    }
+  ]
+}

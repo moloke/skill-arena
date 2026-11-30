@@ -1,0 +1,11 @@
+{
+  "id": "sp-001",
+  "template": "uk_daily",
+  "variant": "pdf",
+  "difficulty": "digital",
+  "input": "input/statement.pdf",
+  "kind": "statement",
+  "n_txns": 55,
+  "pages": 2,
+  "cross_year": false
+}

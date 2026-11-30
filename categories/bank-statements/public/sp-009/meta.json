@@ -1,0 +1,11 @@
+{
+  "id": "sp-009",
+  "template": "uk_daily",
+  "variant": "photo",
+  "difficulty": "photo",
+  "input": "input/statement_photos.pdf",
+  "kind": "statement",
+  "n_txns": 79,
+  "pages": 3,
+  "cross_year": false
+}

@@ -1,0 +1,11 @@
+{
+  "id": "sp-011",
+  "template": "de_konto",
+  "variant": "photo",
+  "difficulty": "photo",
+  "input": "input/statement_photos.pdf",
+  "kind": "statement",
+  "n_txns": 52,
+  "pages": 2,
+  "cross_year": false
+}

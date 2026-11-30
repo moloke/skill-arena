@@ -63,3 +63,29 @@ def test_wrong_date_format_fails(tmp_path):
     y, m, d = exp["issue_date"].split("-")
     got["issue_date"] = f"{d}/{m}/{y}"
     assert grade(exp, _write(tmp_path, got), CFG)["fields"]["issue_date"] == 0
+
+
+def test_statement_grader_counts_missing_and_extra_rows(tmp_path):
+    import copy
+    from arena.grade import grade
+    cfg = json.loads((ROOT / "categories" / "bank-statements" / "category.json").read_text())
+    task = sorted((ROOT / "categories" / "bank-statements" / "public").glob("sp-*"))[0]
+    exp = json.loads((task / "expected.json").read_text())
+    out = tmp_path / "output.json"
+    out.write_text(json.dumps(exp))
+    assert grade(exp, out, cfg)["perfect"]
+    got = copy.deepcopy(exp)
+    got["transactions"].pop()
+    got["transactions"].append({"date": exp["account"]["period_start"], "description": "BALANCE BROUGHT FORWARD",
+                                "amount": exp["account"]["opening_balance"], "balance": exp["account"]["opening_balance"]})
+    out.write_text(json.dumps(got))
+    g = grade(exp, out, cfg)
+    n = len(exp["transactions"])
+    assert g["line_info"]["matched"] == n - 1 and abs(g["lines"] - (n - 1) / n) < 1e-3
+    # wrapped descriptions: the first line alone is accepted
+    got = copy.deepcopy(exp)
+    for t in got["transactions"]:
+        t["description"] = t.get("description_main", t["description"])
+        t.pop("description_main", None)
+    out.write_text(json.dumps(got))
+    assert grade(exp, out, cfg)["perfect"]

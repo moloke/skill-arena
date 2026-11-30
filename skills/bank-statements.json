@@ -1,0 +1,442 @@
+[
+  {
+    "id": "onewave-statement-extract-and-prove",
+    "name": "statement-extract-and-prove",
+    "repo": "OneWave-AI/claude-skills",
+    "path": "statement-extract-and-prove",
+    "commit": "b2267d9171af4f56848d82992381b20b89b44056",
+    "source_url": "https://github.com/OneWave-AI/claude-skills/tree/b2267d9171af/statement-extract-and-prove",
+    "runnable": true,
+    "notes": "Extracts, then proves balances tie",
+    "skill_name": "statement-extract-and-prove",
+    "install": "npx skills add OneWave-AI/claude-skills --skill statement-extract-and-prove --agent claude-code",
+    "scan": {
+      "files": 7,
+      "scripts": 4,
+      "skill_md_words": 1396,
+      "approx_tokens": 1884,
+      "frontmatter_name": "statement-extract-and-prove",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bankgpt-statement-extract-and-prove",
+    "name": "statement-extract-and-prove",
+    "repo": "BankGPT/bankgpt-skills",
+    "path": "skills/statement-extract-and-prove",
+    "commit": "75707b3afe3f5d9eb3d87d3923fcd35cd5bc3390",
+    "source_url": "https://github.com/BankGPT/bankgpt-skills/tree/75707b3afe3f/skills/statement-extract-and-prove",
+    "runnable": true,
+    "notes": "Added 24 Nov 2026; OneWave published the same skill on 22 Sep",
+    "skill_name": "statement-extract-and-prove",
+    "install": "npx skills add BankGPT/bankgpt-skills --skill statement-extract-and-prove --agent claude-code",
+    "scan": {
+      "files": 7,
+      "scripts": 4,
+      "skill_md_words": 1404,
+      "approx_tokens": 1895,
+      "frontmatter_name": "statement-extract-and-prove",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "onewave-financial-parser",
+    "name": "financial-parser",
+    "repo": "OneWave-AI/claude-skills",
+    "path": "financial-parser",
+    "commit": "b2267d9171af4f56848d82992381b20b89b44056",
+    "source_url": "https://github.com/OneWave-AI/claude-skills/tree/b2267d9171af/financial-parser",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "financial-parser",
+    "install": "npx skills add OneWave-AI/claude-skills --skill financial-parser --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 686,
+      "approx_tokens": 926,
+      "frontmatter_name": "financial-parser",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "snehangshu-bank-statement-expense-analysis",
+    "name": "bank-statement-expense-analysis",
+    "repo": "snehangshu2002/bank-statement-expense-analysis-skill",
+    "path": "bank-statement-expense-analysis",
+    "commit": "41ef312740be95645a7f81e0811cb15000eeb3cd",
+    "source_url": "https://github.com/snehangshu2002/bank-statement-expense-analysis-skill/tree/41ef312740be/bank-statement-expense-analysis",
+    "runnable": true,
+    "notes": "Built for spending analysis; extraction is its first step",
+    "skill_name": "bank-statement-expense-analysis",
+    "install": "npx skills add snehangshu2002/bank-statement-expense-analysis-skill --skill bank-statement-expense-analysis --agent claude-code",
+    "scan": {
+      "files": 5,
+      "scripts": 3,
+      "skill_md_words": 979,
+      "approx_tokens": 1321,
+      "frontmatter_name": "bank-statement-expense-analysis",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "egadams-bank-statement-parser",
+    "name": "bank-statement-parser",
+    "repo": "EGAdams/planner",
+    "path": ".claude/skills/bank-statement-parser",
+    "commit": "149fe5dbba73de835fec763478ae6f772dd1c631",
+    "source_url": "https://github.com/EGAdams/planner/tree/149fe5dbba73/.claude/skills/bank-statement-parser",
+    "runnable": true,
+    "notes": "Written for one nonprofit's database",
+    "skill_name": "bank-statement-parser",
+    "install": "npx skills add EGAdams/planner --skill bank-statement-parser --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1067,
+      "approx_tokens": 1440,
+      "frontmatter_name": "bank-statement-parser",
+      "structure_issues": [
+        "no SKILL.md (exact filename) at skill root - found lowercase skill.md"
+      ],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "Skill.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "eurth-bank-statement-processor",
+    "name": "bank-statement-processor",
+    "repo": "eurth/claude-for-ca",
+    "path": "document-intake/skills/bank-statement-processor",
+    "commit": "591fc046be08ef279062fb0d4330cefba0effc85",
+    "source_url": "https://github.com/eurth/claude-for-ca/tree/591fc046be08/document-intake/skills/bank-statement-processor",
+    "runnable": true,
+    "notes": "Tuned for Indian banks and Tally",
+    "skill_name": "bank-statement-processor",
+    "install": "npx skills add eurth/claude-for-ca --skill bank-statement-processor --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 684,
+      "approx_tokens": 923,
+      "frontmatter_name": "bank-statement-processor",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "amstaff-pdf-bank-statement-parser",
+    "name": "pdf-bank-statement-parser",
+    "repo": "amstaff666/ATOM",
+    "path": "PDF_agents/skills/pdf-bank-statement-parser",
+    "commit": "2147d8bda9e2966f9181b7812de2fd8b2cf793ae",
+    "source_url": "https://github.com/amstaff666/ATOM/tree/2147d8bda9e2/PDF_agents/skills/pdf-bank-statement-parser",
+    "runnable": true,
+    "notes": "Tuned for Estonian banks",
+    "skill_name": "pdf-bank-statement-parser",
+    "install": "npx skills add amstaff666/ATOM --skill pdf-bank-statement-parser --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 276,
+      "approx_tokens": 372,
+      "frontmatter_name": "pdf-bank-statement-parser",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "anthropic-pdf",
+    "name": "pdf (Anthropic)",
+    "repo": "anthropics/skills",
+    "path": "skills/pdf",
+    "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+    "source_url": "https://github.com/anthropics/skills/tree/e4bb5d960d87/skills/pdf",
+    "runnable": true,
+    "notes": "General PDF skill, official",
+    "skill_name": "pdf",
+    "install": "npx skills add anthropics/skills --skill pdf --agent claude-code",
+    "scan": {
+      "files": 12,
+      "scripts": 8,
+      "skill_md_words": 1006,
+      "approx_tokens": 1358,
+      "frontmatter_name": "pdf",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "letta-pdf",
+    "name": "pdf (Letta)",
+    "repo": "letta-ai/skills",
+    "path": "tools/pdf",
+    "commit": "6785511e7d3913d9ec598435a77ae637cd45fc89",
+    "source_url": "https://github.com/letta-ai/skills/tree/6785511e7d39/tools/pdf",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "pdf",
+    "install": "npx skills add letta-ai/skills --skill pdf --agent claude-code",
+    "scan": {
+      "files": 5,
+      "scripts": 0,
+      "skill_md_words": 373,
+      "approx_tokens": 503,
+      "frontmatter_name": "pdf",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-pdf-ocr",
+    "name": "pdf-ocr",
+    "repo": "claude-office-skills/skills",
+    "path": "pdf-ocr",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "source_url": "https://github.com/claude-office-skills/skills/tree/9c4c7d5cd281/pdf-ocr",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "pdf-ocr-extraction",
+    "install": "npx skills add claude-office-skills/skills --skill pdf-ocr-extraction --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1090,
+      "approx_tokens": 1471,
+      "frontmatter_name": "PDF OCR Extraction",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": []
+    }
+  },
+  {
+    "id": "office-data-extractor",
+    "name": "data-extractor",
+    "repo": "claude-office-skills/skills",
+    "path": "data-extractor",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "source_url": "https://github.com/claude-office-skills/skills/tree/9c4c7d5cd281/data-extractor",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "data-extractor",
+    "install": "npx skills add claude-office-skills/skills --skill data-extractor --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1349,
+      "approx_tokens": 1821,
+      "frontmatter_name": "data-extractor",
+      "structure_issues": [
+        "frontmatter missing description"
+      ],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "office-smart-ocr",
+    "name": "smart-ocr",
+    "repo": "claude-office-skills/skills",
+    "path": "smart-ocr",
+    "commit": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11",
+    "source_url": "https://github.com/claude-office-skills/skills/tree/9c4c7d5cd281/smart-ocr",
+    "runnable": true,
+    "notes": "General OCR",
+    "skill_name": "smart-ocr",
+    "install": "npx skills add claude-office-skills/skills --skill smart-ocr --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1294,
+      "approx_tokens": 1746,
+      "frontmatter_name": "smart-ocr",
+      "structure_issues": [
+        "frontmatter missing description"
+      ],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dkyaz-ocr-document-processor",
+    "name": "ocr-document-processor",
+    "repo": "dkyazzentwatwa/chatgpt-skills",
+    "path": "ocr-document-processor",
+    "commit": "103b4308f65df393e76765cb1ce12395d9cf5106",
+    "source_url": "https://github.com/dkyazzentwatwa/chatgpt-skills/tree/103b4308f65d/ocr-document-processor",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "ocr-document-processor",
+    "install": "npx skills add dkyazzentwatwa/chatgpt-skills --skill ocr-document-processor --agent claude-code",
+    "scan": {
+      "files": 7,
+      "scripts": 3,
+      "skill_md_words": 178,
+      "approx_tokens": 240,
+      "frontmatter_name": "ocr-document-processor",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "scripts/ocr_processor.py"
+        }
+      ]
+    }
+  },
+  {
+    "id": "davila7-pdf-processing-pro",
+    "name": "pdf-processing-pro",
+    "repo": "davila7/claude-code-templates",
+    "path": "cli-tool/components/skills/document-processing/pdf-processing-pro",
+    "commit": "3cfecfa6df0014f40035178a7fbbc5e66db47376",
+    "source_url": "https://github.com/davila7/claude-code-templates/tree/3cfecfa6df00/cli-tool/components/skills/document-processing/pdf-processing-pro",
+    "runnable": true,
+    "notes": "",
+    "skill_name": "pdf-processing-pro",
+    "install": "npx skills add davila7/claude-code-templates --skill pdf-processing-pro --agent claude-code",
+    "scan": {
+      "files": 5,
+      "scripts": 1,
+      "skill_md_words": 876,
+      "approx_tokens": 1182,
+      "frontmatter_name": "pdf-processing-pro",
+      "structure_issues": [],
+      "risk": "low",
+      "findings": [
+        {
+          "level": "low",
+          "finding": "installs packages at runtime",
+          "file": "OCR.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "deepread-bank-statements",
+    "name": "bank-statements (DeepRead)",
+    "repo": "deepread-tech/skills",
+    "path": "skills/bank-statements",
+    "commit": "0354118f00f792673e31c281e7c24b6f708aae05",
+    "source_url": "https://github.com/deepread-tech/skills/tree/0354118f00f7/skills/bank-statements",
+    "runnable": false,
+    "notes": "Needs DeepRead API key",
+    "skill_name": "deepread-bank-statements",
+    "install": "npx skills add deepread-tech/skills --skill deepread-bank-statements --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1227,
+      "approx_tokens": 1656,
+      "frontmatter_name": "deepread-bank-statements",
+      "structure_issues": [],
+      "risk": "medium",
+      "findings": [
+        {
+          "level": "medium",
+          "finding": "sends data to an external API",
+          "file": "SKILL.md"
+        },
+        {
+          "level": "medium",
+          "finding": "requires an API key or token",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  },
+  {
+    "id": "iterationlayer-extract-bank-statements-data",
+    "name": "extract-bank-statements-data",
+    "repo": "iterationlayer/skills",
+    "path": "skills/extract-bank-statements-data",
+    "commit": "6205f3fbbdf77317e28b4efbed87d257b926387d",
+    "source_url": "https://github.com/iterationlayer/skills/tree/6205f3fbbdf7/skills/extract-bank-statements-data",
+    "runnable": false,
+    "notes": "Needs Iteration Layer API key",
+    "skill_name": "extract-bank-statements-data",
+    "install": "npx skills add iterationlayer/skills --skill extract-bank-statements-data --agent claude-code",
+    "scan": {
+      "files": 1,
+      "scripts": 0,
+      "skill_md_words": 1322,
+      "approx_tokens": 1784,
+      "frontmatter_name": "extract-bank-statements-data",
+      "structure_issues": [],
+      "risk": "medium",
+      "findings": [
+        {
+          "level": "medium",
+          "finding": "sends data to an external API",
+          "file": "SKILL.md"
+        },
+        {
+          "level": "medium",
+          "finding": "requires an API key or token",
+          "file": "SKILL.md"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "id": "bank-statements",
+  "name": "Bank statement extraction",
+  "summary": "Turn long bank statements (digital PDFs, scans and phone photos; UK, German and US layouts) into every transaction plus the account summary.",
+  "version": "0.1.0",
+  "grader": "statement",
+  "prompt": "Extract the data from the bank statement at `{input_path}` and save it as `output.json` in the current directory. The JSON must follow the schema in `schema.json`. Use ISO dates (YYYY-MM-DD), ISO currency codes, and plain numbers (no currency symbols or thousands separators). Do not ask questions; do the extraction and write the file.",
+  "output_file": "output.json",
+  "scoring": {
+    "header_weight": 0.25,
+    "line_items_weight": 0.75,
+    "numeric_tolerance": 0.006,
+    "fail_below": 0.95,
+    "header_fields": ["bank_name", "account_number", "currency", "period_start", "period_end", "opening_balance", "closing_balance"]
+  }
+}

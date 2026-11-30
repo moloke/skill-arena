@@ -1,0 +1,11 @@
+{
+  "id": "sp-003",
+  "template": "de_konto",
+  "variant": "pdf",
+  "difficulty": "digital",
+  "input": "input/statement.pdf",
+  "kind": "statement",
+  "n_txns": 82,
+  "pages": 3,
+  "cross_year": true
+}
