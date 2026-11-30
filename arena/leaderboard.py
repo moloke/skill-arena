@@ -167,6 +167,7 @@ def build(demo: bool, repo_url: str | None, page_url: str | None = None, split: 
         "suite": {k: {"count": v["count"], "difficulty": dict(v["difficulty"]), "variant": dict(v["variant"]),
                        "template": dict(v["template"])} for k, v in st.items()},
         "baseline": results.get("baseline-no-skill"),
+        "alt_baseline": alt.get("baseline-no-skill"),
         "skills": skills, "demo": demo, "repo_url": repo_url, "page_url": page_url,
         "generated": datetime.now(timezone.utc).strftime("%-d %b %Y"),
         "thumbs": thumbs(),

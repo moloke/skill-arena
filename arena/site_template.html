@@ -193,12 +193,15 @@ const beat = base ? scored.filter(s => s.result.score > base.score + 0.005) : []
 const worse = base ? scored.filter(s => s.result.score < base.score - 0.01) : [];
 const pricier = base && base.cost != null ? scored.filter(s => s.result.cost != null && s.result.cost > base.cost * 1.05) : [];
 if (scored.length && base && !beat.length) {
+  const alts = scored.filter(x => x.alt);
+  const altBase = skills.find(x => x.id === 'baseline-no-skill');
+  const haikuNote = alts.length && D.alt_baseline ? ` On the cheaper ${nice(D.alt_baseline.model)} the picture is the same: no skill scored more than ${(Math.max(...alts.map(x => x.alt.score)) * 100 - D.alt_baseline.score * 100).toFixed(1)} points above its ${pct(D.alt_baseline.score)} baseline, while installed skills added up to ${Math.round((Math.max(...alts.map(x => x.alt.cost)) / D.alt_baseline.cost - 1) * 100)}% to its cost per task, even unused.` : '';
   const used = [...scored].sort((a, b) => (b.result.trigger ?? 0) - (a.result.trigger ?? 0))[0];
   const extra = base.cost && used.result.cost ? Math.round((used.result.cost / base.cost - 1) * 100) : null;
   $('finding').textContent = worse.length
     ? `No invoice skill beat Claude on its own, and ${worse.length} of ${scored.length} made it less accurate`
     : `No invoice skill beat Claude on its own: all ${scored.length} landed within half a point of using no skill`;
-  $('lede').textContent = `With no skill, ${nice(base.model)} scored ${pct(base.score)} on ${base.tasks} hidden hard invoices: phone photos, deposits, mixed tax rates and multi-page tables. The agent picked up most skills rarely or never. The one it used most, ${used.name} (${Math.round((used.result.trigger ?? 0) * 100)}% of tasks)${extra !== null ? `, added ${extra}% to the cost per task` : ''}. Skills inside the same half-point band are tied, so they are listed by cost.`;
+  $('lede').textContent = `With no skill, ${nice(base.model)} scored ${pct(base.score)} on ${base.tasks} hidden hard invoices: phone photos, deposits, mixed tax rates and multi-page tables. The agent picked up most skills rarely or never. The one it used most, ${used.name} (${Math.round((used.result.trigger ?? 0) * 100)}% of tasks)${extra !== null ? `, added ${extra}% to the cost per task` : ''}. Skills inside the same half-point band are tied, so they are listed by cost.${haikuNote}`;
   $('boardtitle').innerHTML = '<b>Score</b> (0\u2013100) \u00b7 cost per task below';
   $('boardnote').textContent = `Baseline ${pct(base.score)} \u00b7 $${base.cost.toFixed(3)}/task \u00b7 axis from ${Math.round(floor * 100)}`;
   $('legend').textContent = `Score = 60% header fields + 40% line items, exact match. Bars start at ${Math.round(floor * 100)}, not 0, so small gaps are visible. Ties go to the cheaper skill. ${base.repeats > 1 ? base.repeats + ' runs' : 'One run'} per task; differences under about half a point are within noise.`;
@@ -300,7 +303,7 @@ const showReport = scroll => {
   const rank = r ? (tied > 1 ? `joint ${scored.findIndex(o => band(o) === band(s)) + 1}st with ${tied - 1} others` : `${scored.indexOf(s) + 1}`) : null;
   const lift = r && base ? (r.score - base.score) * 100 : null;
   const verdict = r
-    ? `Scores ${pct(r.score)} on ${r.tasks} ${esc(r.split)} tasks with ${esc(nice(r.model))}${lift !== null ? `, ${lift >= 0 ? '+' : '\u2212'}${Math.abs(lift).toFixed(1)} against no skill` : ''}. Ranked ${rank} of ${scored.length}.${s.alt ? ` With ${esc(nice(s.alt.model))}: ${pct(s.alt.score)} at $${(s.alt.cost ?? 0).toFixed(4)} per task.` : ''}`
+    ? `Scores ${pct(r.score)} on ${r.tasks} ${esc(r.split)} tasks with ${esc(nice(r.model))}${lift !== null ? (Math.abs(lift) < 0.05 ? ', level with no skill' : `, ${lift >= 0 ? '+' : '\u2212'}${Math.abs(lift).toFixed(1)} against no skill`) : ''}. Ranked ${rank} of ${scored.length}.${s.alt ? ` With ${esc(nice(s.alt.model))}: ${pct(s.alt.score)} at $${(s.alt.cost ?? 0).toFixed(4)} per task.` : ''}`
     : s.runnable ? `Queued for the first scored run on the ${hidden}-task hidden suite. The pre-run check is below.`
     : 'Not scored: it needs an account with an outside service before it works.';
   const issues = s.flags.length
