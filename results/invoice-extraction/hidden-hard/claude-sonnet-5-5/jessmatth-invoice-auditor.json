@@ -16,21 +16,21 @@
   "split": "hidden-hard",
   "agent": "claude",
   "model": "claude-sonnet-5-5",
-  "run_at": "2026-11-30T08:28:56+00:00",
+  "run_at": "2026-11-30T09:14:59+00:00",
   "summary": {
-    "score": 0.9958,
-    "score_spread": 0.0,
-    "perfect_rate": 0.9444,
-    "cost_per_task_usd": 0.0442,
-    "seconds_per_task": 19.7,
-    "trigger_rate": 0.3889,
+    "score": 0.9974,
+    "score_spread": 0.0026,
+    "perfect_rate": 0.9583,
+    "cost_per_task_usd": 0.0424,
+    "seconds_per_task": 20.16,
+    "trigger_rate": 0.3611,
     "error_rate": 0.0,
     "by_difficulty": {
-      "hard": 0.9958
+      "hard": 0.9974
     },
     "tasks": 36,
-    "runs": 36,
-    "repeats": 1
+    "runs": 72,
+    "repeats": 2
   },
   "records": [
     {
@@ -161,106 +161,6 @@
         "cache_creation": {
           "ephemeral_1h_input_tokens": 0,
           "ephemeral_5m_input_tokens": 5051
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
-      "task": "hh-004",
-      "difficulty": "hard",
-      "variant": "photo",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 26.47,
-      "triggered": false,
-      "tool_calls": 5,
-      "cost_usd": 0.0505032,
-      "turns": 6,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 10,
-        "cache_creation_input_tokens": 8189,
-        "cache_read_input_tokens": 57907,
-        "output_tokens": 2422,
-        "output_tokens_details": {
-          "thinking_tokens": 830
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 8189
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
-      "task": "hh-005",
-      "difficulty": "hard",
-      "variant": "scan_pdf",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 38.39,
-      "triggered": true,
-      "tool_calls": 11,
-      "cost_usd": 0.0822456,
-      "turns": 13,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 20,
-        "cache_creation_input_tokens": 14938,
-        "cache_read_input_tokens": 159106,
-        "output_tokens": 2895,
-        "output_tokens_details": {
-          "thinking_tokens": 428
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 14938
         },
         "inference_geo": "global",
         "iterations": [],
@@ -484,106 +384,6 @@
       }
     },
     {
-      "task": "hh-010",
-      "difficulty": "hard",
-      "variant": "photo",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 48.61,
-      "triggered": false,
-      "tool_calls": 13,
-      "cost_usd": 0.10396350000000001,
-      "turns": 14,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 24,
-        "cache_creation_input_tokens": 15833,
-        "cache_read_input_tokens": 185930,
-        "output_tokens": 4574,
-        "output_tokens_details": {
-          "thinking_tokens": 1882
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 15833
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
-      "task": "hh-011",
-      "difficulty": "hard",
-      "variant": "scan_pdf",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 32.33,
-      "triggered": true,
-      "tool_calls": 6,
-      "cost_usd": 0.0703839,
-      "turns": 8,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 10,
-        "cache_creation_input_tokens": 11613,
-        "cache_read_input_tokens": 64114,
-        "output_tokens": 3492,
-        "output_tokens_details": {
-          "thinking_tokens": 2054
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 11613
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
       "task": "hh-012",
       "difficulty": "hard",
       "variant": "photo",
@@ -761,106 +561,6 @@
         "cache_creation": {
           "ephemeral_1h_input_tokens": 0,
           "ephemeral_5m_input_tokens": 3853
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
-      "task": "hh-016",
-      "difficulty": "hard",
-      "variant": "photo",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 27.97,
-      "triggered": false,
-      "tool_calls": 6,
-      "cost_usd": 0.0659603,
-      "turns": 7,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 10,
-        "cache_creation_input_tokens": 9638,
-        "cache_read_input_tokens": 60753,
-        "output_tokens": 3577,
-        "output_tokens_details": {
-          "thinking_tokens": 1961
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 9638
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
-      "task": "hh-017",
-      "difficulty": "hard",
-      "variant": "scan_pdf",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 21.89,
-      "triggered": true,
-      "tool_calls": 6,
-      "cost_usd": 0.0616781,
-      "turns": 8,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 10,
-        "cache_creation_input_tokens": 9956,
-        "cache_read_input_tokens": 65381,
-        "output_tokens": 3023,
-        "output_tokens_details": {
-          "thinking_tokens": 958
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 9956
         },
         "inference_geo": "global",
         "iterations": [],
@@ -1084,106 +784,6 @@
       }
     },
     {
-      "task": "hh-022",
-      "difficulty": "hard",
-      "variant": "photo",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 20.71,
-      "triggered": false,
-      "tool_calls": 6,
-      "cost_usd": 0.0559454,
-      "turns": 7,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 10,
-        "cache_creation_input_tokens": 8795,
-        "cache_read_input_tokens": 60779,
-        "output_tokens": 2786,
-        "output_tokens_details": {
-          "thinking_tokens": 1021
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 8795
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
-      "task": "hh-023",
-      "difficulty": "hard",
-      "variant": "scan_pdf",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 23.71,
-      "triggered": true,
-      "tool_calls": 6,
-      "cost_usd": 0.0548508,
-      "turns": 8,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 10,
-        "cache_creation_input_tokens": 9436,
-        "cache_read_input_tokens": 65408,
-        "output_tokens": 2470,
-        "output_tokens_details": {
-          "thinking_tokens": 498
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 9436
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
       "task": "hh-024",
       "difficulty": "hard",
       "variant": "photo",
@@ -1361,106 +961,6 @@
         "cache_creation": {
           "ephemeral_1h_input_tokens": 0,
           "ephemeral_5m_input_tokens": 3900
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
-      "task": "hh-028",
-      "difficulty": "hard",
-      "variant": "photo",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 31.9,
-      "triggered": false,
-      "tool_calls": 11,
-      "cost_usd": 0.0765715,
-      "turns": 12,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 20,
-        "cache_creation_input_tokens": 11371,
-        "cache_read_input_tokens": 148940,
-        "output_tokens": 3321,
-        "output_tokens_details": {
-          "thinking_tokens": 1255
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 11371
-        },
-        "inference_geo": "global",
-        "iterations": [],
-        "speed": "standard",
-        "fallback_credit": null
-      },
-      "score": 1.0,
-      "header": 1.0,
-      "lines": 1.0,
-      "perfect": true,
-      "grade_error": null,
-      "fields": {
-        "vendor_name": 1.0,
-        "document_number": 1.0,
-        "issue_date": 1.0,
-        "due_date": 1.0,
-        "currency": 1.0,
-        "subtotal": 1.0,
-        "tax": 1.0,
-        "total": 1.0
-      }
-    },
-    {
-      "task": "hh-029",
-      "difficulty": "hard",
-      "variant": "scan_pdf",
-      "template": "hard_multipage",
-      "repeat": 0,
-      "seconds": 19.15,
-      "triggered": true,
-      "tool_calls": 7,
-      "cost_usd": 0.0568283,
-      "turns": 9,
-      "agent_error": null,
-      "usage": {
-        "input_tokens": 10,
-        "cache_creation_input_tokens": 10178,
-        "cache_read_input_tokens": 66333,
-        "output_tokens": 2473,
-        "output_tokens_details": {
-          "thinking_tokens": 164
-        },
-        "server_tool_use": {
-          "web_search_requests": 0,
-          "web_fetch_requests": 0
-        },
-        "service_tier": "standard",
-        "cache_creation": {
-          "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 10178
         },
         "inference_geo": "global",
         "iterations": [],
@@ -1684,24 +1184,24 @@
       }
     },
     {
-      "task": "hh-034",
+      "task": "hh-036",
       "difficulty": "hard",
       "variant": "photo",
-      "template": "hard_multipage",
+      "template": "hard",
       "repeat": 0,
-      "seconds": 36.24,
-      "triggered": false,
-      "tool_calls": 6,
-      "cost_usd": 0.0696822,
-      "turns": 7,
+      "seconds": 15.5,
+      "triggered": true,
+      "tool_calls": 4,
+      "cost_usd": 0.039801500000000004,
+      "turns": 6,
       "agent_error": null,
       "usage": {
-        "input_tokens": 12,
-        "cache_creation_input_tokens": 9133,
-        "cache_read_input_tokens": 77357,
-        "output_tokens": 3909,
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 6756,
+        "cache_read_input_tokens": 35595,
+        "output_tokens": 1934,
         "output_tokens_details": {
-          "thinking_tokens": 1623
+          "thinking_tokens": 575
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -1710,7 +1210,557 @@
         "service_tier": "standard",
         "cache_creation": {
           "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 9133
+          "ephemeral_5m_input_tokens": 6756
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-004",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 24.32,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.04625170000000001,
+      "turns": 4,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 7268,
+        "cache_read_input_tokens": 35497,
+        "output_tokens": 2452,
+        "output_tokens_details": {
+          "thinking_tokens": 1021
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7268
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-005",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 30.69,
+      "triggered": false,
+      "tool_calls": 7,
+      "cost_usd": 0.0572952,
+      "turns": 8,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 14,
+        "cache_creation_input_tokens": 8750,
+        "cache_read_input_tokens": 90122,
+        "output_tokens": 2638,
+        "output_tokens_details": {
+          "thinking_tokens": 671
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8750
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-010",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 62.96,
+      "triggered": false,
+      "tool_calls": 10,
+      "cost_usd": 0.1042306,
+      "turns": 11,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 16,
+        "cache_creation_input_tokens": 15208,
+        "cache_read_input_tokens": 114286,
+        "output_tokens": 5475,
+        "output_tokens_details": {
+          "thinking_tokens": 3060
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 15208
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-011",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 32.9,
+      "triggered": true,
+      "tool_calls": 8,
+      "cost_usd": 0.0603432,
+      "turns": 10,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 14,
+        "cache_creation_input_tokens": 10652,
+        "cache_read_input_tokens": 99952,
+        "output_tokens": 2369,
+        "output_tokens_details": {
+          "thinking_tokens": 174
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 10652
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-016",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 30.89,
+      "triggered": false,
+      "tool_calls": 9,
+      "cost_usd": 0.060240600000000005,
+      "turns": 10,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 14,
+        "cache_creation_input_tokens": 10056,
+        "cache_read_input_tokens": 93026,
+        "output_tokens": 2577,
+        "output_tokens_details": {
+          "thinking_tokens": 726
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 10056
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 0.9609,
+      "header": 1.0,
+      "lines": 0.9022,
+      "perfect": false,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-017",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 29.22,
+      "triggered": true,
+      "tool_calls": 6,
+      "cost_usd": 0.0615904,
+      "turns": 8,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 9893,
+        "cache_read_input_tokens": 65279,
+        "output_tokens": 3031,
+        "output_tokens_details": {
+          "thinking_tokens": 1130
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9893
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-022",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 33.04,
+      "triggered": false,
+      "tool_calls": 6,
+      "cost_usd": 0.054537,
+      "turns": 7,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 8684,
+        "cache_read_input_tokens": 60670,
+        "output_tokens": 2674,
+        "output_tokens_details": {
+          "thinking_tokens": 978
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8684
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-023",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 32.79,
+      "triggered": true,
+      "tool_calls": 7,
+      "cost_usd": 0.05926000000000001,
+      "turns": 9,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 12,
+        "cache_creation_input_tokens": 8865,
+        "cache_read_input_tokens": 81435,
+        "output_tokens": 2893,
+        "output_tokens_details": {
+          "thinking_tokens": 777
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8865
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-028",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 35.88,
+      "triggered": false,
+      "tool_calls": 10,
+      "cost_usd": 0.0658894,
+      "turns": 11,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 16,
+        "cache_creation_input_tokens": 12173,
+        "cache_read_input_tokens": 110849,
+        "output_tokens": 2434,
+        "output_tokens_details": {
+          "thinking_tokens": 610
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 12173
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-029",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 24.59,
+      "triggered": true,
+      "tool_calls": 7,
+      "cost_usd": 0.0565122,
+      "turns": 9,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 11137,
+        "cache_read_input_tokens": 67197,
+        "output_tokens": 2193,
+        "output_tokens_details": {
+          "thinking_tokens": 224
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 11137
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-034",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 0,
+      "seconds": 44.27,
+      "triggered": false,
+      "tool_calls": 9,
+      "cost_usd": 0.08919640000000001,
+      "turns": 10,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 18,
+        "cache_creation_input_tokens": 13992,
+        "cache_read_input_tokens": 132004,
+        "output_tokens": 4098,
+        "output_tokens_details": {
+          "thinking_tokens": 1915
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 13992
         },
         "inference_geo": "global",
         "iterations": [],
@@ -1739,19 +1789,19 @@
       "variant": "scan_pdf",
       "template": "hard_multipage",
       "repeat": 0,
-      "seconds": 40.86,
+      "seconds": 41.5,
       "triggered": true,
-      "tool_calls": 12,
-      "cost_usd": 0.09509480000000001,
-      "turns": 14,
+      "tool_calls": 10,
+      "cost_usd": 0.0822673,
+      "turns": 12,
       "agent_error": null,
       "usage": {
-        "input_tokens": 18,
-        "cache_creation_input_tokens": 17273,
-        "cache_read_input_tokens": 157363,
-        "output_tokens": 3614,
+        "input_tokens": 14,
+        "cache_creation_input_tokens": 15264,
+        "cache_read_input_tokens": 108493,
+        "output_tokens": 3323,
         "output_tokens_details": {
-          "thinking_tokens": 1150
+          "thinking_tokens": 636
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -1760,7 +1810,1757 @@
         "service_tier": "standard",
         "cache_creation": {
           "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 17273
+          "ephemeral_5m_input_tokens": 15264
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-001",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 12.89,
+      "triggered": false,
+      "tool_calls": 2,
+      "cost_usd": 0.020239800000000002,
+      "turns": 3,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 3291,
+        "cache_read_input_tokens": 32103,
+        "output_tokens": 879,
+        "output_tokens_details": {
+          "thinking_tokens": 72
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3291
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-002",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 18.18,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.028009900000000004,
+      "turns": 4,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 4760,
+        "cache_read_input_tokens": 33279,
+        "output_tokens": 1277,
+        "output_tokens_details": {
+          "thinking_tokens": 262
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4760
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-003",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 19.77,
+      "triggered": true,
+      "tool_calls": 3,
+      "cost_usd": 0.0390247,
+      "turns": 5,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 6805,
+        "cache_read_input_tokens": 34702,
+        "output_tokens": 1853,
+        "output_tokens_details": {
+          "thinking_tokens": 134
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6805
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-004",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 27.04,
+      "triggered": false,
+      "tool_calls": 8,
+      "cost_usd": 0.055272600000000005,
+      "turns": 9,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 14,
+        "cache_creation_input_tokens": 9213,
+        "cache_read_input_tokens": 89521,
+        "output_tokens": 2326,
+        "output_tokens_details": {
+          "thinking_tokens": 517
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9213
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-005",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 26.67,
+      "triggered": true,
+      "tool_calls": 6,
+      "cost_usd": 0.05761959999999999,
+      "turns": 8,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 10303,
+        "cache_read_input_tokens": 66221,
+        "output_tokens": 2522,
+        "output_tokens_details": {
+          "thinking_tokens": 962
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 10303
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-006",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 18.31,
+      "triggered": true,
+      "tool_calls": 4,
+      "cost_usd": 0.0356693,
+      "turns": 6,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 6794,
+        "cache_read_input_tokens": 35223,
+        "output_tokens": 1515,
+        "output_tokens_details": {
+          "thinking_tokens": 381
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6794
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-007",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 13.25,
+      "triggered": false,
+      "tool_calls": 2,
+      "cost_usd": 0.0224068,
+      "turns": 3,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 3542,
+        "cache_read_input_tokens": 32198,
+        "output_tokens": 1032,
+        "output_tokens_details": {
+          "thinking_tokens": 107
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3542
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-008",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 19.04,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.0344603,
+      "turns": 4,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 5502,
+        "cache_read_input_tokens": 33533,
+        "output_tokens": 1734,
+        "output_tokens_details": {
+          "thinking_tokens": 693
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5502
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-009",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 15.18,
+      "triggered": false,
+      "tool_calls": 2,
+      "cost_usd": 0.0258149,
+      "turns": 3,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 4267,
+        "cache_read_input_tokens": 32754,
+        "output_tokens": 1186,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4267
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-010",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 32.55,
+      "triggered": false,
+      "tool_calls": 5,
+      "cost_usd": 0.05964629999999999,
+      "turns": 6,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 7970,
+        "cache_read_input_tokens": 59013,
+        "output_tokens": 3380,
+        "output_tokens_details": {
+          "thinking_tokens": 1583
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7970
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-011",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 25.83,
+      "triggered": true,
+      "tool_calls": 8,
+      "cost_usd": 0.058531900000000005,
+      "turns": 10,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 14,
+        "cache_creation_input_tokens": 9952,
+        "cache_read_input_tokens": 99439,
+        "output_tokens": 2368,
+        "output_tokens_details": {
+          "thinking_tokens": 255
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9952
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-012",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 29.36,
+      "triggered": false,
+      "tool_calls": 10,
+      "cost_usd": 0.0557956,
+      "turns": 11,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 14,
+        "cache_creation_input_tokens": 8408,
+        "cache_read_input_tokens": 95576,
+        "output_tokens": 2519,
+        "output_tokens_details": {
+          "thinking_tokens": 684
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8408
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-013",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 9.7,
+      "triggered": false,
+      "tool_calls": 2,
+      "cost_usd": 0.018032399999999997,
+      "turns": 3,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 2728,
+        "cache_read_input_tokens": 32404,
+        "output_tokens": 796,
+        "output_tokens_details": {
+          "thinking_tokens": 58
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 2728
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-014",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 15.42,
+      "triggered": true,
+      "tool_calls": 4,
+      "cost_usd": 0.0400547,
+      "turns": 6,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 6926,
+        "cache_read_input_tokens": 35877,
+        "output_tokens": 1914,
+        "output_tokens_details": {
+          "thinking_tokens": 626
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6926
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-015",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 16.09,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.0375107,
+      "turns": 4,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 8,
+        "cache_creation_input_tokens": 4836,
+        "cache_read_input_tokens": 46847,
+        "output_tokens": 2072,
+        "output_tokens_details": {
+          "thinking_tokens": 37
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4836
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-016",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 23.32,
+      "triggered": false,
+      "tool_calls": 6,
+      "cost_usd": 0.0566069,
+      "turns": 7,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 8924,
+        "cache_read_input_tokens": 60669,
+        "output_tokens": 2821,
+        "output_tokens_details": {
+          "thinking_tokens": 1297
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8924
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-017",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 21.47,
+      "triggered": true,
+      "tool_calls": 5,
+      "cost_usd": 0.0597875,
+      "turns": 7,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 8,
+        "cache_creation_input_tokens": 9746,
+        "cache_read_input_tokens": 51065,
+        "output_tokens": 3030,
+        "output_tokens_details": {
+          "thinking_tokens": 1505
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9746
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-018",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 15.44,
+      "triggered": true,
+      "tool_calls": 4,
+      "cost_usd": 0.0392482,
+      "turns": 6,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 6967,
+        "cache_read_input_tokens": 35887,
+        "output_tokens": 1823,
+        "output_tokens_details": {
+          "thinking_tokens": 645
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6967
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-019",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 9.19,
+      "triggered": false,
+      "tool_calls": 2,
+      "cost_usd": 0.0214369,
+      "turns": 3,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 3194,
+        "cache_read_input_tokens": 32699,
+        "output_tokens": 1017,
+        "output_tokens_details": {
+          "thinking_tokens": 59
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3194
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-020",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 18.45,
+      "triggered": true,
+      "tool_calls": 4,
+      "cost_usd": 0.041603299999999996,
+      "turns": 6,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 7149,
+        "cache_read_input_tokens": 35888,
+        "output_tokens": 2013,
+        "output_tokens_details": {
+          "thinking_tokens": 634
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7149
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-021",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 12.21,
+      "triggered": false,
+      "tool_calls": 2,
+      "cost_usd": 0.028963500000000003,
+      "turns": 3,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 4381,
+        "cache_read_input_tokens": 33390,
+        "output_tokens": 1466,
+        "output_tokens_details": {
+          "thinking_tokens": 0
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4381
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-022",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 27.26,
+      "triggered": false,
+      "tool_calls": 8,
+      "cost_usd": 0.060635,
+      "turns": 9,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 14,
+        "cache_creation_input_tokens": 8673,
+        "cache_read_input_tokens": 90345,
+        "output_tokens": 2989,
+        "output_tokens_details": {
+          "thinking_tokens": 781
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 8673
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-023",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 21.86,
+      "triggered": true,
+      "tool_calls": 7,
+      "cost_usd": 0.053764299999999994,
+      "turns": 9,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 12,
+        "cache_creation_input_tokens": 9332,
+        "cache_read_input_tokens": 79603,
+        "output_tokens": 2245,
+        "output_tokens_details": {
+          "thinking_tokens": 170
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 9332
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-024",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 17.87,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.0386754,
+      "turns": 4,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 5190,
+        "cache_read_input_tokens": 33684,
+        "output_tokens": 2232,
+        "output_tokens_details": {
+          "thinking_tokens": 1080
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5190
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-025",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 9.93,
+      "triggered": false,
+      "tool_calls": 2,
+      "cost_usd": 0.0219807,
+      "turns": 3,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 3124,
+        "cache_read_input_tokens": 32587,
+        "output_tokens": 1090,
+        "output_tokens_details": {
+          "thinking_tokens": 113
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 3124
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-026",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 15.72,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.035077899999999995,
+      "turns": 4,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 5039,
+        "cache_read_input_tokens": 33684,
+        "output_tokens": 1910,
+        "output_tokens_details": {
+          "thinking_tokens": 797
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5039
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-027",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 13.34,
+      "triggered": true,
+      "tool_calls": 3,
+      "cost_usd": 0.034815,
+      "turns": 5,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 6122,
+        "cache_read_input_tokens": 35180,
+        "output_tokens": 1598,
+        "output_tokens_details": {
+          "thinking_tokens": 275
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 6122
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-028",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 21.73,
+      "triggered": false,
+      "tool_calls": 6,
+      "cost_usd": 0.0498952,
+      "turns": 7,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 7819,
+        "cache_read_input_tokens": 59977,
+        "output_tokens": 2433,
+        "output_tokens_details": {
+          "thinking_tokens": 908
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 7819
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-029",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 19.86,
+      "triggered": true,
+      "tool_calls": 7,
+      "cost_usd": 0.0600311,
+      "turns": 9,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 10,
+        "cache_creation_input_tokens": 10496,
+        "cache_read_input_tokens": 66311,
+        "output_tokens": 2714,
+        "output_tokens_details": {
+          "thinking_tokens": 651
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 10496
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-030",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 14.34,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.0287379,
+      "turns": 4,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 4511,
+        "cache_read_input_tokens": 33684,
+        "output_tokens": 1408,
+        "output_tokens_details": {
+          "thinking_tokens": 478
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4511
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-031",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 13.63,
+      "triggered": true,
+      "tool_calls": 3,
+      "cost_usd": 0.030036799999999995,
+      "turns": 5,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 5212,
+        "cache_read_input_tokens": 34548,
+        "output_tokens": 1354,
+        "output_tokens_details": {
+          "thinking_tokens": 339
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 5212
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-032",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard",
+      "repeat": 1,
+      "seconds": 10.69,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.0266025,
+      "turns": 4,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 4241,
+        "cache_read_input_tokens": 33680,
+        "output_tokens": 1262,
+        "output_tokens_details": {
+          "thinking_tokens": 245
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4241
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-033",
+      "difficulty": "hard",
+      "variant": "pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 11.03,
+      "triggered": false,
+      "tool_calls": 2,
+      "cost_usd": 0.027806500000000005,
+      "turns": 3,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 6,
+        "cache_creation_input_tokens": 4148,
+        "cache_read_input_tokens": 33245,
+        "output_tokens": 1410,
+        "output_tokens_details": {
+          "thinking_tokens": 42
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 4148
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-034",
+      "difficulty": "hard",
+      "variant": "photo",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 34.17,
+      "triggered": false,
+      "tool_calls": 9,
+      "cost_usd": 0.08151800000000001,
+      "turns": 10,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 16,
+        "cache_creation_input_tokens": 14110,
+        "cache_read_input_tokens": 113310,
+        "output_tokens": 3488,
+        "output_tokens_details": {
+          "thinking_tokens": 1593
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 14110
+        },
+        "inference_geo": "global",
+        "iterations": [],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "score": 1.0,
+      "header": 1.0,
+      "lines": 1.0,
+      "perfect": true,
+      "grade_error": null,
+      "fields": {
+        "vendor_name": 1.0,
+        "document_number": 1.0,
+        "issue_date": 1.0,
+        "due_date": 1.0,
+        "currency": 1.0,
+        "subtotal": 1.0,
+        "tax": 1.0,
+        "total": 1.0
+      }
+    },
+    {
+      "task": "hh-035",
+      "difficulty": "hard",
+      "variant": "scan_pdf",
+      "template": "hard_multipage",
+      "repeat": 1,
+      "seconds": 42.83,
+      "triggered": true,
+      "tool_calls": 13,
+      "cost_usd": 0.08841660000000001,
+      "turns": 15,
+      "agent_error": null,
+      "usage": {
+        "input_tokens": 18,
+        "cache_creation_input_tokens": 16279,
+        "cache_read_input_tokens": 151931,
+        "output_tokens": 3249,
+        "output_tokens_details": {
+          "thinking_tokens": 520
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 0,
+          "ephemeral_5m_input_tokens": 16279
         },
         "inference_geo": "global",
         "iterations": [],
@@ -1788,20 +3588,20 @@
       "difficulty": "hard",
       "variant": "photo",
       "template": "hard",
-      "repeat": 0,
-      "seconds": 15.5,
-      "triggered": true,
-      "tool_calls": 4,
-      "cost_usd": 0.039801500000000004,
-      "turns": 6,
+      "repeat": 1,
+      "seconds": 14.1,
+      "triggered": false,
+      "tool_calls": 3,
+      "cost_usd": 0.0312304,
+      "turns": 4,
       "agent_error": null,
       "usage": {
         "input_tokens": 6,
-        "cache_creation_input_tokens": 6756,
-        "cache_read_input_tokens": 35595,
-        "output_tokens": 1934,
+        "cache_creation_input_tokens": 4656,
+        "cache_read_input_tokens": 33684,
+        "output_tokens": 1621,
         "output_tokens_details": {
-          "thinking_tokens": 575
+          "thinking_tokens": 444
         },
         "server_tool_use": {
           "web_search_requests": 0,
@@ -1810,7 +3610,7 @@
         "service_tier": "standard",
         "cache_creation": {
           "ephemeral_1h_input_tokens": 0,
-          "ephemeral_5m_input_tokens": 6756
+          "ephemeral_5m_input_tokens": 4656
         },
         "inference_geo": "global",
         "iterations": [],

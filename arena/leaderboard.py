@@ -135,6 +135,7 @@ def build(demo: bool, repo_url: str | None, page_url: str | None = None, split: 
     reg = load_registry(CAT, include_unrunnable=True)
     dups = find_duplicates(reg)
     results = load_results(demo, split, model)
+    alt = {} if demo else load_results(False, split, "claude-haiku-5-5") if model != "claude-haiku-5-5" else {}
     names = {e["id"]: e["name"] for e in reg}
     skills = []
     for e in reg:
@@ -157,6 +158,8 @@ def build(demo: bool, repo_url: str | None, page_url: str | None = None, split: 
                        "install": e.get("install", ""), "runnable": e.get("runnable", True), "notes": e.get("notes", ""),
                        "tokens": s["approx_tokens"], "scripts": s["scripts"], "risk": s["risk"],
                        "flags": flags, "commit": e["commit"][:7], "dup_of": dups.get(e["id"]),
+                       "alt": ({"model": alt[e["id"]]["model"], "score": alt[e["id"]]["score"], "cost": alt[e["id"]]["cost"]}
+                               if e["id"] in alt else None),
                        "result": results.get(e["id"])})
     st = suite_stats(split)
     data = {
